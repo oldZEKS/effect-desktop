@@ -1,0 +1,57 @@
+{
+ "effect": "hue-saturation",
+ "name": "Hue/saturation",
+ "passes": [
+  "hue-saturation.glsl"
+ ],
+ "params": [
+  {
+   "key": "hue_rotation",
+   "label": "hue rotation",
+   "kind": "scalar",
+   "type": "float",
+   "max": 360,
+   "step": 1,
+   "default": 262,
+   "pass": "hue-saturation.glsl",
+   "passes": [
+    "hue-saturation.glsl"
+   ]
+  },
+  {
+   "key": "saturation",
+   "label": "saturation",
+   "kind": "scalar",
+   "type": "float",
+   "max": 5,
+   "default": 1,
+   "pass": "hue-saturation.glsl",
+   "passes": [
+    "hue-saturation.glsl"
+   ]
+  },
+  {
+   "key": "invert_colors",
+   "label": "invert colors",
+   "kind": "scalar",
+   "type": "float",
+   "desc": "invert luminance",
+   "pass": "hue-saturation.glsl",
+   "passes": [
+    "hue-saturation.glsl"
+   ]
+  },
+  {
+   "key": "preserve_lightness",
+   "label": "preserve lightness",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "desc": "invert chrominance",
+   "pass": "hue-saturation.glsl",
+   "passes": [
+    "hue-saturation.glsl"
+   ]
+  }
+ ]
+}

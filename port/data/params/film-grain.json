@@ -1,0 +1,165 @@
+{
+ "effect": "film-grain",
+ "name": "Film Grain",
+ "passes": [
+  "film-grain.glsl"
+ ],
+ "params": [
+  {
+   "key": "d_texture",
+   "label": "Type",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Agfa APX 400",
+     "value": "film-grain/Agfa-APX-400.webp"
+    },
+    {
+     "label": "Agfa HDC 100",
+     "value": "film-grain/Agfa-HDC-100.webp"
+    },
+    {
+     "label": "Agfa HDC 400",
+     "value": "film-grain/Agfa-HDC-400.webp"
+    },
+    {
+     "label": "Fuji Pro 160S",
+     "value": "film-grain/Fuji-Pro-160S.webp"
+    },
+    {
+     "label": "Fuji Pro 400H",
+     "value": "film-grain/Fuji-Pro-400H.webp"
+    },
+    {
+     "label": "Fuji Provia 100F",
+     "value": "film-grain/Fuji-Provia-100F.webp"
+    },
+    {
+     "label": "Fuji Superia 200 I",
+     "value": "film-grain/Fuji-Superia-200-1.webp"
+    },
+    {
+     "label": "Fuji Superia 200 II",
+     "value": "film-grain/Fuji-Superia-200-2.webp"
+    },
+    {
+     "label": "Fuji Superia Reala 100",
+     "value": "film-grain/Fuji-Superia-Reala-100.webp"
+    },
+    {
+     "label": "Ilford Delta 3200",
+     "value": "film-grain/Ilford-Delta-3200.webp"
+    },
+    {
+     "label": "Ilford HP5 400",
+     "value": "film-grain/Ilford-HP5-400.webp"
+    },
+    {
+     "label": "Ilford Kentmere 400",
+     "value": "film-grain/Ilford-Kentmere-400.webp"
+    },
+    {
+     "label": "Ilford XP2 400",
+     "value": "film-grain/Ilford-XP2-400.webp"
+    },
+    {
+     "label": "Kodak Ektachrome E100",
+     "value": "film-grain/Kodak-Ektachrome-E100.webp"
+    },
+    {
+     "label": "Kodak Portra 800",
+     "value": "film-grain/Kodak-Portra-800.webp"
+    },
+    {
+     "label": "Kodak T-Max 3200",
+     "value": "film-grain/Kodak-T-Max-3200-2.webp"
+    },
+    {
+     "label": "Kodak Tri-X 400",
+     "value": "film-grain/Kodak-Tri-X-400.webp"
+    },
+    {
+     "label": "Rollei R3 200",
+     "value": "film-grain/Rollei-R3-200.webp"
+    }
+   ],
+   "channel": 2,
+   "pass": "film-grain.glsl",
+   "passes": [
+    "film-grain.glsl"
+   ]
+  },
+  {
+   "key": "grainAmount",
+   "label": "Amount",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "film-grain.glsl",
+   "passes": [
+    "film-grain.glsl"
+   ]
+  },
+  {
+   "key": "highlightWeight",
+   "label": "Highlights",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "film-grain.glsl",
+   "passes": [
+    "film-grain.glsl"
+   ]
+  },
+  {
+   "key": "midtoneWeight",
+   "label": "Midtones",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "pass": "film-grain.glsl",
+   "passes": [
+    "film-grain.glsl"
+   ]
+  },
+  {
+   "key": "shadowWeight",
+   "label": "Shadows",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "film-grain.glsl",
+   "passes": [
+    "film-grain.glsl"
+   ]
+  },
+  {
+   "key": "frameInterval",
+   "label": "Frame Interval",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 60,
+   "step": 1,
+   "default": 0,
+   "pass": "film-grain.glsl",
+   "passes": [
+    "film-grain.glsl"
+   ]
+  }
+ ]
+}

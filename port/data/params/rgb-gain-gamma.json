@@ -1,0 +1,57 @@
+{
+ "effect": "rgb-gain-gamma",
+ "name": "RGB Gain",
+ "passes": [
+  "rgb-gain-gamma.glsl"
+ ],
+ "params": [
+  {
+   "key": "midpoint",
+   "label": "(red midpoint, green midpoint, blue midpoint)",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0,
+    0,
+    0
+   ],
+   "pass": "rgb-gain-gamma.glsl",
+   "passes": [
+    "rgb-gain-gamma.glsl"
+   ]
+  },
+  {
+   "key": "gain",
+   "label": "(red gain, green gain, blue gain)",
+   "kind": "color",
+   "type": "vec3",
+   "max": 5,
+   "default": [
+    1,
+    1,
+    1
+   ],
+   "pass": "rgb-gain-gamma.glsl",
+   "passes": [
+    "rgb-gain-gamma.glsl"
+   ]
+  },
+  {
+   "key": "gamma",
+   "label": "(red gamma, green gamma, blue gamma)",
+   "kind": "color",
+   "type": "vec3",
+   "min": 0.2,
+   "max": 5,
+   "default": [
+    1,
+    1,
+    1
+   ],
+   "pass": "rgb-gain-gamma.glsl",
+   "passes": [
+    "rgb-gain-gamma.glsl"
+   ]
+  }
+ ]
+}

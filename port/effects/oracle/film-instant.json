@@ -1,0 +1,32 @@
+{
+ "id": "film-instant",
+ "name": "Instant Film",
+ "category": "Film",
+ "file": "film-instant.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 21.4562,
+ "p99": 102,
+ "max": 127,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Type",
+   "value": 9,
+   "min": 0,
+   "max": 12
+  }
+ ],
+ "adjusted": {
+  "label": "Type",
+  "from": 0,
+  "to": 9
+ },
+ "identity": false,
+ "sha256": "96cd91c92d81433e"
+}

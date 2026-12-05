@@ -1,0 +1,62 @@
+{
+ "id": "ascii",
+ "name": "ASCII",
+ "category": "Retro",
+ "file": "ascii.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 115.8127,
+ "p99": 255,
+ "max": 255,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "charSet",
+   "value": 3,
+   "min": 0,
+   "max": 4
+  },
+  {
+   "label": "density",
+   "value": 60,
+   "min": 14,
+   "max": 70
+  },
+  {
+   "label": "tile aspect",
+   "value": 0.6,
+   "min": 0.55,
+   "max": 1.5
+  },
+  {
+   "label": "contrast",
+   "value": 1,
+   "min": 0,
+   "max": 3
+  },
+  {
+   "label": "cut darks",
+   "value": 0.02,
+   "min": 0,
+   "max": 0.5
+  },
+  {
+   "label": "cut lights",
+   "value": 0,
+   "min": 0,
+   "max": 0.5
+  }
+ ],
+ "adjusted": {
+  "label": "charSet",
+  "from": 0,
+  "to": 3
+ },
+ "identity": false,
+ "sha256": "5cd5cb85e8d6fa9b"
+}

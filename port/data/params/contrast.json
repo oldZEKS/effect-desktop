@@ -1,0 +1,62 @@
+{
+ "effect": "contrast",
+ "name": "Contrast",
+ "passes": [
+  "contrast.glsl"
+ ],
+ "params": [
+  {
+   "key": "contrast_strength",
+   "label": "contrast strength",
+   "kind": "range",
+   "type": "float",
+   "min": -2,
+   "max": 2,
+   "step": 0.1,
+   "default": 0.2,
+   "desc": "contrast adjustment",
+   "pass": "contrast.glsl",
+   "passes": [
+    "contrast.glsl"
+   ]
+  },
+  {
+   "key": "pivot_point",
+   "label": "pivot point",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0.5,
+   "desc": "mean brightness",
+   "pass": "contrast.glsl",
+   "passes": [
+    "contrast.glsl"
+   ]
+  },
+  {
+   "key": "output_mapping",
+   "label": "output mapping",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "desc": "gamut mapping",
+   "pass": "contrast.glsl",
+   "passes": [
+    "contrast.glsl"
+   ]
+  },
+  {
+   "key": "gamma",
+   "label": "gamma",
+   "kind": "range",
+   "type": "float",
+   "min": 0.2,
+   "max": 5,
+   "default": 2.2,
+   "desc": "working gamma",
+   "pass": "contrast.glsl",
+   "passes": [
+    "contrast.glsl"
+   ]
+  }
+ ]
+}

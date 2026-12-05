@@ -1,0 +1,63 @@
+{
+ "effect": "levels",
+ "name": "Levels",
+ "passes": [
+  "levels.glsl"
+ ],
+ "params": [
+  {
+   "key": "input_levels",
+   "label": "input levels",
+   "kind": "scalar",
+   "type": "vec2",
+   "default": [
+    0,
+    1
+   ],
+   "desc": "input min/max",
+   "pass": "levels.glsl",
+   "passes": [
+    "levels.glsl"
+   ]
+  },
+  {
+   "key": "midpoint",
+   "label": "midpoint",
+   "kind": "range",
+   "type": "float",
+   "min": 0.2,
+   "max": 5,
+   "default": 1,
+   "pass": "levels.glsl",
+   "passes": [
+    "levels.glsl"
+   ]
+  },
+  {
+   "key": "output_levels",
+   "label": "output levels",
+   "kind": "scalar",
+   "type": "vec2",
+   "default": [
+    0,
+    1
+   ],
+   "desc": "output min/max",
+   "pass": "levels.glsl",
+   "passes": [
+    "levels.glsl"
+   ]
+  },
+  {
+   "key": "affect_luma_only",
+   "label": "affect luma only",
+   "kind": "scalar",
+   "type": "float",
+   "desc": "luminance only",
+   "pass": "levels.glsl",
+   "passes": [
+    "levels.glsl"
+   ]
+  }
+ ]
+}

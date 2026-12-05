@@ -1,0 +1,376 @@
+{
+ "effect": "bevel",
+ "name": "Bevel",
+ "passes": [
+  "bevel-1.glsl",
+  "bevel-2.glsl",
+  "bevel-3.glsl",
+  "bevel-4.glsl"
+ ],
+ "params": [
+  {
+   "key": "maskSource",
+   "label": "shape from",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Luma",
+     "value": 0
+    },
+    {
+     "label": "Alpha",
+     "value": 1
+    }
+   ],
+   "desc": "what defines the shape; luma reads brightness and works on any source; alpha reads transparency for cut-outs / text / video with alpha and ignores how the subject looks",
+   "random": 0,
+   "pass": "bevel-1.glsl",
+   "passes": [
+    "bevel-1.glsl"
+   ]
+  },
+  {
+   "key": "threshold",
+   "label": "threshold",
+   "kind": "range",
+   "type": "float",
+   "min": 0.01,
+   "max": 0.99,
+   "step": 0.01,
+   "default": 0.01,
+   "desc": "cutoff splitting inside from outside; around 0.5 is the neutral cut for alpha; raise it to reject soft alpha haze",
+   "random": 0,
+   "pass": "bevel-1.glsl",
+   "passes": [
+    "bevel-1.glsl"
+   ]
+  },
+  {
+   "key": "maskInvert",
+   "label": "invert mask",
+   "kind": "scalar",
+   "type": "int",
+   "default": 0,
+   "desc": "flip which side counts as the shape; enable for dark subjects on bright backgrounds",
+   "random": 0,
+   "pass": "bevel-1.glsl",
+   "passes": [
+    "bevel-1.glsl"
+   ]
+  },
+  {
+   "key": "bevelWidth",
+   "label": "size",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 1000,
+   "step": 1,
+   "default": 40,
+   "desc": "bevel width in pixels",
+   "pass": "bevel-2.glsl",
+   "passes": [
+    "bevel-2.glsl",
+    "bevel-3.glsl",
+    "bevel-4.glsl"
+   ]
+  },
+  {
+   "key": "processRes",
+   "label": "resolution",
+   "kind": "range",
+   "type": "float",
+   "min": 256,
+   "max": 4096,
+   "step": 32,
+   "default": 4096,
+   "desc": "processing resolution cap; sources larger than this are scanned at a coarser stride (faster, slightly coarser bevel)",
+   "random": 0,
+   "pass": "bevel-2.glsl",
+   "passes": [
+    "bevel-2.glsl",
+    "bevel-3.glsl",
+    "bevel-4.glsl"
+   ]
+  },
+  {
+   "key": "bevelHeight",
+   "label": "depth",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.05,
+   "default": 4,
+   "desc": "bevel slope multiplier",
+   "pass": "bevel-4.glsl",
+   "passes": [
+    "bevel-4.glsl"
+   ]
+  },
+  {
+   "key": "direction",
+   "label": "direction",
+   "kind": "select",
+   "type": "int",
+   "default": 2,
+   "options": [
+    {
+     "label": "Inner",
+     "value": 0
+    },
+    {
+     "label": "Outer",
+     "value": 1
+    },
+    {
+     "label": "Both",
+     "value": 2
+    }
+   ],
+   "desc": "where the slope sits relative to the mask edge; use invert mask for dark subjects",
+   "pass": "bevel-4.glsl",
+   "passes": [
+    "bevel-4.glsl"
+   ]
+  },
+  {
+   "key": "profilePreset",
+   "label": "profile",
+   "kind": "select",
+   "type": "float",
+   "default": 0,
+   "options": [
+    {
+     "label": "Round",
+     "value": 0
+    },
+    {
+     "label": "Linear",
+     "value": 1
+    },
+    {
+     "label": "Smooth",
+     "value": 2
+    },
+    {
+     "label": "Cove",
+     "value": 3
+    },
+    {
+     "label": "Ridge",
+     "value": 4
+    },
+    {
+     "label": "Dome",
+     "value": 5
+    },
+    {
+     "label": "Bulge",
+     "value": 6
+    },
+    {
+     "label": "Scoop",
+     "value": 7
+    },
+    {
+     "label": "Silk",
+     "value": 8
+    },
+    {
+     "label": "Cone",
+     "value": 9
+    },
+    {
+     "label": "Shelf",
+     "value": 10
+    },
+    {
+     "label": "Bump",
+     "value": 11
+    },
+    {
+     "label": "Rings",
+     "value": 12
+    },
+    {
+     "label": "Steps",
+     "value": 13
+    },
+    {
+     "label": "Ripple",
+     "value": 14
+    },
+    {
+     "label": "Waves",
+     "value": 15
+    },
+    {
+     "label": "Teeth",
+     "value": 16
+    },
+    {
+     "label": "Scales",
+     "value": 17
+    },
+    {
+     "label": "Flat",
+     "value": 18
+    }
+   ],
+   "desc": "preset bevel cross-section; fractional values morph between presets",
+   "pass": "bevel-4.glsl",
+   "passes": [
+    "bevel-4.glsl"
+   ]
+  },
+  {
+   "key": "matcapIndex",
+   "label": "material",
+   "kind": "range",
+   "type": "int",
+   "min": 0,
+   "max": 35,
+   "step": 1,
+   "default": 2,
+   "desc": "matcap atlas tile index",
+   "pass": "bevel-4.glsl",
+   "passes": [
+    "bevel-4.glsl"
+   ]
+  },
+  {
+   "key": "lightDirection",
+   "label": "light direction",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -180,
+   "max": 180,
+   "step": 1,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "matcap rotation (yaw, pitch)",
+   "pass": "bevel-4.glsl",
+   "passes": [
+    "bevel-4.glsl"
+   ]
+  },
+  {
+   "key": "mode",
+   "label": "blend mode",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Normal",
+     "value": 0
+    },
+    {
+     "label": "Multiply",
+     "value": 1
+    },
+    {
+     "label": "Screen",
+     "value": 2
+    },
+    {
+     "label": "Overlay",
+     "value": 3
+    },
+    {
+     "label": "Soft light",
+     "value": 4
+    },
+    {
+     "label": "Hard light",
+     "value": 5
+    },
+    {
+     "label": "Vivid light",
+     "value": 6
+    },
+    {
+     "label": "Linear light",
+     "value": 7
+    },
+    {
+     "label": "Color dodge",
+     "value": 8
+    },
+    {
+     "label": "Color burn",
+     "value": 9
+    },
+    {
+     "label": "Lighten",
+     "value": 10
+    },
+    {
+     "label": "Darken",
+     "value": 11
+    },
+    {
+     "label": "Emboss",
+     "value": 12
+    }
+   ],
+   "desc": "normal and blend modes composite the matcap surface; emboss adds highlights/shadows over the original",
+   "random": 0,
+   "pass": "bevel-4.glsl",
+   "passes": [
+    "bevel-4.glsl"
+   ]
+  },
+  {
+   "key": "amount",
+   "label": "opacity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "opacity of the bevel shading",
+   "pass": "bevel-4.glsl",
+   "passes": [
+    "bevel-4.glsl"
+   ]
+  },
+  {
+   "key": "interiorMix",
+   "label": "inner fill",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "fill the flat plateau past the bevel with the material (or the whole band when profile is Flat); 0 restores the original (non-emboss modes)",
+   "pass": "bevel-4.glsl",
+   "passes": [
+    "bevel-4.glsl"
+   ]
+  },
+  {
+   "key": "exteriorMix",
+   "label": "outer fill",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "fill the flat surface before the bevel with the material; 0 keeps the original (non-emboss modes)",
+   "random": 0,
+   "pass": "bevel-4.glsl",
+   "passes": [
+    "bevel-4.glsl"
+   ]
+  }
+ ]
+}

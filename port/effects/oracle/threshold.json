@@ -1,0 +1,74 @@
+{
+ "id": "threshold",
+ "name": "Threshold",
+ "category": "",
+ "file": "threshold.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 93.5899,
+ "p99": 252,
+ "max": 255,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "threshold",
+   "value": 191,
+   "min": 0,
+   "max": 255
+  },
+  {
+   "label": "offset amount",
+   "value": 0,
+   "min": 0,
+   "max": 10
+  },
+  {
+   "label": "distance",
+   "value": 1,
+   "min": 1,
+   "max": 50
+  },
+  {
+   "label": "outline",
+   "value": 0,
+   "min": 0,
+   "max": 10
+  },
+  {
+   "label": "outline strength",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "outline type",
+   "value": 0,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "label": "blend strength",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "blend mode",
+   "value": 5,
+   "min": 0,
+   "max": 6
+  }
+ ],
+ "adjusted": {
+  "label": "threshold",
+  "from": 128,
+  "to": 191.25
+ },
+ "identity": false,
+ "sha256": "e164759e3b46ddd1"
+}

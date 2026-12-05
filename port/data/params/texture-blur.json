@@ -1,0 +1,121 @@
+{
+ "effect": "texture-blur",
+ "name": "Texture Blur",
+ "passes": [
+  "texture-blur.glsl"
+ ],
+ "params": [
+  {
+   "key": "d_texture",
+   "label": "Texture",
+   "kind": "texture",
+   "type": "int",
+   "channel": 2,
+   "textureDefault": "blur-texture.jpg",
+   "pass": "texture-blur.glsl",
+   "passes": [
+    "texture-blur.glsl"
+   ]
+  },
+  {
+   "key": "fit",
+   "label": "Fit type",
+   "kind": "select",
+   "type": "int",
+   "options": [
+    {
+     "label": "Fill",
+     "value": 0
+    },
+    {
+     "label": "Stretch",
+     "value": 1
+    },
+    {
+     "label": "Tile",
+     "value": 2
+    }
+   ],
+   "pass": "texture-blur.glsl",
+   "passes": [
+    "texture-blur.glsl"
+   ]
+  },
+  {
+   "key": "textureScale",
+   "label": "texture scale",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 5,
+   "step": 0.01,
+   "default": 1,
+   "desc": "zoom (mode 0) or tile repetitions (mode 2)",
+   "pass": "texture-blur.glsl",
+   "passes": [
+    "texture-blur.glsl"
+   ]
+  },
+  {
+   "key": "maxRadius",
+   "label": "blur strength",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.5,
+   "step": 0.001,
+   "default": 0.5,
+   "desc": "maximum blur radius",
+   "pass": "texture-blur.glsl",
+   "passes": [
+    "texture-blur.glsl"
+   ]
+  },
+  {
+   "key": "highlightBlend",
+   "label": "highlight boost",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "linear highlight boost amount",
+   "pass": "texture-blur.glsl",
+   "passes": [
+    "texture-blur.glsl"
+   ]
+  },
+  {
+   "key": "depthInfluence",
+   "label": "texture influence",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.1,
+   "default": 1,
+   "desc": "how much the depth map affects blur strength",
+   "pass": "texture-blur.glsl",
+   "passes": [
+    "texture-blur.glsl"
+   ]
+  },
+  {
+   "key": "debugMask",
+   "label": "Preview texture",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "desc": "visualize the depth map",
+   "random": 0,
+   "pass": "texture-blur.glsl",
+   "passes": [
+    "texture-blur.glsl"
+   ]
+  }
+ ]
+}

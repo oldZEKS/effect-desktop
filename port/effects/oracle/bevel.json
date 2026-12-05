@@ -1,0 +1,86 @@
+{
+ "id": "bevel",
+ "name": "Bevel",
+ "category": "",
+ "file": "bevel.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 9.2454,
+ "p99": 163,
+ "max": 255,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "threshold",
+   "value": 0.75,
+   "min": 0.01,
+   "max": 0.99
+  },
+  {
+   "label": "size",
+   "value": 40,
+   "min": 1,
+   "max": 1000
+  },
+  {
+   "label": "resolution",
+   "value": 4096,
+   "min": 256,
+   "max": 4096
+  },
+  {
+   "label": "depth",
+   "value": 4,
+   "min": 0,
+   "max": 4
+  },
+  {
+   "label": "profile",
+   "value": 0,
+   "min": 0,
+   "max": 18
+  },
+  {
+   "label": "material",
+   "value": 2,
+   "min": 0,
+   "max": 35
+  },
+  {
+   "label": "blend mode",
+   "value": 0,
+   "min": 0,
+   "max": 12
+  },
+  {
+   "label": "opacity",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "inner fill",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "outer fill",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": {
+  "label": "threshold",
+  "from": 0.01,
+  "to": 0.745
+ },
+ "identity": false,
+ "sha256": "7e254d014e3d2af6"
+}

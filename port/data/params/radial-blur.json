@@ -1,0 +1,65 @@
+{
+ "effect": "radial-blur",
+ "name": "Radial blur",
+ "passes": [
+  "radial-blur-v2.glsl"
+ ],
+ "params": [
+  {
+   "key": "center",
+   "label": "center",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -2,
+   "max": 2,
+   "default": [
+    0,
+    -0.5
+   ],
+   "pass": "radial-blur-v2.glsl",
+   "passes": [
+    "radial-blur-v2.glsl"
+   ]
+  },
+  {
+   "key": "angle",
+   "label": "angle",
+   "kind": "scalar",
+   "type": "float",
+   "max": 90,
+   "step": 1,
+   "default": 16,
+   "pass": "radial-blur-v2.glsl",
+   "passes": [
+    "radial-blur-v2.glsl"
+   ]
+  },
+  {
+   "key": "samples",
+   "label": "samples",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 100,
+   "step": 1,
+   "default": 45,
+   "desc": "sample count (quality)",
+   "pass": "radial-blur-v2.glsl",
+   "passes": [
+    "radial-blur-v2.glsl"
+   ]
+  },
+  {
+   "key": "box",
+   "label": "box",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0,
+   "desc": "box blur (instead of Gaussian)",
+   "pass": "radial-blur-v2.glsl",
+   "passes": [
+    "radial-blur-v2.glsl"
+   ]
+  }
+ ]
+}

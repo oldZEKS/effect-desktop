@@ -1,0 +1,46 @@
+{
+ "effect": "blur-sharpen",
+ "name": "Blur/sharp",
+ "passes": [
+  "blur-sharpen.glsl"
+ ],
+ "params": [
+  {
+   "key": "blurriness",
+   "label": "blurriness",
+   "kind": "range",
+   "type": "float",
+   "min": -5,
+   "max": 1,
+   "default": -5,
+   "pass": "blur-sharpen.glsl",
+   "passes": [
+    "blur-sharpen.glsl"
+   ]
+  },
+  {
+   "key": "threshold",
+   "label": "threshold",
+   "kind": "scalar",
+   "type": "float",
+   "step": 0.001,
+   "default": 1,
+   "pass": "blur-sharpen.glsl",
+   "passes": [
+    "blur-sharpen.glsl"
+   ]
+  },
+  {
+   "key": "ringing",
+   "label": "ringing",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0.2,
+   "desc": "ringing allowed",
+   "pass": "blur-sharpen.glsl",
+   "passes": [
+    "blur-sharpen.glsl"
+   ]
+  }
+ ]
+}

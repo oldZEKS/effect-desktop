@@ -1,0 +1,74 @@
+{
+ "effect": "color-balance",
+ "name": "Color balance",
+ "passes": [
+  "color-balance.glsl"
+ ],
+ "params": [
+  {
+   "key": "red",
+   "label": "red",
+   "kind": "scalar",
+   "type": "float",
+   "min": -1,
+   "default": 0.4,
+   "desc": "cyan<->red",
+   "pass": "color-balance.glsl",
+   "passes": [
+    "color-balance.glsl"
+   ]
+  },
+  {
+   "key": "green",
+   "label": "green",
+   "kind": "scalar",
+   "type": "float",
+   "min": -1,
+   "default": -0.7,
+   "desc": "magenta<->green",
+   "pass": "color-balance.glsl",
+   "passes": [
+    "color-balance.glsl"
+   ]
+  },
+  {
+   "key": "blue",
+   "label": "blue",
+   "kind": "scalar",
+   "type": "float",
+   "min": -1,
+   "default": -1,
+   "desc": "yellow<->blue",
+   "pass": "color-balance.glsl",
+   "passes": [
+    "color-balance.glsl"
+   ]
+  },
+  {
+   "key": "keep_luma",
+   "label": "keep luma",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0,
+   "desc": "preserve luminance",
+   "pass": "color-balance.glsl",
+   "passes": [
+    "color-balance.glsl"
+   ]
+  },
+  {
+   "key": "gamma",
+   "label": "gamma",
+   "kind": "range",
+   "type": "float",
+   "min": 0.2,
+   "max": 5,
+   "default": 2,
+   "desc": "working gamma",
+   "pass": "color-balance.glsl",
+   "passes": [
+    "color-balance.glsl"
+   ]
+  }
+ ]
+}

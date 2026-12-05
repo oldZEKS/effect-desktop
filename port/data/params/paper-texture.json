@@ -1,0 +1,739 @@
+{
+ "effect": "paper-texture",
+ "name": "Paper texture",
+ "passes": [
+  "paper-texture-1.glsl",
+  "paper-texture-2.glsl"
+ ],
+ "params": [
+  {
+   "key": "paper_color",
+   "label": "Paper color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.9373,
+    0.9176,
+    0.902
+   ],
+   "random": 0,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "ink_amount",
+   "label": "Ink",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "how much of the image is printed: 0 leaves a blank sheet",
+   "random": 0,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "paper_size",
+   "label": "Sheet size",
+   "kind": "range",
+   "type": "float",
+   "min": 10,
+   "max": 600,
+   "step": 1,
+   "default": 180,
+   "desc": "the short side of the image in millimetres of paper: 100 is a postcard; 210 an A4 sheet. This is the scale of the whole texture",
+   "random": 0,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "grain_angle",
+   "label": "Grain direction",
+   "kind": "range",
+   "type": "float",
+   "min": -180,
+   "max": 180,
+   "step": 1,
+   "default": 95,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "paper_seed",
+   "label": "Seed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 0,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "fiber_length",
+   "label": "Fiber length",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 12,
+   "step": 0.01,
+   "default": 3.2,
+   "desc": "how long the fibers are: their width and the sheet's scale stay as they are; only a bundle is never wider than about a third of its length",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "fiber_width",
+   "label": "Bundle width",
+   "kind": "range",
+   "type": "float",
+   "min": 0.1,
+   "max": 3,
+   "step": 0.01,
+   "default": 1.4,
+   "desc": "the widest bundle",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "width_range",
+   "label": "Width range",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 40,
+   "step": 0.1,
+   "default": 14,
+   "desc": "how many times wider the widest bundle is than the thinnest fiber",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "thin_share",
+   "label": "Thin share",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "0 is as many wide bundles as thin fibers; 1 is mostly thin ones",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "fiber_curl",
+   "label": "Curl",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "fine_count",
+   "label": "Short fibers",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 6,
+   "step": 1,
+   "default": 3,
+   "desc": "how much of the pulp is short broken fiber: the fine grain between the long ones. It shows only close up or in a large export",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "fiber_tone",
+   "label": "Fiber contrast",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.3,
+   "step": 0.001,
+   "default": 0.04,
+   "desc": "how much paler or deeper in color one fiber is than the next",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "fiber_cover",
+   "label": "Density",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 6,
+   "step": 0.05,
+   "default": 3,
+   "desc": "how many fibers lie over each other: more is a denser and more even sheet. Long or thin fibers at a high count cost more to draw",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "fiber_spread",
+   "label": "Spread",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.43,
+   "desc": "0 is all fibers along the grain; 1 is any direction",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "clouds",
+   "label": "Unevenness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.8,
+   "desc": "how unevenly the pulp settled: fibers swell where it gathered into clouds and thin out between them",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "cloud_size",
+   "label": "Cloud size",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 40,
+   "step": 0.1,
+   "default": 4,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "mottle",
+   "label": "Mottling",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.15,
+   "step": 0.001,
+   "default": 0,
+   "desc": "the clouds seen as tone: paler where the pulp gathered and deeper in color between. It is what still shows from far away",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "fiber_height",
+   "label": "Fiber relief",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.2,
+   "step": 0.001,
+   "default": 0.056,
+   "desc": "how high the widest bundle stands: the relief of the whole sheet follows it",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "softness",
+   "label": "Softness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.25,
+   "step": 0.005,
+   "default": 0.09,
+   "desc": "how far light travels inside the sheet: 0.04 is a coated paper; 0.11 an absorbent one. It rounds every fiber",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "colored_fibers",
+   "label": "Amount",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 0.5,
+   "default": 2.5,
+   "desc": "how many fibers of another color lie in a square centimetre: thin ones read as hairs and wide bundles as shives",
+   "random": 0,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "colored_length",
+   "label": "Length",
+   "kind": "range",
+   "type": "float",
+   "min": 0.05,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.05,
+   "desc": "1 leaves them whole: hairs and shives. Lower cuts most of them short; down to specks",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "fiber_color",
+   "label": "Color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.8196,
+    0.7922,
+    0.7529
+   ],
+   "random": 0,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "color_variety",
+   "label": "Color variety",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.03,
+   "desc": "0 is all of them the one color; a little gives a few of another hue; 1 is any hue",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "pattern",
+   "label": "Pattern",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "None",
+     "value": 0
+    },
+    {
+     "label": "Wire mark",
+     "value": 1
+    },
+    {
+     "label": "Laid",
+     "value": 2
+    },
+    {
+     "label": "Linen",
+     "value": 3
+    },
+    {
+     "label": "Canvas",
+     "value": 4
+    },
+    {
+     "label": "Hammered",
+     "value": 5
+    }
+   ],
+   "desc": "what a wire or a mould or an embossing roll left in the sheet. Wire mark and Laid are made with the sheet: Smoothing presses them. Linen; Canvas and Hammered are embossed last: Coating and Smoothing leave them as they are",
+   "random": 0,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "pattern_size",
+   "label": "Pattern size",
+   "kind": "range",
+   "type": "float",
+   "min": 0.15,
+   "max": 8,
+   "step": 0.01,
+   "default": 1,
+   "desc": "one wire; one line; one thread or one dent",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "pattern_depth",
+   "label": "Pattern depth",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.2,
+   "step": 0.001,
+   "default": 0.03,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "felt_height",
+   "label": "Felt mark",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.2,
+   "step": 0.001,
+   "default": 0,
+   "desc": "soft lumps the felt pressed into the wet sheet: the tooth of drawing and watercolor paper",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "felt_size",
+   "label": "Felt size",
+   "kind": "range",
+   "type": "float",
+   "min": 0.3,
+   "max": 6,
+   "step": 0.01,
+   "default": 1.2,
+   "desc": "the largest lump",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "cockle",
+   "label": "Waves",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "waves left by drying the sheet in the air",
+   "random": 0,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "coating",
+   "label": "Coating",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "a layer of fine clay or chalk: it fills the hollows between the fibers first; then covers the fibers and their color. Patterns and felt marks show through it. Ink stays on top of it: no feathering",
+   "random": 0,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "calender",
+   "label": "Smoothing",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "the sheet run between hard rolls: what stands high is pressed flat and the hollows stay. Fibers; Felt mark; Wire mark and Laid are pressed alike. 0.2 is printer paper; 0.7 a hot-pressed sheet; 1 a glazed one. Ink still feathers on it",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "ink_texture",
+   "label": "Ink texture",
+   "kind": "range",
+   "type": "float",
+   "min": -1,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.07,
+   "desc": "above 0 the ink touches the tops of the fibers and misses the hollows like a dry press; below 0 it settles in the hollows like a wash",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "feathering",
+   "label": "Feathering",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "ink creeps along the fibers: edges grow small feathers. Unsized paper feathers most; a coat stops it",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "grain_deform",
+   "label": "Edge ripple",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.01,
+   "default": 1,
+   "desc": "the print shifts a little along the slopes of the sheet: edges ripple where they cross a fiber or a lump",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "absorbency",
+   "label": "Print mottle",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 0.01,
+   "default": 0.1,
+   "desc": "ink takes unevenly: more in the clouds; differently on each fiber; less on fibers of another color",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "light_angle",
+   "label": "Light angle",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 360,
+   "step": 1,
+   "default": 50,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "light_height",
+   "label": "Light height",
+   "kind": "range",
+   "type": "float",
+   "min": 10,
+   "max": 90,
+   "step": 1,
+   "default": 28,
+   "desc": "low light rakes the sheet and deepens the relief; high light flattens it",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "shading",
+   "label": "Shading",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 0.01,
+   "default": 1,
+   "desc": "how strongly the light shows the relief: fibers; felt; pattern and waves together. The heights themselves and the way ink takes do not change",
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "sheen",
+   "label": "Sheen",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "the glare of a broad light on the sheet. It lies toward Light angle: a low light keeps it at the edge and a high light brings it to the middle. Relief breaks it into glints; a smoothed or coated sheet shows it clean",
+   "random": 0,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "ink_sheen",
+   "label": "Ink sheen",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "the same glare on the ink film: printed areas shine where it falls and it shows most on dark ink",
+   "random": 0,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl",
+    "paper-texture-2.glsl"
+   ]
+  },
+  {
+   "key": "fiber_taper",
+   "label": "Thin fibers lower",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.8,
+   "hidden": true,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "fiber_drape",
+   "label": "Drape",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.8,
+   "hidden": true,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "fine_size",
+   "label": "Fines size",
+   "kind": "range",
+   "type": "float",
+   "min": 0.1,
+   "max": 3,
+   "step": 0.01,
+   "default": 0.6,
+   "hidden": true,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "fine_relief",
+   "label": "Fines relief",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.96,
+   "hidden": true,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  },
+  {
+   "key": "fine_width",
+   "label": "Fines width",
+   "kind": "range",
+   "type": "float",
+   "min": 0.05,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.83,
+   "hidden": true,
+   "pass": "paper-texture-1.glsl",
+   "passes": [
+    "paper-texture-1.glsl"
+   ]
+  }
+ ]
+}

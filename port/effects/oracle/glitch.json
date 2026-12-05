@@ -1,0 +1,86 @@
+{
+ "id": "glitch",
+ "name": "Glitch",
+ "category": "Glitch",
+ "file": "glitch.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 25.1283,
+ "p99": 224,
+ "max": 255,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "glitch scale",
+   "value": 3.75,
+   "min": 0,
+   "max": 5
+  },
+  {
+   "label": "offset scale",
+   "value": 3.44,
+   "min": 0,
+   "max": 5
+  },
+  {
+   "label": "angle",
+   "value": 34,
+   "min": 0,
+   "max": 180
+  },
+  {
+   "label": "red shift strength",
+   "value": 0.29,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "green shift strength",
+   "value": 0.29,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "blue shift strength",
+   "value": 0.25,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "red threshold",
+   "value": 0.76,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "green threshold",
+   "value": 0.9,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "bleu threshold",
+   "value": 0.66,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "random seed",
+   "value": 0.365,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": {
+  "label": "glitch scale",
+  "from": 0.38,
+  "to": 3.75
+ },
+ "identity": false,
+ "sha256": "2cf44d8a5cef7943"
+}

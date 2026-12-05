@@ -1,0 +1,22 @@
+{
+ "id": "curves",
+ "name": "Curves",
+ "category": "Adjust",
+ "file": "curves.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 0,
+ "p99": 0,
+ "max": 0,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  }
+ ],
+ "adjusted": null,
+ "identity": true,
+ "sha256": "b7587990d66a07af"
+}

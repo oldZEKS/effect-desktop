@@ -1,0 +1,55 @@
+{
+ "effect": "monochrome",
+ "name": "Monochrome",
+ "passes": [
+  "monochrome.glsl"
+ ],
+ "params": [
+  {
+   "key": "downmix",
+   "label": "(red weight, green weight, blue weight)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -1,
+   "max": 2,
+   "step": 0.001,
+   "default": [
+    0.683,
+    1.155,
+    0.199
+   ],
+   "desc": "RGB weights",
+   "pass": "monochrome.glsl",
+   "passes": [
+    "monochrome.glsl"
+   ]
+  },
+  {
+   "key": "normalize_weights",
+   "label": "normalize weights",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "desc": "normalize weights",
+   "pass": "monochrome.glsl",
+   "passes": [
+    "monochrome.glsl"
+   ]
+  },
+  {
+   "key": "tint_color",
+   "label": "tint color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    1,
+    1,
+    1
+   ],
+   "pass": "monochrome.glsl",
+   "passes": [
+    "monochrome.glsl"
+   ]
+  }
+ ]
+}

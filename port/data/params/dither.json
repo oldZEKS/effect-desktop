@@ -1,0 +1,187 @@
+{
+ "effect": "dither",
+ "name": "Dither",
+ "passes": [
+  "dither-v3.glsl"
+ ],
+ "params": [
+  {
+   "key": "pattern_type",
+   "label": "pattern type",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 22,
+   "step": 1,
+   "default": 0,
+   "desc": "Dither Pattern (0=Random, 1=Bayer16x16, 2=XOR, 3=ADD, 4=Bayer2x2, 5=Bayer4x4, 6=Bayer8x8, 7=HatchH, 8=HatchV, 9=HatchR, 10=HatchL, 11=CrossHatchH, 12=CrossHatchV, 13=ZigzagH4x4, 14=ZigzagV4x4, 15=ZigzagH8x8, 16=ZigzagV8x8, 17=Checkerboard, 18=Fishnet, 19=Dot4x4, 20=Dot8x8, 21=Halftone, 22=Square4x4)",
+   "pass": "dither-v3.glsl",
+   "passes": [
+    "dither-v3.glsl"
+   ]
+  },
+  {
+   "key": "palette_type",
+   "label": "Color Palette",
+   "kind": "select",
+   "type": "float",
+   "default": 0,
+   "options": [
+    {
+     "label": "Adaptive",
+     "value": 0
+    },
+    {
+     "label": "Elevate",
+     "value": 1
+    },
+    {
+     "label": "Primaries",
+     "value": 2
+    },
+    {
+     "label": "Imperial",
+     "value": 3
+    },
+    {
+     "label": "Galaxy",
+     "value": 4
+    },
+    {
+     "label": "Ocean",
+     "value": 5
+    },
+    {
+     "label": "Sepia",
+     "value": 6
+    },
+    {
+     "label": "Neon",
+     "value": 7
+    },
+    {
+     "label": "Monochrome",
+     "value": 8
+    },
+    {
+     "label": "Wildberry",
+     "value": 9
+    },
+    {
+     "label": "Crystals",
+     "value": 10
+    },
+    {
+     "label": "Faded",
+     "value": 11
+    },
+    {
+     "label": "Sunny",
+     "value": 12
+    }
+   ],
+   "pass": "dither-v3.glsl",
+   "passes": [
+    "dither-v3.glsl"
+   ]
+  },
+  {
+   "key": "palette_editor",
+   "label": "Palette",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0,
+   "random": 0,
+   "pass": "dither-v3.glsl",
+   "passes": [
+    "dither-v3.glsl"
+   ]
+  },
+  {
+   "key": "js_palette",
+   "label": "js palette",
+   "kind": "color",
+   "type": "vec3",
+   "array": 18,
+   "pass": "dither-v3.glsl",
+   "passes": [
+    "dither-v3.glsl"
+   ]
+  },
+  {
+   "key": "color_count",
+   "label": "color count",
+   "kind": "range",
+   "type": "float",
+   "min": 2,
+   "max": 18,
+   "step": 1,
+   "default": 18,
+   "desc": "Number of Colors",
+   "pass": "dither-v3.glsl",
+   "passes": [
+    "dither-v3.glsl"
+   ]
+  },
+  {
+   "key": "distance_mode",
+   "label": "distance mode",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 1,
+   "default": 2,
+   "desc": "Color Distance (0=RGB, 1=Luma, 2=OKLab)",
+   "pass": "dither-v3.glsl",
+   "passes": [
+    "dither-v3.glsl"
+   ]
+  },
+  {
+   "key": "dither_strength",
+   "label": "dither strength",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.1,
+   "default": 2,
+   "desc": "Dither Strength",
+   "pass": "dither-v3.glsl",
+   "passes": [
+    "dither-v3.glsl"
+   ]
+  },
+  {
+   "key": "gamma",
+   "label": "gamma",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 5,
+   "step": 0.1,
+   "default": 1.6,
+   "desc": "Gamma Correction",
+   "pass": "dither-v3.glsl",
+   "passes": [
+    "dither-v3.glsl"
+   ]
+  },
+  {
+   "key": "pixelStep",
+   "label": "pixelStep",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 4,
+   "step": 1,
+   "default": 2,
+   "desc": "Pixelation Step (Log2)",
+   "pass": "dither-v3.glsl",
+   "passes": [
+    "dither-v3.glsl"
+   ]
+  }
+ ]
+}

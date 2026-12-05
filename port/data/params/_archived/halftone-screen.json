@@ -1,0 +1,66 @@
+{
+ "effect": "halftone-screen",
+ "name": "Halftone screen",
+ "passes": [
+  "halftone-screen.glsl"
+ ],
+ "params": [
+  {
+   "key": "dot_scale",
+   "label": "dot scale",
+   "kind": "scalar",
+   "type": "float",
+   "max": 10,
+   "default": 4.2,
+   "desc": "scale (logarithmic)",
+   "pass": "halftone-screen.glsl",
+   "passes": [
+    "halftone-screen.glsl"
+   ]
+  },
+  {
+   "key": "smoothness",
+   "label": "smoothness",
+   "kind": "scalar",
+   "type": "float",
+   "max": 10,
+   "default": 1,
+   "pass": "halftone-screen.glsl",
+   "passes": [
+    "halftone-screen.glsl"
+   ]
+  },
+  {
+   "key": "angles",
+   "label": "(cyan angle, magenta angle, yellow angle, black angle)",
+   "kind": "color",
+   "type": "vec4",
+   "max": 90,
+   "step": 1,
+   "default": [
+    15,
+    75,
+    0,
+    45
+   ],
+   "desc": "screen angles",
+   "pass": "halftone-screen.glsl",
+   "passes": [
+    "halftone-screen.glsl"
+   ]
+  },
+  {
+   "key": "cmykEnabled",
+   "label": "CMYK separation",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "desc": "CMYK mode",
+   "pass": "halftone-screen.glsl",
+   "passes": [
+    "halftone-screen.glsl"
+   ]
+  }
+ ],
+ "archived": true
+}

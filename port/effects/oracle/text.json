@@ -1,0 +1,68 @@
+{
+ "id": "text",
+ "name": "Text",
+ "category": "Overlay",
+ "file": "text.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 0,
+ "p99": 0,
+ "max": 0,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Size",
+   "value": 0.453,
+   "min": 0.01,
+   "max": 0.6
+  },
+  {
+   "label": "Rotation",
+   "value": 180,
+   "min": -360,
+   "max": 360
+  },
+  {
+   "label": "Line Height",
+   "value": 2.4,
+   "min": 0.5,
+   "max": 3
+  },
+  {
+   "label": "Letter Spacing",
+   "value": 0.425,
+   "min": -0.1,
+   "max": 0.6
+  },
+  {
+   "label": "Opacity",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Stroke Width",
+   "value": 0,
+   "min": 0,
+   "max": 30
+  },
+  {
+   "label": "Blend",
+   "value": 0,
+   "min": 0,
+   "max": 23
+  }
+ ],
+ "adjusted": {
+  "label": "Letter Spacing",
+  "from": 0,
+  "to": 0.42499999999999993
+ },
+ "identity": true,
+ "sha256": "4bb3191efb3b5981"
+}

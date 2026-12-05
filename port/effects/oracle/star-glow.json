@@ -1,0 +1,94 @@
+{
+ "id": "star-glow",
+ "name": "Star glow",
+ "category": "Film",
+ "file": "star-glow.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 9.5532,
+ "p99": 99,
+ "max": 179,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "threshold",
+   "value": 0.5,
+   "min": 0,
+   "max": 4
+  },
+  {
+   "label": "knee",
+   "value": 0.05,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "label": "intensity",
+   "value": 0.5,
+   "min": 0,
+   "max": 4
+  },
+  {
+   "label": "highlight boost",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "streaks",
+   "value": 3,
+   "min": 1,
+   "max": 8
+  },
+  {
+   "label": "sample count",
+   "value": 30,
+   "min": 10,
+   "max": 60
+  },
+  {
+   "label": "length",
+   "value": 80,
+   "min": 0.5,
+   "max": 200
+  },
+  {
+   "label": "alternate",
+   "value": 1,
+   "min": 0.1,
+   "max": 1
+  },
+  {
+   "label": "falloff",
+   "value": 0.45,
+   "min": 0.1,
+   "max": 1.5
+  },
+  {
+   "label": "angle deg",
+   "value": 0,
+   "min": -180,
+   "max": 180
+  },
+  {
+   "label": "Colorize",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Gradient shift",
+   "value": 0,
+   "min": -1,
+   "max": 1
+  }
+ ],
+ "adjusted": null,
+ "identity": false,
+ "sha256": "8215ad6831193e35"
+}

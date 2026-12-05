@@ -1,0 +1,60 @@
+{
+ "effect": "vignette",
+ "name": "Vignette",
+ "passes": [
+  "vignette.glsl"
+ ],
+ "params": [
+  {
+   "key": "strength",
+   "label": "strength",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0.04,
+   "pass": "vignette.glsl",
+   "passes": [
+    "vignette.glsl"
+   ]
+  },
+  {
+   "key": "size",
+   "label": "size",
+   "kind": "range",
+   "type": "float",
+   "min": 0.01,
+   "max": 2,
+   "default": 0.8,
+   "pass": "vignette.glsl",
+   "passes": [
+    "vignette.glsl"
+   ]
+  },
+  {
+   "key": "falloff",
+   "label": "falloff",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 10,
+   "default": 3.5,
+   "desc": "falloff power",
+   "pass": "vignette.glsl",
+   "passes": [
+    "vignette.glsl"
+   ]
+  },
+  {
+   "key": "invert",
+   "label": "invert",
+   "kind": "scalar",
+   "type": "float",
+   "default": -1,
+   "desc": "inverse (correct vignetting)",
+   "pass": "vignette.glsl",
+   "passes": [
+    "vignette.glsl"
+   ]
+  }
+ ],
+ "archived": true
+}

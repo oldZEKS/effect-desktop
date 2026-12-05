@@ -1,0 +1,64 @@
+{
+ "id": "motion-trails",
+ "name": "Motion trails",
+ "category": "",
+ "file": "motion-trails.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 22.0272,
+ "p99": 165,
+ "max": 230,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "threshold",
+   "value": 0.75,
+   "min": 0,
+   "max": 4
+  },
+  {
+   "label": "knee",
+   "value": 0.12,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "label": "dimming",
+   "value": 0.06,
+   "min": 0,
+   "max": 0.5
+  },
+  {
+   "label": "shake",
+   "value": 0.15,
+   "min": 0,
+   "max": 5
+  },
+  {
+   "label": "shake speed",
+   "value": 5,
+   "min": 0,
+   "max": 10
+  },
+  {
+   "label": "intensity",
+   "value": 1,
+   "min": 0,
+   "max": 3
+  },
+  {
+   "label": "source dim",
+   "value": 0.75,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": null,
+ "identity": false,
+ "sha256": "eebf5e97862e4538"
+}

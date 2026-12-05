@@ -1,0 +1,130 @@
+{
+ "effect": "ntsc",
+ "name": "NTSC",
+ "passes": [
+  "ntsc-1.glsl",
+  "ntsc-2.glsl",
+  "ntsc-3.glsl"
+ ],
+ "params": [
+  {
+   "key": "WINDOW_RADIUS",
+   "label": "ringing",
+   "kind": "range",
+   "type": "int",
+   "min": 5,
+   "max": 30,
+   "step": 1,
+   "default": 20,
+   "pass": "ntsc-1.glsl",
+   "passes": [
+    "ntsc-1.glsl",
+    "ntsc-2.glsl",
+    "ntsc-3.glsl"
+   ]
+  },
+  {
+   "key": "NTSC_SCALE",
+   "label": "encoding",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 5,
+   "step": 0.1,
+   "default": 1,
+   "pass": "ntsc-1.glsl",
+   "passes": [
+    "ntsc-1.glsl",
+    "ntsc-3.glsl"
+   ]
+  },
+  {
+   "key": "NOISE_STRENGTH",
+   "label": "noise",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.01,
+   "pass": "ntsc-1.glsl",
+   "passes": [
+    "ntsc-1.glsl",
+    "ntsc-3.glsl"
+   ]
+  },
+  {
+   "key": "SATURATION",
+   "label": "saturation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 5,
+   "step": 0.1,
+   "default": 2,
+   "pass": "ntsc-1.glsl",
+   "passes": [
+    "ntsc-1.glsl",
+    "ntsc-3.glsl"
+   ]
+  },
+  {
+   "key": "WINDOW_BIAS",
+   "label": "smear",
+   "kind": "range",
+   "type": "float",
+   "min": -0.2,
+   "max": 0.2,
+   "step": 0.01,
+   "default": 0,
+   "pass": "ntsc-1.glsl",
+   "passes": [
+    "ntsc-1.glsl",
+    "ntsc-2.glsl",
+    "ntsc-3.glsl"
+   ]
+  },
+  {
+   "key": "YLOWPASS_WAVELENGTH",
+   "label": "fringes",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 20,
+   "step": 0.5,
+   "default": 1,
+   "pass": "ntsc-1.glsl",
+   "passes": [
+    "ntsc-1.glsl"
+   ]
+  },
+  {
+   "key": "ILOWPASS_WAVELENGTH",
+   "label": "color 1",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 20,
+   "step": 0.5,
+   "default": 8,
+   "pass": "ntsc-1.glsl",
+   "passes": [
+    "ntsc-1.glsl"
+   ]
+  },
+  {
+   "key": "QLOWPASS_WAVELENGTH",
+   "label": "color 2",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 20,
+   "step": 0.5,
+   "default": 11,
+   "pass": "ntsc-1.glsl",
+   "passes": [
+    "ntsc-1.glsl"
+   ]
+  }
+ ]
+}

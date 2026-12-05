@@ -1,0 +1,218 @@
+{
+ "id": "risograph",
+ "name": "Risograph",
+ "category": "Print",
+ "file": "risograph.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 51.2068,
+ "p99": 215,
+ "max": 252,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Grain scale",
+   "value": 2.28,
+   "min": 0.1,
+   "max": 3
+  },
+  {
+   "label": "Grain opacity",
+   "value": 0.85,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Grain softness",
+   "value": 0.5,
+   "min": 0,
+   "max": 0.5
+  },
+  {
+   "label": "Grain contrast",
+   "value": 1,
+   "min": 0.5,
+   "max": 3
+  },
+  {
+   "label": "Color 1",
+   "value": 20,
+   "min": 0,
+   "max": 34
+  },
+  {
+   "label": "Ink 1 reds",
+   "value": -0.78,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 1 yellows",
+   "value": 1.9,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 1 greens",
+   "value": 3,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 1 cyans",
+   "value": 3,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 1 blues",
+   "value": 3,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 1 magentas",
+   "value": 3,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Color 2",
+   "value": 4,
+   "min": 0,
+   "max": 34
+  },
+  {
+   "label": "Ink 2 reds",
+   "value": 2.08,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 2 yellows",
+   "value": 1.5,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 2 greens",
+   "value": -2,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 2 cyans",
+   "value": -0.5,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 2 blues",
+   "value": 0.96,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 2 magentas",
+   "value": -2,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Color 3",
+   "value": 13,
+   "min": 0,
+   "max": 34
+  },
+  {
+   "label": "Ink 3 reds",
+   "value": 0.44,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 3 yellows",
+   "value": -2,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 3 greens",
+   "value": 3,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 3 cyans",
+   "value": 3,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 3 blues",
+   "value": 3,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 3 magentas",
+   "value": 3,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Color 4",
+   "value": 0,
+   "min": 0,
+   "max": 34
+  },
+  {
+   "label": "Ink 4 reds",
+   "value": 0.4,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 4 yellows",
+   "value": 0.6,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 4 greens",
+   "value": 0.4,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 4 cyans",
+   "value": 0.6,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 4 blues",
+   "value": 0.2,
+   "min": -2,
+   "max": 3
+  },
+  {
+   "label": "Ink 4 magentas",
+   "value": 0.8,
+   "min": -2,
+   "max": 3
+  }
+ ],
+ "adjusted": {
+  "label": "Grain scale",
+  "from": 0.18,
+  "to": 2.275
+ },
+ "identity": false,
+ "sha256": "b69c9edbb559407a"
+}

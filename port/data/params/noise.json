@@ -1,0 +1,121 @@
+{
+ "effect": "noise",
+ "name": "Noise",
+ "passes": [
+  "noise.glsl"
+ ],
+ "params": [
+  {
+   "key": "strength",
+   "label": "amount",
+   "kind": "scalar",
+   "type": "float",
+   "max": 3,
+   "default": 0.9,
+   "desc": "Amount (log)",
+   "pass": "noise.glsl",
+   "passes": [
+    "noise.glsl"
+   ]
+  },
+  {
+   "key": "grainSize",
+   "label": "size",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 3,
+   "default": 1,
+   "desc": "Grain size in pixels",
+   "pass": "noise.glsl",
+   "passes": [
+    "noise.glsl"
+   ]
+  },
+  {
+   "key": "minGrain",
+   "label": "floor",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.3,
+   "default": 0.02,
+   "desc": "Minimum grain floor",
+   "pass": "noise.glsl",
+   "passes": [
+    "noise.glsl"
+   ]
+  },
+  {
+   "key": "chroma",
+   "label": "chroma",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "default": 0.8,
+   "desc": "Colour contrast",
+   "pass": "noise.glsl",
+   "passes": [
+    "noise.glsl"
+   ]
+  },
+  {
+   "key": "shadowWeight",
+   "label": "shadow",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "default": 1,
+   "desc": "Shadow grain",
+   "pass": "noise.glsl",
+   "passes": [
+    "noise.glsl"
+   ]
+  },
+  {
+   "key": "midWeight",
+   "label": "mid-tone",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "desc": "Mid-tone grain",
+   "pass": "noise.glsl",
+   "passes": [
+    "noise.glsl"
+   ]
+  },
+  {
+   "key": "highlightWeight",
+   "label": "highlight",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "default": 0.8,
+   "desc": "Highlight grain",
+   "pass": "noise.glsl",
+   "passes": [
+    "noise.glsl"
+   ]
+  },
+  {
+   "key": "grainSpeed",
+   "label": "speed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 60,
+   "step": 1,
+   "default": 0,
+   "desc": "Animation speed",
+   "pass": "noise.glsl",
+   "passes": [
+    "noise.glsl"
+   ]
+  }
+ ]
+}

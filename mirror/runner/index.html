@@ -1,0 +1,22 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>shader runner</title>
+<style>html,body{margin:0;background:#111;color:#888;font:12px monospace}canvas{width:512px;height:512px;image-rendering:pixelated}#log{padding:8px;white-space:pre-wrap}</style>
+<canvas id="view" width="1024" height="1024"></canvas>
+<div id="log">loading</div>
+<script src="/runner/runner.js"></script>
+<script>
+(async () => {
+  const log = document.getElementById('log');
+  const view = document.getElementById('view');
+  try {
+    const i = await RE.init();
+    log.textContent = `${i.renderer}\n${i.version}\ntextures ${i.textures}`;
+    window.READY = true;
+  } catch (e) {
+    log.textContent = 'FAIL ' + (e && e.message || e);
+    window.READY = false;
+  }
+  window.SHOW = (dataUrl) => new Promise((res) => { const im = new Image(); im.onload = () => { const c = view.getContext('2d'); c.clearRect(0, 0, 1024, 1024); c.drawImage(im, 0, 0); res(true); }; im.src = dataUrl; });
+})();
+</script>

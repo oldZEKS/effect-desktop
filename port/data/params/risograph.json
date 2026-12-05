@@ -1,0 +1,971 @@
+{
+ "effect": "risograph",
+ "name": "Risograph",
+ "passes": [
+  "risograph.glsl"
+ ],
+ "params": [
+  {
+   "key": "u_paperColor",
+   "label": "Paper color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.96,
+    0.945,
+    0.91
+   ],
+   "desc": "off-white / cream stock",
+   "random": 0,
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_grainScale",
+   "label": "Grain scale",
+   "kind": "range",
+   "type": "float",
+   "min": 0.1,
+   "max": 3,
+   "step": 0.01,
+   "default": 0.18,
+   "desc": "grain plate zoom (PS Pattern Overlay scale)",
+   "random": 0,
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_grainOpacity",
+   "label": "Grain opacity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.85,
+   "desc": "Pattern Overlay opacity (PS default 50%)",
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_grainSoftness",
+   "label": "Grain softness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.5,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "0 = true PS Hard Mix step",
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_grainContrast",
+   "label": "Grain contrast",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 3,
+   "step": 0.01,
+   "default": 1,
+   "desc": "stretch grain around mid-grey; widens the tone range that speckles",
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch1_on",
+   "label": "Ink 1",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "random": 0,
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch1_ink",
+   "label": "Color 1",
+   "kind": "select",
+   "type": "int",
+   "default": 20,
+   "options": [
+    {
+     "label": "Black",
+     "value": 0
+    },
+    {
+     "label": "Black Simulated",
+     "value": 1
+    },
+    {
+     "label": "Risofederal Blue",
+     "value": 2
+    },
+    {
+     "label": "Medium Blue",
+     "value": 3
+    },
+    {
+     "label": "Blue",
+     "value": 4
+    },
+    {
+     "label": "Cornflower",
+     "value": 5
+    },
+    {
+     "label": "Aqua",
+     "value": 6
+    },
+    {
+     "label": "Mint",
+     "value": 7
+    },
+    {
+     "label": "Teal",
+     "value": 8
+    },
+    {
+     "label": "Hunter Green",
+     "value": 9
+    },
+    {
+     "label": "Green",
+     "value": 10
+    },
+    {
+     "label": "Kelly Green",
+     "value": 11
+    },
+    {
+     "label": "Moss",
+     "value": 12
+    },
+    {
+     "label": "Yellow",
+     "value": 13
+    },
+    {
+     "label": "Sunflower",
+     "value": 14
+    },
+    {
+     "label": "Melon",
+     "value": 15
+    },
+    {
+     "label": "Apricot",
+     "value": 16
+    },
+    {
+     "label": "Orange",
+     "value": 17
+    },
+    {
+     "label": "Red",
+     "value": 18
+    },
+    {
+     "label": "Coral",
+     "value": 19
+    },
+    {
+     "label": "Bright Red",
+     "value": 20
+    },
+    {
+     "label": "Marine Red",
+     "value": 21
+    },
+    {
+     "label": "Burgundy",
+     "value": 22
+    },
+    {
+     "label": "Violet",
+     "value": 23
+    },
+    {
+     "label": "Grape",
+     "value": 24
+    },
+    {
+     "label": "Purple",
+     "value": 25
+    },
+    {
+     "label": "Brown",
+     "value": 26
+    },
+    {
+     "label": "Light Grey",
+     "value": 27
+    },
+    {
+     "label": "Flat Gold",
+     "value": 28
+    },
+    {
+     "label": "Metallic Gold",
+     "value": 29
+    },
+    {
+     "label": "Fluorescent Pink",
+     "value": 30
+    },
+    {
+     "label": "Fluorescent Orange",
+     "value": 31
+    },
+    {
+     "label": "Fluorescent Red",
+     "value": 32
+    },
+    {
+     "label": "Fluorescent Yellow",
+     "value": 33
+    },
+    {
+     "label": "Fluorescent Green",
+     "value": 34
+    }
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch1_bwA",
+   "label": "(Ink 1 reds, Ink 1 yellows, Ink 1 greens)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -2,
+   "max": 3,
+   "step": 0.01,
+   "default": [
+    -0.78,
+    1.9,
+    3
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch1_bwB",
+   "label": "(Ink 1 cyans, Ink 1 blues, Ink 1 magentas)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -2,
+   "max": 3,
+   "step": 0.01,
+   "default": [
+    3,
+    3,
+    3
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch1_reg",
+   "label": "Ink 1 shift",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -0.01,
+   "max": 0.01,
+   "step": 0.001,
+   "default": [
+    0,
+    0
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch2_on",
+   "label": "Ink 2",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "random": 0,
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch2_ink",
+   "label": "Color 2",
+   "kind": "select",
+   "type": "int",
+   "default": 4,
+   "options": [
+    {
+     "label": "Black",
+     "value": 0
+    },
+    {
+     "label": "Black Simulated",
+     "value": 1
+    },
+    {
+     "label": "Risofederal Blue",
+     "value": 2
+    },
+    {
+     "label": "Medium Blue",
+     "value": 3
+    },
+    {
+     "label": "Blue",
+     "value": 4
+    },
+    {
+     "label": "Cornflower",
+     "value": 5
+    },
+    {
+     "label": "Aqua",
+     "value": 6
+    },
+    {
+     "label": "Mint",
+     "value": 7
+    },
+    {
+     "label": "Teal",
+     "value": 8
+    },
+    {
+     "label": "Hunter Green",
+     "value": 9
+    },
+    {
+     "label": "Green",
+     "value": 10
+    },
+    {
+     "label": "Kelly Green",
+     "value": 11
+    },
+    {
+     "label": "Moss",
+     "value": 12
+    },
+    {
+     "label": "Yellow",
+     "value": 13
+    },
+    {
+     "label": "Sunflower",
+     "value": 14
+    },
+    {
+     "label": "Melon",
+     "value": 15
+    },
+    {
+     "label": "Apricot",
+     "value": 16
+    },
+    {
+     "label": "Orange",
+     "value": 17
+    },
+    {
+     "label": "Red",
+     "value": 18
+    },
+    {
+     "label": "Coral",
+     "value": 19
+    },
+    {
+     "label": "Bright Red",
+     "value": 20
+    },
+    {
+     "label": "Marine Red",
+     "value": 21
+    },
+    {
+     "label": "Burgundy",
+     "value": 22
+    },
+    {
+     "label": "Violet",
+     "value": 23
+    },
+    {
+     "label": "Grape",
+     "value": 24
+    },
+    {
+     "label": "Purple",
+     "value": 25
+    },
+    {
+     "label": "Brown",
+     "value": 26
+    },
+    {
+     "label": "Light Grey",
+     "value": 27
+    },
+    {
+     "label": "Flat Gold",
+     "value": 28
+    },
+    {
+     "label": "Metallic Gold",
+     "value": 29
+    },
+    {
+     "label": "Fluorescent Pink",
+     "value": 30
+    },
+    {
+     "label": "Fluorescent Orange",
+     "value": 31
+    },
+    {
+     "label": "Fluorescent Red",
+     "value": 32
+    },
+    {
+     "label": "Fluorescent Yellow",
+     "value": 33
+    },
+    {
+     "label": "Fluorescent Green",
+     "value": 34
+    }
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch2_bwA",
+   "label": "(Ink 2 reds, Ink 2 yellows, Ink 2 greens)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -2,
+   "max": 3,
+   "step": 0.01,
+   "default": [
+    2.08,
+    1.5,
+    -2
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch2_bwB",
+   "label": "(Ink 2 cyans, Ink 2 blues, Ink 2 magentas)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -2,
+   "max": 3,
+   "step": 0.01,
+   "default": [
+    -0.5,
+    0.96,
+    -2
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch2_reg",
+   "label": "Ink 2 shift",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -0.01,
+   "max": 0.01,
+   "step": 0.001,
+   "default": [
+    0,
+    -0.002
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch3_on",
+   "label": "Ink 3",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "random": 0,
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch3_ink",
+   "label": "Color 3",
+   "kind": "select",
+   "type": "int",
+   "default": 13,
+   "options": [
+    {
+     "label": "Black",
+     "value": 0
+    },
+    {
+     "label": "Black Simulated",
+     "value": 1
+    },
+    {
+     "label": "Risofederal Blue",
+     "value": 2
+    },
+    {
+     "label": "Medium Blue",
+     "value": 3
+    },
+    {
+     "label": "Blue",
+     "value": 4
+    },
+    {
+     "label": "Cornflower",
+     "value": 5
+    },
+    {
+     "label": "Aqua",
+     "value": 6
+    },
+    {
+     "label": "Mint",
+     "value": 7
+    },
+    {
+     "label": "Teal",
+     "value": 8
+    },
+    {
+     "label": "Hunter Green",
+     "value": 9
+    },
+    {
+     "label": "Green",
+     "value": 10
+    },
+    {
+     "label": "Kelly Green",
+     "value": 11
+    },
+    {
+     "label": "Moss",
+     "value": 12
+    },
+    {
+     "label": "Yellow",
+     "value": 13
+    },
+    {
+     "label": "Sunflower",
+     "value": 14
+    },
+    {
+     "label": "Melon",
+     "value": 15
+    },
+    {
+     "label": "Apricot",
+     "value": 16
+    },
+    {
+     "label": "Orange",
+     "value": 17
+    },
+    {
+     "label": "Red",
+     "value": 18
+    },
+    {
+     "label": "Coral",
+     "value": 19
+    },
+    {
+     "label": "Bright Red",
+     "value": 20
+    },
+    {
+     "label": "Marine Red",
+     "value": 21
+    },
+    {
+     "label": "Burgundy",
+     "value": 22
+    },
+    {
+     "label": "Violet",
+     "value": 23
+    },
+    {
+     "label": "Grape",
+     "value": 24
+    },
+    {
+     "label": "Purple",
+     "value": 25
+    },
+    {
+     "label": "Brown",
+     "value": 26
+    },
+    {
+     "label": "Light Grey",
+     "value": 27
+    },
+    {
+     "label": "Flat Gold",
+     "value": 28
+    },
+    {
+     "label": "Metallic Gold",
+     "value": 29
+    },
+    {
+     "label": "Fluorescent Pink",
+     "value": 30
+    },
+    {
+     "label": "Fluorescent Orange",
+     "value": 31
+    },
+    {
+     "label": "Fluorescent Red",
+     "value": 32
+    },
+    {
+     "label": "Fluorescent Yellow",
+     "value": 33
+    },
+    {
+     "label": "Fluorescent Green",
+     "value": 34
+    }
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch3_bwA",
+   "label": "(Ink 3 reds, Ink 3 yellows, Ink 3 greens)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -2,
+   "max": 3,
+   "step": 0.01,
+   "default": [
+    0.44,
+    -2,
+    3
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch3_bwB",
+   "label": "(Ink 3 cyans, Ink 3 blues, Ink 3 magentas)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -2,
+   "max": 3,
+   "step": 0.01,
+   "default": [
+    3,
+    3,
+    3
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch3_reg",
+   "label": "Ink 3 shift",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -0.01,
+   "max": 0.01,
+   "step": 0.001,
+   "default": [
+    0.003,
+    -0.001
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch4_on",
+   "label": "Ink 4",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "random": 0,
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch4_ink",
+   "label": "Color 4",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Black",
+     "value": 0
+    },
+    {
+     "label": "Black Simulated",
+     "value": 1
+    },
+    {
+     "label": "Risofederal Blue",
+     "value": 2
+    },
+    {
+     "label": "Medium Blue",
+     "value": 3
+    },
+    {
+     "label": "Blue",
+     "value": 4
+    },
+    {
+     "label": "Cornflower",
+     "value": 5
+    },
+    {
+     "label": "Aqua",
+     "value": 6
+    },
+    {
+     "label": "Mint",
+     "value": 7
+    },
+    {
+     "label": "Teal",
+     "value": 8
+    },
+    {
+     "label": "Hunter Green",
+     "value": 9
+    },
+    {
+     "label": "Green",
+     "value": 10
+    },
+    {
+     "label": "Kelly Green",
+     "value": 11
+    },
+    {
+     "label": "Moss",
+     "value": 12
+    },
+    {
+     "label": "Yellow",
+     "value": 13
+    },
+    {
+     "label": "Sunflower",
+     "value": 14
+    },
+    {
+     "label": "Melon",
+     "value": 15
+    },
+    {
+     "label": "Apricot",
+     "value": 16
+    },
+    {
+     "label": "Orange",
+     "value": 17
+    },
+    {
+     "label": "Red",
+     "value": 18
+    },
+    {
+     "label": "Coral",
+     "value": 19
+    },
+    {
+     "label": "Bright Red",
+     "value": 20
+    },
+    {
+     "label": "Marine Red",
+     "value": 21
+    },
+    {
+     "label": "Burgundy",
+     "value": 22
+    },
+    {
+     "label": "Violet",
+     "value": 23
+    },
+    {
+     "label": "Grape",
+     "value": 24
+    },
+    {
+     "label": "Purple",
+     "value": 25
+    },
+    {
+     "label": "Brown",
+     "value": 26
+    },
+    {
+     "label": "Light Grey",
+     "value": 27
+    },
+    {
+     "label": "Flat Gold",
+     "value": 28
+    },
+    {
+     "label": "Metallic Gold",
+     "value": 29
+    },
+    {
+     "label": "Fluorescent Pink",
+     "value": 30
+    },
+    {
+     "label": "Fluorescent Orange",
+     "value": 31
+    },
+    {
+     "label": "Fluorescent Red",
+     "value": 32
+    },
+    {
+     "label": "Fluorescent Yellow",
+     "value": 33
+    },
+    {
+     "label": "Fluorescent Green",
+     "value": 34
+    }
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch4_bwA",
+   "label": "(Ink 4 reds, Ink 4 yellows, Ink 4 greens)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -2,
+   "max": 3,
+   "step": 0.01,
+   "default": [
+    0.4,
+    0.6,
+    0.4
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch4_bwB",
+   "label": "(Ink 4 cyans, Ink 4 blues, Ink 4 magentas)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -2,
+   "max": 3,
+   "step": 0.01,
+   "default": [
+    0.6,
+    0.2,
+    0.8
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  },
+  {
+   "key": "u_ch4_reg",
+   "label": "Ink 4 shift",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -0.01,
+   "max": 0.01,
+   "step": 0.001,
+   "default": [
+    0,
+    0
+   ],
+   "pass": "risograph.glsl",
+   "passes": [
+    "risograph.glsl"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "effect": "emboss",
+ "name": "Emboss",
+ "passes": [
+  "emboss.glsl"
+ ],
+ "params": [
+  {
+   "key": "scale",
+   "label": "scale",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 10,
+   "step": 0.1,
+   "default": 4,
+   "pass": "emboss.glsl",
+   "passes": [
+    "emboss.glsl"
+   ]
+  },
+  {
+   "key": "matcapIndex",
+   "label": "color",
+   "kind": "range",
+   "type": "int",
+   "min": 0,
+   "max": 35,
+   "step": 1,
+   "default": 30,
+   "desc": "atlas tile index (0..3)",
+   "pass": "emboss.glsl",
+   "passes": [
+    "emboss.glsl"
+   ]
+  },
+  {
+   "key": "uPose",
+   "label": "light direction",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -3.14,
+   "max": 3.14,
+   "step": 0.01,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "base rotation angles in radians (yaw, pitch)",
+   "pass": "emboss.glsl",
+   "passes": [
+    "emboss.glsl"
+   ]
+  },
+  {
+   "key": "uSpin",
+   "label": "light animation",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1,
+   "max": 1,
+   "step": 0.01,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "angular velocity in radians/sec (trackball axis from XY)",
+   "pass": "emboss.glsl",
+   "passes": [
+    "emboss.glsl"
+   ]
+  },
+  {
+   "key": "shadowVector",
+   "label": "shadow direction",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -20,
+   "max": 20,
+   "step": 0.5,
+   "default": [
+    3,
+    3
+   ],
+   "desc": "shadow direction (xy) and distance=|vec| in pixels",
+   "pass": "emboss.glsl",
+   "passes": [
+    "emboss.glsl"
+   ]
+  },
+  {
+   "key": "lockShadowToRotation",
+   "label": "lock shadow",
+   "kind": "scalar",
+   "type": "float",
+   "desc": "lock shadow vector to rotation",
+   "pass": "emboss.glsl",
+   "passes": [
+    "emboss.glsl"
+   ]
+  },
+  {
+   "key": "shadowStrength",
+   "label": "shadow intensity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.1,
+   "default": 0.5,
+   "desc": "shadow casting intensity from raised areas",
+   "pass": "emboss.glsl",
+   "passes": [
+    "emboss.glsl"
+   ]
+  },
+  {
+   "key": "shadowBlur",
+   "label": "shadow blur",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 10,
+   "step": 0.5,
+   "default": 0,
+   "desc": "shadow blur radius in pixels (0 disables blur)",
+   "pass": "emboss.glsl",
+   "passes": [
+    "emboss.glsl"
+   ]
+  },
+  {
+   "key": "highlightStrength",
+   "label": "highlight intensity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.1,
+   "default": 0.3,
+   "desc": "highlight intensity on opposite side of shadows",
+   "pass": "emboss.glsl",
+   "passes": [
+    "emboss.glsl"
+   ]
+  },
+  {
+   "key": "highlightDistance",
+   "label": "highlight distance",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 20,
+   "step": 0.5,
+   "default": 2,
+   "desc": "highlight distance in pixels (separate from shadowVector)",
+   "pass": "emboss.glsl",
+   "passes": [
+    "emboss.glsl"
+   ]
+  },
+  {
+   "key": "gradientStrength",
+   "label": "gradient strength",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.2,
+   "desc": "overlay gradient strength from light direction",
+   "pass": "emboss.glsl",
+   "passes": [
+    "emboss.glsl"
+   ]
+  },
+  {
+   "key": "depthDarkening",
+   "label": "depth darkening",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.3,
+   "desc": "uniform darkening based on surface depth",
+   "pass": "emboss.glsl",
+   "passes": [
+    "emboss.glsl"
+   ]
+  }
+ ]
+}

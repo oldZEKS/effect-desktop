@@ -1,0 +1,57 @@
+{
+ "effect": "polar-to-rectangular",
+ "name": "Polar to rectangular",
+ "passes": [
+  "polar-to-rectangular-v2.glsl"
+ ],
+ "params": [
+  {
+   "key": "center",
+   "label": "center",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -2,
+   "max": 2,
+   "pass": "polar-to-rectangular-v2.glsl",
+   "passes": [
+    "polar-to-rectangular-v2.glsl"
+   ]
+  },
+  {
+   "key": "angle",
+   "label": "angle",
+   "kind": "scalar",
+   "type": "float",
+   "max": 360,
+   "step": 1,
+   "desc": "rotation",
+   "pass": "polar-to-rectangular-v2.glsl",
+   "passes": [
+    "polar-to-rectangular-v2.glsl"
+   ]
+  },
+  {
+   "key": "radius",
+   "label": "radius",
+   "kind": "scalar",
+   "type": "float",
+   "max": 3,
+   "default": 1,
+   "pass": "polar-to-rectangular-v2.glsl",
+   "passes": [
+    "polar-to-rectangular-v2.glsl"
+   ]
+  },
+  {
+   "key": "distortion",
+   "label": "distortion",
+   "kind": "scalar",
+   "type": "float",
+   "min": -1,
+   "pass": "polar-to-rectangular-v2.glsl",
+   "passes": [
+    "polar-to-rectangular-v2.glsl"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "macpaint",
+ "name": "MacPaint",
+ "category": "Retro",
+ "file": "macpaint.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 87.7624,
+ "p99": 239,
+ "max": 247,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Bitmap width",
+   "value": 3080,
+   "min": 32,
+   "max": 4096
+  },
+  {
+   "label": "Threshold",
+   "value": 0.354,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Contrast",
+   "value": 2.5,
+   "min": 0.1,
+   "max": 4
+  },
+  {
+   "label": "Grain",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Smooth",
+   "value": 1,
+   "min": 0,
+   "max": 3
+  },
+  {
+   "label": "Sharpen",
+   "value": -0.83,
+   "min": -1,
+   "max": 2
+  },
+  {
+   "label": "Radius",
+   "value": 1.2,
+   "min": 0.5,
+   "max": 5
+  },
+  {
+   "label": "Edges",
+   "value": 1,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "label": "Edge threshold",
+   "value": 0.1,
+   "min": 0.01,
+   "max": 1
+  },
+  {
+   "label": "Edge width",
+   "value": 1.1,
+   "min": 0.5,
+   "max": 3
+  },
+  {
+   "label": "Blend",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": {
+  "label": "Bitmap width",
+  "from": 342,
+  "to": 3080
+ },
+ "identity": false,
+ "sha256": "143f63d7b1558cdb"
+}

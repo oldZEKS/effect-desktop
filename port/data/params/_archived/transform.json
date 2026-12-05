@@ -1,0 +1,112 @@
+{
+ "effect": "transform",
+ "name": "Transform",
+ "passes": [
+  "transform.glsl"
+ ],
+ "params": [
+  {
+   "key": "centerI",
+   "label": "input center",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -2,
+   "max": 2,
+   "desc": "input center",
+   "pass": "transform.glsl",
+   "passes": [
+    "transform.glsl"
+   ]
+  },
+  {
+   "key": "centerO",
+   "label": "output center",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -2,
+   "max": 2,
+   "desc": "output center",
+   "pass": "transform.glsl",
+   "passes": [
+    "transform.glsl"
+   ]
+  },
+  {
+   "key": "scale",
+   "label": "scale amount",
+   "kind": "range",
+   "type": "float",
+   "min": -3,
+   "max": 3,
+   "default": 0.39,
+   "desc": "scale (logarithmic)",
+   "pass": "transform.glsl",
+   "passes": [
+    "transform.glsl"
+   ]
+  },
+  {
+   "key": "rot",
+   "label": "rotation",
+   "kind": "scalar",
+   "type": "float",
+   "max": 360,
+   "step": 1,
+   "desc": "output rotation",
+   "pass": "transform.glsl",
+   "passes": [
+    "transform.glsl"
+   ]
+  },
+  {
+   "key": "axes",
+   "label": "symmetry axes",
+   "kind": "scalar",
+   "type": "float",
+   "max": 16,
+   "step": 1,
+   "default": 5,
+   "desc": "mirror axes",
+   "pass": "transform.glsl",
+   "passes": [
+    "transform.glsl"
+   ]
+  },
+  {
+   "key": "angle",
+   "label": "axis angle",
+   "kind": "scalar",
+   "type": "float",
+   "max": 360,
+   "step": 1,
+   "desc": "axis angle",
+   "pass": "transform.glsl",
+   "passes": [
+    "transform.glsl"
+   ]
+  },
+  {
+   "key": "bg",
+   "label": "background color",
+   "kind": "color",
+   "type": "vec3",
+   "desc": "background color",
+   "pass": "transform.glsl",
+   "passes": [
+    "transform.glsl"
+   ]
+  },
+  {
+   "key": "bgOpacity",
+   "label": "background opacity",
+   "kind": "scalar",
+   "type": "float",
+   "desc": "background color opacity",
+   "pass": "transform.glsl",
+   "passes": [
+    "transform.glsl"
+   ]
+  }
+ ],
+ "archived": true
+}

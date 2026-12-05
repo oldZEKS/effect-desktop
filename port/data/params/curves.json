@@ -1,0 +1,33 @@
+{
+ "effect": "curves",
+ "name": "Curves",
+ "passes": [
+  "curves.glsl"
+ ],
+ "params": [
+  {
+   "key": "curve_apply_mode",
+   "label": "apply mode",
+   "kind": "select",
+   "type": "int",
+   "options": [
+    {
+     "label": "N",
+     "value": 0
+    },
+    {
+     "label": "C",
+     "value": 1
+    },
+    {
+     "label": "L",
+     "value": 2
+    }
+   ],
+   "pass": "curves.glsl",
+   "passes": [
+    "curves.glsl"
+   ]
+  }
+ ]
+}

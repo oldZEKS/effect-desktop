@@ -1,0 +1,68 @@
+{
+ "id": "paper-scan",
+ "name": "Paper scan",
+ "category": "Print",
+ "file": "paper-scan.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 15.4846,
+ "p99": 75,
+ "max": 180,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "textureMode",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "opacity",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "texScale",
+   "value": 1,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "label": "brightness",
+   "value": 0,
+   "min": -1,
+   "max": 1
+  },
+  {
+   "label": "contrast",
+   "value": 1,
+   "min": 0,
+   "max": 3
+  },
+  {
+   "label": "distortion",
+   "value": 1,
+   "min": 0,
+   "max": 3
+  },
+  {
+   "label": "distorion scale",
+   "value": 500,
+   "min": 300,
+   "max": 1000
+  }
+ ],
+ "adjusted": {
+  "label": "textureMode",
+  "from": 0,
+  "to": 0.75
+ },
+ "identity": false,
+ "sha256": "7d4c104b247f6974"
+}

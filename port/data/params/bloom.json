@@ -1,0 +1,95 @@
+{
+ "effect": "bloom",
+ "name": "Bloom",
+ "passes": [
+  "bloom-1.glsl",
+  "bloom-2.glsl",
+  "bloom-3.glsl"
+ ],
+ "params": [
+  {
+   "key": "threshold",
+   "label": "threshold",
+   "kind": "range",
+   "type": "float",
+   "min": 0.1,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.8,
+   "pass": "bloom-1.glsl",
+   "passes": [
+    "bloom-1.glsl"
+   ]
+  },
+  {
+   "key": "intensity",
+   "label": "intensity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 5,
+   "step": 0.01,
+   "default": 1.5,
+   "pass": "bloom-1.glsl",
+   "passes": [
+    "bloom-1.glsl"
+   ]
+  },
+  {
+   "key": "knee",
+   "label": "knee",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.4,
+   "pass": "bloom-1.glsl",
+   "passes": [
+    "bloom-1.glsl"
+   ]
+  },
+  {
+   "key": "bloom_factor",
+   "label": "bloom factor",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.6,
+   "pass": "bloom-3.glsl",
+   "passes": [
+    "bloom-3.glsl"
+   ]
+  },
+  {
+   "key": "blend_mode",
+   "label": "blend mode",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "pass": "bloom-3.glsl",
+   "passes": [
+    "bloom-3.glsl"
+   ]
+  },
+  {
+   "key": "tonemapper",
+   "label": "tonemapper",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 7,
+   "step": 1,
+   "default": 0,
+   "pass": "bloom-3.glsl",
+   "passes": [
+    "bloom-3.glsl"
+   ]
+  }
+ ]
+}

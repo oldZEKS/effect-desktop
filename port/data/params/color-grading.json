@@ -1,0 +1,406 @@
+{
+ "effect": "color-grading",
+ "name": "Color grading",
+ "passes": [
+  "color-grading.glsl"
+ ],
+ "params": [
+  {
+   "key": "tint_global",
+   "label": "Global tint",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1,
+   "max": 1,
+   "step": 0.01,
+   "default": [
+    0,
+    0
+   ],
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "exp_global",
+   "label": "Global Exposure",
+   "kind": "range",
+   "type": "float",
+   "min": -4,
+   "max": 4,
+   "step": 0.01,
+   "default": 0,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "sat_global",
+   "label": "Global Saturation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.1,
+   "default": 1,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "tint_black",
+   "label": "Black tint",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1,
+   "max": 1,
+   "step": 0.001,
+   "default": [
+    0,
+    0
+   ],
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "exp_black",
+   "label": "Black Exposure",
+   "kind": "range",
+   "type": "float",
+   "min": -4,
+   "max": 4,
+   "step": 0.01,
+   "default": 0,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "sat_black",
+   "label": "Black Saturation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 1,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "tint_shadow",
+   "label": "Shadow tint",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1,
+   "max": 1,
+   "step": 0.001,
+   "default": [
+    0,
+    0
+   ],
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "exp_shadow",
+   "label": "Shadow Exposure",
+   "kind": "range",
+   "type": "float",
+   "min": -4,
+   "max": 4,
+   "step": 0.01,
+   "default": 0,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "sat_shadow",
+   "label": "Shadow Saturation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 1,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "tint_light",
+   "label": "Light tint",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1,
+   "max": 1,
+   "step": 0.001,
+   "default": [
+    0,
+    0
+   ],
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "exp_light",
+   "label": "Light Exposure",
+   "kind": "range",
+   "type": "float",
+   "min": -4,
+   "max": 4,
+   "step": 0.01,
+   "default": 0,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "sat_light",
+   "label": "Light Saturation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 1,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "tint_highlight",
+   "label": "Highlight tint",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1,
+   "max": 1,
+   "step": 0.001,
+   "default": [
+    0,
+    0
+   ],
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "exp_highlight",
+   "label": "Highlight Exposure",
+   "kind": "range",
+   "type": "float",
+   "min": -4,
+   "max": 4,
+   "step": 0.01,
+   "default": 0,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "sat_highlight",
+   "label": "Highlight Saturation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 1,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "tint_spec",
+   "label": "Specular tint",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1,
+   "max": 1,
+   "step": 0.001,
+   "default": [
+    0,
+    0
+   ],
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "exp_spec",
+   "label": "Specular Exposure",
+   "kind": "range",
+   "type": "float",
+   "min": -4,
+   "max": 4,
+   "step": 0.01,
+   "default": 0,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "sat_spec",
+   "label": "Specular Saturation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 1,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "pivot_black",
+   "label": "Black | Shadow",
+   "kind": "range",
+   "type": "float",
+   "min": -8,
+   "max": -1,
+   "step": 0.05,
+   "default": -4,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "pivot_mid",
+   "label": "Shadow | Light",
+   "kind": "range",
+   "type": "float",
+   "min": -3,
+   "max": 1.5,
+   "step": 0.05,
+   "default": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "pivot_high",
+   "label": "Light | Highlight",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2.4,
+   "step": 0.05,
+   "default": 1.2,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "pivot_spec",
+   "label": "Highlight | Specular",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 2.5,
+   "step": 0.05,
+   "default": 2,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "falloff",
+   "label": "Zone Falloff",
+   "kind": "range",
+   "type": "float",
+   "min": 0.25,
+   "max": 2.5,
+   "step": 0.01,
+   "default": 1,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "tint_scale",
+   "label": "tint scale",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0.15,
+   "hidden": true,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "show_zones",
+   "label": "Show zones",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  },
+  {
+   "key": "strength",
+   "label": "Strength",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "random": 0,
+   "pass": "color-grading.glsl",
+   "passes": [
+    "color-grading.glsl"
+   ]
+  }
+ ]
+}

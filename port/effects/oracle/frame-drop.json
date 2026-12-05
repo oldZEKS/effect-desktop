@@ -1,0 +1,44 @@
+{
+ "id": "frame-drop",
+ "name": "Frame drop",
+ "category": "Glitch",
+ "file": "frame-drop.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 0,
+ "p99": 0,
+ "max": 0,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "FPS",
+   "value": 23,
+   "min": 1,
+   "max": 30
+  },
+  {
+   "label": "Irregularity",
+   "value": 0.75,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Opacity",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": {
+  "label": "Irregularity",
+  "from": 0.35,
+  "to": 0.75
+ },
+ "identity": true,
+ "sha256": "4bb3191efb3b5981"
+}

@@ -1,0 +1,78 @@
+{
+ "effect": "circular-blur",
+ "name": "Circular blur",
+ "passes": [
+  "circular-blur-1.glsl",
+  "circular-blur-2.glsl",
+  "circular-blur-3.glsl",
+  "circular-blur-4.glsl"
+ ],
+ "params": [
+  {
+   "key": "radius",
+   "label": "radius",
+   "kind": "scalar",
+   "type": "float",
+   "max": 100,
+   "default": 54,
+   "pass": "circular-blur-1.glsl",
+   "passes": [
+    "circular-blur-1.glsl",
+    "circular-blur-2.glsl",
+    "circular-blur-3.glsl",
+    "circular-blur-4.glsl"
+   ]
+  },
+  {
+   "key": "N",
+   "label": "repetitions",
+   "kind": "range",
+   "type": "float",
+   "min": 3,
+   "max": 23,
+   "step": 1,
+   "default": 8,
+   "desc": "sample count",
+   "pass": "circular-blur-1.glsl",
+   "passes": [
+    "circular-blur-1.glsl",
+    "circular-blur-2.glsl",
+    "circular-blur-3.glsl",
+    "circular-blur-4.glsl"
+   ]
+  },
+  {
+   "key": "passes",
+   "label": "passes",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 4,
+   "step": 1,
+   "default": 1,
+   "desc": "pass count",
+   "pass": "circular-blur-1.glsl",
+   "passes": [
+    "circular-blur-1.glsl",
+    "circular-blur-2.glsl",
+    "circular-blur-3.glsl",
+    "circular-blur-4.glsl"
+   ]
+  },
+  {
+   "key": "decay",
+   "label": "decay",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0.4,
+   "desc": "pass decay",
+   "pass": "circular-blur-1.glsl",
+   "passes": [
+    "circular-blur-1.glsl",
+    "circular-blur-2.glsl",
+    "circular-blur-3.glsl",
+    "circular-blur-4.glsl"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5578 @@
+{
+ "input": "port/input/chart.png",
+ "count": 77,
+ "entries": [
+  {
+   "id": "paper-texture",
+   "name": "Paper texture",
+   "category": "",
+   "file": "paper-texture.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 17.1012,
+   "p99": 71,
+   "max": 190,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Ink",
+     "value": 0.75,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Sheet size",
+     "value": 180,
+     "min": 10,
+     "max": 600
+    },
+    {
+     "label": "Grain direction",
+     "value": 95,
+     "min": -180,
+     "max": 180
+    },
+    {
+     "label": "Seed",
+     "value": 0,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Fiber length",
+     "value": 3.2,
+     "min": 0.5,
+     "max": 12
+    },
+    {
+     "label": "Bundle width",
+     "value": 1.4,
+     "min": 0.1,
+     "max": 3
+    },
+    {
+     "label": "Width range",
+     "value": 14,
+     "min": 1,
+     "max": 40
+    },
+    {
+     "label": "Thin share",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Curl",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Short fibers",
+     "value": 3,
+     "min": 0,
+     "max": 6
+    },
+    {
+     "label": "Fiber contrast",
+     "value": 0.04,
+     "min": 0,
+     "max": 0.3
+    },
+    {
+     "label": "Density",
+     "value": 3,
+     "min": 0.5,
+     "max": 6
+    },
+    {
+     "label": "Spread",
+     "value": 0.43,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Unevenness",
+     "value": 0.8,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Cloud size",
+     "value": 4,
+     "min": 0.5,
+     "max": 40
+    },
+    {
+     "label": "Mottling",
+     "value": 0,
+     "min": 0,
+     "max": 0.15
+    },
+    {
+     "label": "Fiber relief",
+     "value": 0.056,
+     "min": 0,
+     "max": 0.2
+    },
+    {
+     "label": "Softness",
+     "value": 0.09,
+     "min": 0,
+     "max": 0.25
+    },
+    {
+     "label": "Amount",
+     "value": 2.5,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Length",
+     "value": 0.05,
+     "min": 0.05,
+     "max": 1
+    },
+    {
+     "label": "Color variety",
+     "value": 0.03,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Pattern",
+     "value": 0,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "Pattern size",
+     "value": 1,
+     "min": 0.15,
+     "max": 8
+    },
+    {
+     "label": "Pattern depth",
+     "value": 0.03,
+     "min": 0,
+     "max": 0.2
+    },
+    {
+     "label": "Felt mark",
+     "value": 0,
+     "min": 0,
+     "max": 0.2
+    },
+    {
+     "label": "Felt size",
+     "value": 1.2,
+     "min": 0.3,
+     "max": 6
+    },
+    {
+     "label": "Waves",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Coating",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Smoothing",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Ink texture",
+     "value": 0.07,
+     "min": -1,
+     "max": 1
+    },
+    {
+     "label": "Feathering",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Edge ripple",
+     "value": 1,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "Print mottle",
+     "value": 0.1,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "Light angle",
+     "value": 50,
+     "min": 0,
+     "max": 360
+    },
+    {
+     "label": "Light height",
+     "value": 28,
+     "min": 10,
+     "max": 90
+    },
+    {
+     "label": "Shading",
+     "value": 1,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "Sheen",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Ink sheen",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "Ink",
+    "from": 1,
+    "to": 0.75
+   },
+   "identity": false,
+   "sha256": "3da5eaf2072d3aa7"
+  },
+  {
+   "id": "crystal-prism",
+   "name": "Crystal prism",
+   "category": "",
+   "file": "crystal-prism.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 63.16,
+   "p99": 233,
+   "max": 254,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Stone",
+     "value": 0,
+     "min": 0,
+     "max": 11
+    },
+    {
+     "label": "Size",
+     "value": 2.52,
+     "min": 1,
+     "max": 3
+    },
+    {
+     "label": "Facets",
+     "value": 11,
+     "min": 3,
+     "max": 16
+    },
+    {
+     "label": "Irregularity",
+     "value": 0.76,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Seed",
+     "value": 22,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Roundness",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Tilt X",
+     "value": -85,
+     "min": -180,
+     "max": 180
+    },
+    {
+     "label": "Tilt Y",
+     "value": -15,
+     "min": -180,
+     "max": 180
+    },
+    {
+     "label": "Spin",
+     "value": 0,
+     "min": -180,
+     "max": 180
+    },
+    {
+     "label": "Refraction",
+     "value": 1.16,
+     "min": 1,
+     "max": 2.4
+    },
+    {
+     "label": "Clarity",
+     "value": 0.66,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Chroma",
+     "value": 0.33,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Reflection",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Proximity",
+     "value": 0.04,
+     "min": 0,
+     "max": 0.8
+    },
+    {
+     "label": "Quality",
+     "value": 12,
+     "min": 4,
+     "max": 32
+    },
+    {
+     "label": "Spin speed",
+     "value": 2,
+     "min": -90,
+     "max": 90
+    },
+    {
+     "label": "Shake",
+     "value": 0.01,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Shake speed",
+     "value": 1,
+     "min": 0,
+     "max": 4
+    }
+   ],
+   "adjusted": null,
+   "identity": false,
+   "sha256": "6b810fddbe554b6e"
+  },
+  {
+   "id": "pixel-sort",
+   "name": "Pixel sort",
+   "category": "",
+   "file": "pixel-sort.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 7.1043,
+   "p99": 101,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Angle",
+     "value": 270,
+     "min": 0,
+     "max": 360
+    },
+    {
+     "label": "Sort by",
+     "value": 0,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "Mask by",
+     "value": 0,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "Threshold low",
+     "value": 0.25,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Threshold high",
+     "value": 0.8,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Amount",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Stage",
+     "value": 1,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Mode",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Patch size",
+     "value": 48,
+     "min": 1,
+     "max": 512
+    }
+   ],
+   "adjusted": {
+    "label": "Angle",
+    "from": 0,
+    "to": 270
+   },
+   "identity": false,
+   "sha256": "16cd7bfa6e4d198b"
+  },
+  {
+   "id": "apple-ii",
+   "name": "Apple II",
+   "category": "Retro",
+   "file": "apple-ii.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 80.5656,
+   "p99": 250,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Mode",
+     "value": 2,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Exposure",
+     "value": 0,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "Color priority",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Dither",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Dither pattern",
+     "value": 0,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Luma blur",
+     "value": 4,
+     "min": 1,
+     "max": 8
+    },
+    {
+     "label": "Color bleed",
+     "value": 8,
+     "min": 2,
+     "max": 8
+    },
+    {
+     "label": "Tint",
+     "value": 0,
+     "min": -60,
+     "max": 60
+    },
+    {
+     "label": "Saturation",
+     "value": 1,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "CRT gamma",
+     "value": 0.3,
+     "min": 0,
+     "max": 0.6
+    },
+    {
+     "label": "Scanlines",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "Mode",
+    "from": 0,
+    "to": 1.5
+   },
+   "identity": false,
+   "sha256": "1eadd583b073c959"
+  },
+  {
+   "id": "film-instant",
+   "name": "Instant Film",
+   "category": "Film",
+   "file": "film-instant.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 21.4562,
+   "p99": 102,
+   "max": 127,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Type",
+     "value": 9,
+     "min": 0,
+     "max": 12
+    }
+   ],
+   "adjusted": {
+    "label": "Type",
+    "from": 0,
+    "to": 9
+   },
+   "identity": false,
+   "sha256": "96cd91c92d81433e"
+  },
+  {
+   "id": "grid-split",
+   "name": "Grid split",
+   "category": "",
+   "file": "grid-split.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 36.3923,
+   "p99": 234,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Grid density",
+     "value": 48,
+     "min": 1,
+     "max": 64
+    },
+    {
+     "label": "Grid aspect",
+     "value": 0,
+     "min": -1,
+     "max": 1
+    },
+    {
+     "label": "Seed",
+     "value": 1,
+     "min": 0,
+     "max": 1000
+    },
+    {
+     "label": "Source",
+     "value": 0,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Activation level",
+     "value": 0.3,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Softness",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Noise",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Noise size",
+     "value": 0.25,
+     "min": 0.02,
+     "max": 2
+    },
+    {
+     "label": "Noise speed",
+     "value": 0.5,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "Merge cutoff",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Source",
+     "value": 0,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Merge depth",
+     "value": 5,
+     "min": 0,
+     "max": 8
+    },
+    {
+     "label": "Tile rotation",
+     "value": 0,
+     "min": -360,
+     "max": 360
+    },
+    {
+     "label": "Tile variation",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Source",
+     "value": 0,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Noise",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Noise size",
+     "value": 0.25,
+     "min": 0.02,
+     "max": 2
+    },
+    {
+     "label": "Noise speed",
+     "value": 0.5,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "Grid strokes",
+     "value": 1.5,
+     "min": 0,
+     "max": 20
+    },
+    {
+     "label": "Stroke mode",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Tile gap",
+     "value": 6,
+     "min": 0,
+     "max": 40
+    },
+    {
+     "label": "Tile center marker",
+     "value": 5.1,
+     "min": 0,
+     "max": 20
+    },
+    {
+     "label": "Marker shape",
+     "value": 2,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "Marker stroke",
+     "value": 1.5,
+     "min": 0.5,
+     "max": 6
+    },
+    {
+     "label": "Hide tiles",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Source",
+     "value": 0,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "Noise",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Noise size",
+     "value": 0.25,
+     "min": 0.02,
+     "max": 2
+    },
+    {
+     "label": "Noise speed",
+     "value": 0.5,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "Background cutoff",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Source",
+     "value": 0,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "Blend",
+     "value": 0,
+     "min": 0,
+     "max": 23
+    },
+    {
+     "label": "Noise",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Noise size",
+     "value": 0.25,
+     "min": 0.02,
+     "max": 2
+    },
+    {
+     "label": "Noise speed",
+     "value": 0.5,
+     "min": 0,
+     "max": 4
+    }
+   ],
+   "adjusted": {
+    "label": "Grid density",
+    "from": 8,
+    "to": 48.25
+   },
+   "identity": false,
+   "sha256": "68370cf898f52b0b"
+  },
+  {
+   "id": "curves",
+   "name": "Curves",
+   "category": "Adjust",
+   "file": "curves.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 0,
+   "p99": 0,
+   "max": 0,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    }
+   ],
+   "adjusted": null,
+   "identity": true,
+   "sha256": "b7587990d66a07af"
+  },
+  {
+   "id": "levels",
+   "name": "Levels",
+   "category": "Adjust",
+   "file": "levels.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 70.2669,
+   "p99": 117,
+   "max": 117,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "midpoint",
+     "value": 3.8,
+     "min": 0.2,
+     "max": 5
+    }
+   ],
+   "adjusted": {
+    "label": "midpoint",
+    "from": 1,
+    "to": 3.8
+   },
+   "identity": false,
+   "sha256": "c92d908ad3cdfede"
+  },
+  {
+   "id": "exposure",
+   "name": "Exposure",
+   "category": "Adjust",
+   "file": "exposure.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 67.7645,
+   "p99": 137,
+   "max": 139,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "exposure",
+     "value": 2.5,
+     "min": -5,
+     "max": 5
+    },
+    {
+     "label": "gamma",
+     "value": 2.2,
+     "min": 0.5,
+     "max": 10
+    },
+    {
+     "label": "gamut mapping",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "exposure",
+    "from": 0,
+    "to": 2.5
+   },
+   "identity": false,
+   "sha256": "d167449f3deb744e"
+  },
+  {
+   "id": "contrast",
+   "name": "Contrast",
+   "category": "Adjust",
+   "file": "contrast.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 33.8724,
+   "p99": 255,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "contrast strength",
+     "value": 1,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "pivot point",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "output mapping",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "gamma",
+     "value": 2.2,
+     "min": 0.2,
+     "max": 5
+    }
+   ],
+   "adjusted": {
+    "label": "contrast strength",
+    "from": 0.2,
+    "to": 1
+   },
+   "identity": false,
+   "sha256": "cd2c495941c6ffdf"
+  },
+  {
+   "id": "hue-saturation",
+   "name": "Hue/saturation",
+   "category": "Adjust",
+   "file": "hue-saturation.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 42.5824,
+   "p99": 178,
+   "max": 216,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "hue rotation",
+     "value": 270,
+     "min": 0,
+     "max": 360
+    },
+    {
+     "label": "saturation",
+     "value": 1,
+     "min": 0,
+     "max": 5
+    }
+   ],
+   "adjusted": {
+    "label": "hue rotation",
+    "from": 262,
+    "to": 270
+   },
+   "identity": false,
+   "sha256": "b72890a52304f0b2"
+  },
+  {
+   "id": "hue-curves",
+   "name": "Hue curves",
+   "category": "Adjust",
+   "file": "hue-curves.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 0.0002,
+   "p99": 0,
+   "max": 1,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Hue softness",
+     "value": 0.19,
+     "min": 0,
+     "max": 0.25
+    },
+    {
+     "label": "Luma softness",
+     "value": 0.26,
+     "min": 0,
+     "max": 0.35
+    },
+    {
+     "label": "Amount",
+     "value": 0.75,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "Amount",
+    "from": 1,
+    "to": 0.75
+   },
+   "identity": true,
+   "sha256": "d5c3ddf8a0f3cd1e"
+  },
+  {
+   "id": "color-balance",
+   "name": "Color balance",
+   "category": "Adjust",
+   "file": "color-balance.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 63.2942,
+   "p99": 251,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "red",
+     "value": 0.5,
+     "min": -1,
+     "max": 1
+    },
+    {
+     "label": "green",
+     "value": -0.7,
+     "min": -1,
+     "max": 1
+    },
+    {
+     "label": "blue",
+     "value": -1,
+     "min": -1,
+     "max": 1
+    },
+    {
+     "label": "gamma",
+     "value": 2,
+     "min": 0.2,
+     "max": 5
+    }
+   ],
+   "adjusted": {
+    "label": "red",
+    "from": 0.4,
+    "to": 0.5
+   },
+   "identity": false,
+   "sha256": "53df736a8ba18a2e"
+  },
+  {
+   "id": "color-temperature",
+   "name": "Color temperature",
+   "category": "Adjust",
+   "file": "color-temperature.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 3.677,
+   "p99": 60,
+   "max": 97,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "shadow temperature",
+     "value": 8000,
+     "min": 2000,
+     "max": 10000
+    },
+    {
+     "label": "highlight temperature",
+     "value": 8000,
+     "min": 2000,
+     "max": 10000
+    },
+    {
+     "label": "gamma",
+     "value": 7.63,
+     "min": 0.5,
+     "max": 10
+    }
+   ],
+   "adjusted": {
+    "label": "gamma",
+    "from": 2.2,
+    "to": 7.625
+   },
+   "identity": false,
+   "sha256": "28abfce6ba82e0b0"
+  },
+  {
+   "id": "rgb-gain-gamma",
+   "name": "RGB Gain",
+   "category": "Adjust",
+   "file": "rgb-gain-gamma.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 17.122,
+   "p99": 130,
+   "max": 140,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "red midpoint",
+     "value": 0.75,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "green midpoint",
+     "value": 0.75,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "blue midpoint",
+     "value": 0.75,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "red gain",
+     "value": 3.75,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "green gain",
+     "value": 1,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "blue gain",
+     "value": 1,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "red gamma",
+     "value": 1,
+     "min": 0.2,
+     "max": 5
+    },
+    {
+     "label": "green gamma",
+     "value": 1,
+     "min": 0.2,
+     "max": 5
+    },
+    {
+     "label": "blue gamma",
+     "value": 1,
+     "min": 0.2,
+     "max": 5
+    }
+   ],
+   "adjusted": {
+    "label": "red gain",
+    "from": 1,
+    "to": 3.75
+   },
+   "identity": false,
+   "sha256": "ef426fe0757b913b"
+  },
+  {
+   "id": "color-matrix",
+   "name": "Color matrix",
+   "category": "Adjust",
+   "file": "color-matrix.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 110.737,
+   "p99": 255,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Red from Red",
+     "value": 1,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "Red from Green",
+     "value": 1.6,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "Red from Blue",
+     "value": 0.33,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "Green from Red",
+     "value": -0.75,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "Green from Green",
+     "value": -1.4,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "Green from Blue",
+     "value": 1.8,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "Blue from Red",
+     "value": 0.8,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "Blue from Green",
+     "value": -1,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "Blue from Blue",
+     "value": 1,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "Red Offset",
+     "value": 1.35,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "Green Offset",
+     "value": 1.3,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "Blue Offset",
+     "value": -0.2,
+     "min": -2,
+     "max": 2
+    }
+   ],
+   "adjusted": {
+    "label": "Red from Red",
+    "from": -0.5,
+    "to": 1
+   },
+   "identity": false,
+   "sha256": "c0ed09bbc4088f2e"
+  },
+  {
+   "id": "color-grading",
+   "name": "Color grading",
+   "category": "Adjust",
+   "file": "color-grading.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 60.3195,
+   "p99": 116,
+   "max": 118,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Global Exposure",
+     "value": 2,
+     "min": -4,
+     "max": 4
+    },
+    {
+     "label": "Global Saturation",
+     "value": 1,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Black Exposure",
+     "value": 0,
+     "min": -4,
+     "max": 4
+    },
+    {
+     "label": "Black Saturation",
+     "value": 1,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Shadow Exposure",
+     "value": 0,
+     "min": -4,
+     "max": 4
+    },
+    {
+     "label": "Shadow Saturation",
+     "value": 1,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Light Exposure",
+     "value": 0,
+     "min": -4,
+     "max": 4
+    },
+    {
+     "label": "Light Saturation",
+     "value": 1,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Highlight Exposure",
+     "value": 0,
+     "min": -4,
+     "max": 4
+    },
+    {
+     "label": "Highlight Saturation",
+     "value": 1,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Specular Exposure",
+     "value": 0,
+     "min": -4,
+     "max": 4
+    },
+    {
+     "label": "Specular Saturation",
+     "value": 1,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Black | Shadow",
+     "value": -4,
+     "min": -8,
+     "max": -1
+    },
+    {
+     "label": "Shadow | Light",
+     "value": 0,
+     "min": -3,
+     "max": 1.5
+    },
+    {
+     "label": "Light | Highlight",
+     "value": 1.2,
+     "min": 0,
+     "max": 2.4
+    },
+    {
+     "label": "Highlight | Specular",
+     "value": 2,
+     "min": 0.5,
+     "max": 2.5
+    },
+    {
+     "label": "Zone Falloff",
+     "value": 1,
+     "min": 0.25,
+     "max": 2.5
+    },
+    {
+     "label": "Strength",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "Global Exposure",
+    "from": 0,
+    "to": 2
+   },
+   "identity": false,
+   "sha256": "55c3ae48e374ac84"
+  },
+  {
+   "id": "gradient-map",
+   "name": "Gradient map",
+   "category": "Color",
+   "file": "gradient-map.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 86.3425,
+   "p99": 255,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Gradient shift",
+     "value": 0.5,
+     "min": -1,
+     "max": 1
+    },
+    {
+     "label": "Gradient repeat",
+     "value": 1,
+     "min": 1,
+     "max": 8
+    }
+   ],
+   "adjusted": {
+    "label": "Gradient shift",
+    "from": 0,
+    "to": 0.5
+   },
+   "identity": false,
+   "sha256": "6df6bd8e71d126e1"
+  },
+  {
+   "id": "duotone",
+   "name": "Duotone",
+   "category": "Color",
+   "file": "duotone.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 69.2757,
+   "p99": 230,
+   "max": 230,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "red gamma",
+     "value": 2.33,
+     "min": 0.3,
+     "max": 3
+    },
+    {
+     "label": "green gamma",
+     "value": 1,
+     "min": 0.3,
+     "max": 3
+    },
+    {
+     "label": "blue gamma",
+     "value": 1,
+     "min": 0.3,
+     "max": 3
+    }
+   ],
+   "adjusted": {
+    "label": "red gamma",
+    "from": 1,
+    "to": 2.325
+   },
+   "identity": false,
+   "sha256": "8d8feb1d948b740c"
+  },
+  {
+   "id": "monochrome",
+   "name": "Monochrome",
+   "category": "Color",
+   "file": "monochrome.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 30.684,
+   "p99": 137,
+   "max": 178,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "red weight",
+     "value": 1.25,
+     "min": -1,
+     "max": 2
+    },
+    {
+     "label": "green weight",
+     "value": 1.155,
+     "min": -1,
+     "max": 2
+    },
+    {
+     "label": "blue weight",
+     "value": 0.199,
+     "min": -1,
+     "max": 2
+    }
+   ],
+   "adjusted": {
+    "label": "red weight",
+    "from": 0.683,
+    "to": 1.25
+   },
+   "identity": false,
+   "sha256": "558112c87222e931"
+  },
+  {
+   "id": "thermal",
+   "name": "Thermal",
+   "category": "",
+   "file": "thermal.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 113.45,
+   "p99": 255,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "shadows",
+     "value": 0.25,
+     "min": -0.5,
+     "max": 0.5
+    },
+    {
+     "label": "midtones",
+     "value": -0.22,
+     "min": -0.5,
+     "max": 0.5
+    },
+    {
+     "label": "highlights",
+     "value": -0.05,
+     "min": -0.5,
+     "max": 0.5
+    },
+    {
+     "label": "gradient type",
+     "value": 3,
+     "min": 0,
+     "max": 9
+    },
+    {
+     "label": "gradient shift",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "gradient repeat",
+     "value": 0.7,
+     "min": 0.1,
+     "max": 10
+    },
+    {
+     "label": "edge range",
+     "value": 0.5,
+     "min": 0.15,
+     "max": 2
+    }
+   ],
+   "adjusted": {
+    "label": "shadows",
+    "from": -0.5,
+    "to": 0.25
+   },
+   "identity": false,
+   "sha256": "ae7a97b446871157"
+  },
+  {
+   "id": "threshold",
+   "name": "Threshold",
+   "category": "",
+   "file": "threshold.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 93.5899,
+   "p99": 252,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "threshold",
+     "value": 191,
+     "min": 0,
+     "max": 255
+    },
+    {
+     "label": "offset amount",
+     "value": 0,
+     "min": 0,
+     "max": 10
+    },
+    {
+     "label": "distance",
+     "value": 1,
+     "min": 1,
+     "max": 50
+    },
+    {
+     "label": "outline",
+     "value": 0,
+     "min": 0,
+     "max": 10
+    },
+    {
+     "label": "outline strength",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "outline type",
+     "value": 0,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "blend strength",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "blend mode",
+     "value": 5,
+     "min": 0,
+     "max": 6
+    }
+   ],
+   "adjusted": {
+    "label": "threshold",
+    "from": 128,
+    "to": 191.25
+   },
+   "identity": false,
+   "sha256": "e164759e3b46ddd1"
+  },
+  {
+   "id": "film-classic",
+   "name": "Classic Film",
+   "category": "Film",
+   "file": "film-classic.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 12.5349,
+   "p99": 67,
+   "max": 109,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Type",
+     "value": 11,
+     "min": 0,
+     "max": 14
+    }
+   ],
+   "adjusted": {
+    "label": "Type",
+    "from": 0,
+    "to": 10.5
+   },
+   "identity": false,
+   "sha256": "3b673b84dacf3011"
+  },
+  {
+   "id": "film-vintage",
+   "name": "Vintage Film",
+   "category": "Film",
+   "file": "film-vintage.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 19.3388,
+   "p99": 111,
+   "max": 146,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Type",
+     "value": 6,
+     "min": 0,
+     "max": 8
+    }
+   ],
+   "adjusted": {
+    "label": "Type",
+    "from": 0,
+    "to": 6
+   },
+   "identity": false,
+   "sha256": "d760b73e8bea6170"
+  },
+  {
+   "id": "film-bw",
+   "name": "Black & White",
+   "category": "Film",
+   "file": "film-bw.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 36.3948,
+   "p99": 155,
+   "max": 238,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Type",
+     "value": 5,
+     "min": 0,
+     "max": 6
+    }
+   ],
+   "adjusted": {
+    "label": "Type",
+    "from": 0,
+    "to": 4.5
+   },
+   "identity": false,
+   "sha256": "9cadfa31d24f4914"
+  },
+  {
+   "id": "film-infrared",
+   "name": "Infrared Film",
+   "category": "Film",
+   "file": "film-infrared.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 19.4518,
+   "p99": 130,
+   "max": 168,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Type",
+     "value": 3,
+     "min": 0,
+     "max": 4
+    }
+   ],
+   "adjusted": {
+    "label": "Type",
+    "from": 0,
+    "to": 3
+   },
+   "identity": false,
+   "sha256": "b5b6503543060956"
+  },
+  {
+   "id": "film-grain",
+   "name": "Film Grain",
+   "category": "Film",
+   "file": "film-grain.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 2.1979,
+   "p99": 12,
+   "max": 34,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Type",
+     "value": 13,
+     "min": 0,
+     "max": 17
+    },
+    {
+     "label": "Amount",
+     "value": 0.75,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Highlights",
+     "value": 0.75,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Midtones",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Shadows",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Frame Interval",
+     "value": 0,
+     "min": 0,
+     "max": 60
+    }
+   ],
+   "adjusted": {
+    "label": "Highlights",
+    "from": 0.5,
+    "to": 0.75
+   },
+   "identity": false,
+   "sha256": "5e6c6a95c427ea54"
+  },
+  {
+   "id": "halation",
+   "name": "Halation",
+   "category": "",
+   "file": "halation.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 6.1012,
+   "p99": 110,
+   "max": 200,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Threshold",
+     "value": 0.6,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Knee",
+     "value": 0.25,
+     "min": 0.01,
+     "max": 0.8
+    },
+    {
+     "label": "Boost",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Local Diffusion",
+     "value": 0.04,
+     "min": 0.005,
+     "max": 0.2
+    },
+    {
+     "label": "Global Diffusion",
+     "value": 0.12,
+     "min": 0,
+     "max": 0.4
+    },
+    {
+     "label": "Intensity",
+     "value": 0.7,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Hue",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Background Gain",
+     "value": 0.85,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Compensation",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": null,
+   "identity": false,
+   "sha256": "e99dd9648078b25a"
+  },
+  {
+   "id": "bloom",
+   "name": "Bloom",
+   "category": "",
+   "file": "bloom.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 10.5308,
+   "p99": 81,
+   "max": 115,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "threshold",
+     "value": 1.53,
+     "min": 0.1,
+     "max": 2
+    },
+    {
+     "label": "intensity",
+     "value": 3.75,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "knee",
+     "value": 1.5,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "bloom factor",
+     "value": 0.6,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "blend mode",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "tonemapper",
+     "value": 0,
+     "min": 0,
+     "max": 7
+    }
+   ],
+   "adjusted": {
+    "label": "knee",
+    "from": 0.4,
+    "to": 1.5
+   },
+   "identity": false,
+   "sha256": "cf5213654c5a3d09"
+  },
+  {
+   "id": "star-glow",
+   "name": "Star glow",
+   "category": "Film",
+   "file": "star-glow.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 9.5532,
+   "p99": 99,
+   "max": 179,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "threshold",
+     "value": 0.5,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "knee",
+     "value": 0.05,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "intensity",
+     "value": 0.5,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "highlight boost",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "streaks",
+     "value": 3,
+     "min": 1,
+     "max": 8
+    },
+    {
+     "label": "sample count",
+     "value": 30,
+     "min": 10,
+     "max": 60
+    },
+    {
+     "label": "length",
+     "value": 80,
+     "min": 0.5,
+     "max": 200
+    },
+    {
+     "label": "alternate",
+     "value": 1,
+     "min": 0.1,
+     "max": 1
+    },
+    {
+     "label": "falloff",
+     "value": 0.45,
+     "min": 0.1,
+     "max": 1.5
+    },
+    {
+     "label": "angle deg",
+     "value": 0,
+     "min": -180,
+     "max": 180
+    },
+    {
+     "label": "Colorize",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Gradient shift",
+     "value": 0,
+     "min": -1,
+     "max": 1
+    }
+   ],
+   "adjusted": null,
+   "identity": false,
+   "sha256": "8215ad6831193e35"
+  },
+  {
+   "id": "vignette",
+   "name": "Vignette",
+   "category": "Film",
+   "file": "vignette.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 56.2375,
+   "p99": 240,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Border Shape",
+     "value": 4,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "size",
+     "value": 0.65,
+     "min": 0.05,
+     "max": 2
+    },
+    {
+     "label": "anamorphism",
+     "value": 1,
+     "min": 0.25,
+     "max": 4
+    },
+    {
+     "label": "rotation",
+     "value": 0,
+     "min": -180,
+     "max": 180
+    },
+    {
+     "label": "softness",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "transparency",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Composite Type",
+     "value": 0,
+     "min": 0,
+     "max": 9
+    },
+    {
+     "label": "blend",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "Border Shape",
+    "from": 0,
+    "to": 3.75
+   },
+   "identity": false,
+   "sha256": "d7559ef69e10b9f1"
+  },
+  {
+   "id": "vhs",
+   "name": "VHS",
+   "category": "Retro",
+   "file": "vhs.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 40.4217,
+   "p99": 178,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "resolution",
+     "value": 320,
+     "min": 128,
+     "max": 1024
+    },
+    {
+     "label": "distortion",
+     "value": 0.23,
+     "min": 0,
+     "max": 2.5
+    },
+    {
+     "label": "color fringing",
+     "value": 2,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "wobble",
+     "value": 2,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "tape crease",
+     "value": 0.5,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "tracking noise",
+     "value": 2,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "vertical jump",
+     "value": 0.05,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "sparkle",
+     "value": 1,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "flicker",
+     "value": 0.06,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "grain",
+     "value": 0.75,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "saturation",
+     "value": 2,
+     "min": 0,
+     "max": 2.5
+    },
+    {
+     "label": "color shift",
+     "value": 0.1,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "color blend",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "softness",
+     "value": 0.5,
+     "min": 0.4,
+     "max": 2
+    },
+    {
+     "label": "color delay",
+     "value": 5.8,
+     "min": 0,
+     "max": 8
+    },
+    {
+     "label": "sharpening",
+     "value": 0.25,
+     "min": 0,
+     "max": 2
+    }
+   ],
+   "adjusted": null,
+   "identity": false,
+   "sha256": "f9eb049058853e86"
+  },
+  {
+   "id": "ntsc",
+   "name": "NTSC",
+   "category": "",
+   "file": "ntsc.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 15.903,
+   "p99": 177,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "ringing",
+     "value": 20,
+     "min": 5,
+     "max": 30
+    },
+    {
+     "label": "encoding",
+     "value": 1,
+     "min": 0.5,
+     "max": 5
+    },
+    {
+     "label": "noise",
+     "value": 0.01,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "saturation",
+     "value": 2,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "smear",
+     "value": 0,
+     "min": -0.2,
+     "max": 0.2
+    },
+    {
+     "label": "fringes",
+     "value": 1,
+     "min": 1,
+     "max": 20
+    },
+    {
+     "label": "color 1",
+     "value": 8,
+     "min": 1,
+     "max": 20
+    },
+    {
+     "label": "color 2",
+     "value": 11,
+     "min": 1,
+     "max": 20
+    }
+   ],
+   "adjusted": null,
+   "identity": false,
+   "sha256": "78d2a37a259358cf"
+  },
+  {
+   "id": "crt-screen",
+   "name": "CRT screen",
+   "category": "Retro",
+   "file": "crt-screen.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 99.041,
+   "p99": 255,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "distance",
+     "value": 7.88,
+     "min": 1.5,
+     "max": 10
+    },
+    {
+     "label": "curvature",
+     "value": 0.2,
+     "min": 0.01,
+     "max": 0.7
+    },
+    {
+     "label": "bezel",
+     "value": 0.02,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "vignette",
+     "value": 6,
+     "min": 0,
+     "max": 10
+    },
+    {
+     "label": "bgOpacity",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "density",
+     "value": 4.5,
+     "min": 0,
+     "max": 10
+    },
+    {
+     "label": "size",
+     "value": 0.4,
+     "min": 0,
+     "max": 0.5
+    },
+    {
+     "label": "dot softness",
+     "value": 0.101,
+     "min": 0.001,
+     "max": 0.5
+    },
+    {
+     "label": "gamma correction",
+     "value": 2.8,
+     "min": 0.1,
+     "max": 10
+    },
+    {
+     "label": "brightness gain",
+     "value": 1,
+     "min": 0,
+     "max": 10
+    }
+   ],
+   "adjusted": {
+    "label": "distance",
+    "from": 2,
+    "to": 7.875
+   },
+   "identity": false,
+   "sha256": "d3734633c083e14e"
+  },
+  {
+   "id": "led-screen",
+   "name": "LED screen",
+   "category": "Retro",
+   "file": "led-screen.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 64.8763,
+   "p99": 144,
+   "max": 173,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "pixel size",
+     "value": 7.5,
+     "min": 0,
+     "max": 10
+    },
+    {
+     "label": "gap",
+     "value": 0,
+     "min": 0,
+     "max": 0.2
+    },
+    {
+     "label": "pixel blur",
+     "value": 0.6,
+     "min": 0,
+     "max": 5
+    }
+   ],
+   "adjusted": {
+    "label": "pixel size",
+    "from": 2.82,
+    "to": 7.5
+   },
+   "identity": false,
+   "sha256": "ca48afacf7863b60"
+  },
+  {
+   "id": "macpaint",
+   "name": "MacPaint",
+   "category": "Retro",
+   "file": "macpaint.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 87.7624,
+   "p99": 239,
+   "max": 247,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Bitmap width",
+     "value": 3080,
+     "min": 32,
+     "max": 4096
+    },
+    {
+     "label": "Threshold",
+     "value": 0.354,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Contrast",
+     "value": 2.5,
+     "min": 0.1,
+     "max": 4
+    },
+    {
+     "label": "Grain",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Smooth",
+     "value": 1,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "Sharpen",
+     "value": -0.83,
+     "min": -1,
+     "max": 2
+    },
+    {
+     "label": "Radius",
+     "value": 1.2,
+     "min": 0.5,
+     "max": 5
+    },
+    {
+     "label": "Edges",
+     "value": 1,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Edge threshold",
+     "value": 0.1,
+     "min": 0.01,
+     "max": 1
+    },
+    {
+     "label": "Edge width",
+     "value": 1.1,
+     "min": 0.5,
+     "max": 3
+    },
+    {
+     "label": "Blend",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "Bitmap width",
+    "from": 342,
+    "to": 3080
+   },
+   "identity": false,
+   "sha256": "143f63d7b1558cdb"
+  },
+  {
+   "id": "ascii",
+   "name": "ASCII",
+   "category": "Retro",
+   "file": "ascii.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 115.8127,
+   "p99": 255,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "charSet",
+     "value": 3,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "density",
+     "value": 60,
+     "min": 14,
+     "max": 70
+    },
+    {
+     "label": "tile aspect",
+     "value": 0.6,
+     "min": 0.55,
+     "max": 1.5
+    },
+    {
+     "label": "contrast",
+     "value": 1,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "cut darks",
+     "value": 0.02,
+     "min": 0,
+     "max": 0.5
+    },
+    {
+     "label": "cut lights",
+     "value": 0,
+     "min": 0,
+     "max": 0.5
+    }
+   ],
+   "adjusted": {
+    "label": "charSet",
+    "from": 0,
+    "to": 3
+   },
+   "identity": false,
+   "sha256": "5cd5cb85e8d6fa9b"
+  },
+  {
+   "id": "dither",
+   "name": "Dither",
+   "category": "Retro",
+   "file": "dither.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 35.983,
+   "p99": 154,
+   "max": 228,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "pattern type",
+     "value": 17,
+     "min": 0,
+     "max": 22
+    },
+    {
+     "label": "Color Palette",
+     "value": 0,
+     "min": 0,
+     "max": 12
+    },
+    {
+     "label": "color count",
+     "value": 18,
+     "min": 2,
+     "max": 18
+    },
+    {
+     "label": "distance mode",
+     "value": 2,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "dither strength",
+     "value": 2,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "gamma",
+     "value": 1.6,
+     "min": 0.5,
+     "max": 5
+    },
+    {
+     "label": "pixelStep",
+     "value": 2,
+     "min": 1,
+     "max": 4
+    }
+   ],
+   "adjusted": {
+    "label": "pattern type",
+    "from": 0,
+    "to": 16.5
+   },
+   "identity": false,
+   "sha256": "79e02bd07d1d5c7b"
+  },
+  {
+   "id": "glitch",
+   "name": "Glitch",
+   "category": "Glitch",
+   "file": "glitch.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 25.1283,
+   "p99": 224,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "glitch scale",
+     "value": 3.75,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "offset scale",
+     "value": 3.44,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "angle",
+     "value": 34,
+     "min": 0,
+     "max": 180
+    },
+    {
+     "label": "red shift strength",
+     "value": 0.29,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "green shift strength",
+     "value": 0.29,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "blue shift strength",
+     "value": 0.25,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "red threshold",
+     "value": 0.76,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "green threshold",
+     "value": 0.9,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "bleu threshold",
+     "value": 0.66,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "random seed",
+     "value": 0.365,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "glitch scale",
+    "from": 0.38,
+    "to": 3.75
+   },
+   "identity": false,
+   "sha256": "2cf44d8a5cef7943"
+  },
+  {
+   "id": "jpeg-glitch",
+   "name": "JPEG glitch",
+   "category": "Glitch",
+   "file": "jpeg-glitch.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 5.215,
+   "p99": 62,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Compression",
+     "value": 75,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Block size",
+     "value": 1,
+     "min": 1,
+     "max": 16
+    },
+    {
+     "label": "AC gain",
+     "value": 1,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "Corruption",
+     "value": 0,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Detail loss",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Start",
+     "value": 0,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "End",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Seed",
+     "value": 1,
+     "min": 1,
+     "max": 9999
+    },
+    {
+     "label": "Breaking bytes",
+     "value": 0,
+     "min": 0,
+     "max": 64
+    },
+    {
+     "label": "Max random value",
+     "value": 255,
+     "min": 1,
+     "max": 255
+    },
+    {
+     "label": "Chroma / luma",
+     "value": 0,
+     "min": -1,
+     "max": 1
+    },
+    {
+     "label": "Decoder mismatch",
+     "value": 0,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "QTC position",
+     "value": -1,
+     "min": -1,
+     "max": 63
+    },
+    {
+     "label": "QTC value",
+     "value": 16,
+     "min": 1,
+     "max": 255
+    },
+    {
+     "label": "QTC target",
+     "value": 2,
+     "min": 0,
+     "max": 2
+    }
+   ],
+   "adjusted": {
+    "label": "Compression",
+    "from": 96,
+    "to": 75
+   },
+   "identity": false,
+   "sha256": "2cf816ce8fc4c799"
+  },
+  {
+   "id": "rgb-shift",
+   "name": "RGB Shift",
+   "category": "Glitch",
+   "file": "rgb-shift.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 19.339,
+   "p99": 215,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "red offset",
+     "value": 0.1,
+     "min": -0.2,
+     "max": 0.2
+    },
+    {
+     "label": "blue offset",
+     "value": 0.2,
+     "min": -0.2,
+     "max": 0.2
+    },
+    {
+     "label": "stretch ratio",
+     "value": 1.3,
+     "min": -2,
+     "max": 2
+    }
+   ],
+   "adjusted": {
+    "label": "red offset",
+    "from": 0.2,
+    "to": 0.10000000000000003
+   },
+   "identity": false,
+   "sha256": "287101e50d636a83"
+  },
+  {
+   "id": "frame-drop",
+   "name": "Frame drop",
+   "category": "Glitch",
+   "file": "frame-drop.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 0,
+   "p99": 0,
+   "max": 0,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "FPS",
+     "value": 23,
+     "min": 1,
+     "max": 30
+    },
+    {
+     "label": "Irregularity",
+     "value": 0.75,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Opacity",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "Irregularity",
+    "from": 0.35,
+    "to": 0.75
+   },
+   "identity": true,
+   "sha256": "4bb3191efb3b5981"
+  },
+  {
+   "id": "modulation",
+   "name": "Modulation",
+   "category": "",
+   "file": "modulation.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 118.3683,
+   "p99": 255,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "resolution",
+     "value": 1600,
+     "min": 256,
+     "max": 2048
+    },
+    {
+     "label": "wave scale",
+     "value": 420,
+     "min": 10,
+     "max": 500
+    },
+    {
+     "label": "FM sensitivity",
+     "value": 0.25,
+     "min": 0.1,
+     "max": 1
+    },
+    {
+     "label": "signal strength",
+     "value": 0.2,
+     "min": 0.1,
+     "max": 20
+    },
+    {
+     "label": "wave direction",
+     "value": 0,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "phase",
+     "value": 0,
+     "min": 0,
+     "max": 10
+    },
+    {
+     "label": "line width",
+     "value": 1.05,
+     "min": 1.05,
+     "max": 10
+    }
+   ],
+   "adjusted": {
+    "label": "resolution",
+    "from": 1024,
+    "to": 1600
+   },
+   "identity": false,
+   "sha256": "ec3f9bd1e7707e36"
+  },
+  {
+   "id": "stripe",
+   "name": "Stripe",
+   "category": "Glitch",
+   "file": "stripe.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 72.5997,
+   "p99": 200,
+   "max": 228,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "repetitions",
+     "value": 33,
+     "min": 5,
+     "max": 60
+    },
+    {
+     "label": "minimum thickness",
+     "value": 0.001,
+     "min": 0.001,
+     "max": 0.1
+    },
+    {
+     "label": "maximum thickness",
+     "value": 1,
+     "min": 0.1,
+     "max": 1
+    },
+    {
+     "label": "angle",
+     "value": 90,
+     "min": 0,
+     "max": 360
+    },
+    {
+     "label": "edge softness",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "pattern type",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "animation speed",
+     "value": 0,
+     "min": -5,
+     "max": 5
+    },
+    {
+     "label": "red shift",
+     "value": 0.1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "green shift",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "blue shift",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "row shift freq",
+     "value": 8,
+     "min": 1,
+     "max": 50
+    }
+   ],
+   "adjusted": null,
+   "identity": false,
+   "sha256": "d4a63153e1c42089"
+  },
+  {
+   "id": "halftone-screen",
+   "name": "Halftone screen",
+   "category": "Print",
+   "file": "halftone-screen.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 67.4772,
+   "p99": 237,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Pattern",
+     "value": 5,
+     "min": 0,
+     "max": 6
+    },
+    {
+     "label": "Frequency",
+     "value": 80,
+     "min": 10,
+     "max": 300
+    },
+    {
+     "label": "Black generation",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Total ink",
+     "value": 300,
+     "min": 200,
+     "max": 400
+    },
+    {
+     "label": "Dot gain",
+     "value": 0.05,
+     "min": 0,
+     "max": 0.4
+    },
+    {
+     "label": "Ink density",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Edge roughness",
+     "value": 0.3,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Seed",
+     "value": 0,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Color",
+     "value": 4,
+     "min": 0,
+     "max": 34
+    },
+    {
+     "label": "Angle",
+     "value": 15,
+     "min": -90,
+     "max": 90
+    },
+    {
+     "label": "Color",
+     "value": 30,
+     "min": 0,
+     "max": 34
+    },
+    {
+     "label": "Angle",
+     "value": 75,
+     "min": -90,
+     "max": 90
+    },
+    {
+     "label": "Color",
+     "value": 13,
+     "min": 0,
+     "max": 34
+    },
+    {
+     "label": "Angle",
+     "value": 0,
+     "min": -90,
+     "max": 90
+    },
+    {
+     "label": "Color",
+     "value": 0,
+     "min": 0,
+     "max": 34
+    },
+    {
+     "label": "Angle",
+     "value": 45,
+     "min": -90,
+     "max": 90
+    }
+   ],
+   "adjusted": {
+    "label": "Pattern",
+    "from": 0,
+    "to": 4.5
+   },
+   "identity": false,
+   "sha256": "d287083e7335bd7a"
+  },
+  {
+   "id": "risograph",
+   "name": "Risograph",
+   "category": "Print",
+   "file": "risograph.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 51.2068,
+   "p99": 215,
+   "max": 252,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Grain scale",
+     "value": 2.28,
+     "min": 0.1,
+     "max": 3
+    },
+    {
+     "label": "Grain opacity",
+     "value": 0.85,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Grain softness",
+     "value": 0.5,
+     "min": 0,
+     "max": 0.5
+    },
+    {
+     "label": "Grain contrast",
+     "value": 1,
+     "min": 0.5,
+     "max": 3
+    },
+    {
+     "label": "Color 1",
+     "value": 20,
+     "min": 0,
+     "max": 34
+    },
+    {
+     "label": "Ink 1 reds",
+     "value": -0.78,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 1 yellows",
+     "value": 1.9,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 1 greens",
+     "value": 3,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 1 cyans",
+     "value": 3,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 1 blues",
+     "value": 3,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 1 magentas",
+     "value": 3,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Color 2",
+     "value": 4,
+     "min": 0,
+     "max": 34
+    },
+    {
+     "label": "Ink 2 reds",
+     "value": 2.08,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 2 yellows",
+     "value": 1.5,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 2 greens",
+     "value": -2,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 2 cyans",
+     "value": -0.5,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 2 blues",
+     "value": 0.96,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 2 magentas",
+     "value": -2,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Color 3",
+     "value": 13,
+     "min": 0,
+     "max": 34
+    },
+    {
+     "label": "Ink 3 reds",
+     "value": 0.44,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 3 yellows",
+     "value": -2,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 3 greens",
+     "value": 3,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 3 cyans",
+     "value": 3,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 3 blues",
+     "value": 3,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 3 magentas",
+     "value": 3,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Color 4",
+     "value": 0,
+     "min": 0,
+     "max": 34
+    },
+    {
+     "label": "Ink 4 reds",
+     "value": 0.4,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 4 yellows",
+     "value": 0.6,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 4 greens",
+     "value": 0.4,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 4 cyans",
+     "value": 0.6,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 4 blues",
+     "value": 0.2,
+     "min": -2,
+     "max": 3
+    },
+    {
+     "label": "Ink 4 magentas",
+     "value": 0.8,
+     "min": -2,
+     "max": 3
+    }
+   ],
+   "adjusted": {
+    "label": "Grain scale",
+    "from": 0.18,
+    "to": 2.275
+   },
+   "identity": false,
+   "sha256": "b69c9edbb559407a"
+  },
+  {
+   "id": "paper-scan",
+   "name": "Paper scan",
+   "category": "Print",
+   "file": "paper-scan.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 15.4846,
+   "p99": 75,
+   "max": 180,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "textureMode",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "opacity",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "texScale",
+     "value": 1,
+     "min": 1,
+     "max": 3
+    },
+    {
+     "label": "brightness",
+     "value": 0,
+     "min": -1,
+     "max": 1
+    },
+    {
+     "label": "contrast",
+     "value": 1,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "distortion",
+     "value": 1,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "distorion scale",
+     "value": 500,
+     "min": 300,
+     "max": 1000
+    }
+   ],
+   "adjusted": {
+    "label": "textureMode",
+    "from": 0,
+    "to": 0.75
+   },
+   "identity": false,
+   "sha256": "7d4c104b247f6974"
+  },
+  {
+   "id": "paper-cutout",
+   "name": "Paper cutout",
+   "category": "Print",
+   "file": "paper-cutout.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 27.5644,
+   "p99": 229,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Columns",
+     "value": 12,
+     "min": 1,
+     "max": 16
+    },
+    {
+     "label": "Rows",
+     "value": 4,
+     "min": 1,
+     "max": 16
+    },
+    {
+     "label": "Missing pieces",
+     "value": 0,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Seed",
+     "value": 0,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Rotation",
+     "value": 4,
+     "min": 0,
+     "max": 180
+    },
+    {
+     "label": "Size variation",
+     "value": 0,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Width variation",
+     "value": 0,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Height variation",
+     "value": 0,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "UV shift",
+     "value": 0.15,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Color variation",
+     "value": 0.3,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Tear size",
+     "value": 0.65,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Chunk size",
+     "value": 0.7,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Roughness",
+     "value": 0.7,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "White edge",
+     "value": 0.25,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Unevenness",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Shadow",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "Columns",
+    "from": 4,
+    "to": 12.25
+   },
+   "identity": false,
+   "sha256": "4317d51d2ec95bc5"
+  },
+  {
+   "id": "ink-bleed",
+   "name": "Ink bleed",
+   "category": "Print",
+   "file": "ink-bleed.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 43.6152,
+   "p99": 245,
+   "max": 248,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "spread",
+     "value": 5,
+     "min": 0,
+     "max": 30
+    },
+    {
+     "label": "decay",
+     "value": 0,
+     "min": 0,
+     "max": 0.2
+    },
+    {
+     "label": "intensity",
+     "value": 0.15,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "noise size",
+     "value": 90,
+     "min": 4,
+     "max": 120
+    },
+    {
+     "label": "grain",
+     "value": 0.4,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "grain size",
+     "value": 1,
+     "min": 0.5,
+     "max": 3
+    },
+    {
+     "label": "mask strength",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Ink reset (sec)",
+     "value": 0,
+     "min": 0,
+     "max": 10
+    }
+   ],
+   "adjusted": null,
+   "identity": false,
+   "sha256": "916dc8b416aa2350"
+  },
+  {
+   "id": "emboss",
+   "name": "Emboss",
+   "category": "Print",
+   "file": "emboss.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 68.2378,
+   "p99": 179,
+   "max": 244,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "scale",
+     "value": 7.5,
+     "min": 0,
+     "max": 10
+    },
+    {
+     "label": "color",
+     "value": 30,
+     "min": 0,
+     "max": 35
+    },
+    {
+     "label": "shadow intensity",
+     "value": 0.5,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "shadow blur",
+     "value": 0,
+     "min": 0,
+     "max": 10
+    },
+    {
+     "label": "highlight intensity",
+     "value": 0.3,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "highlight distance",
+     "value": 2,
+     "min": 0,
+     "max": 20
+    },
+    {
+     "label": "gradient strength",
+     "value": 0.2,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "depth darkening",
+     "value": 0.3,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "scale",
+    "from": 4,
+    "to": 7.5
+   },
+   "identity": false,
+   "sha256": "fe50b0d8bce63b5c"
+  },
+  {
+   "id": "bevel",
+   "name": "Bevel",
+   "category": "",
+   "file": "bevel.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 9.2454,
+   "p99": 163,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "threshold",
+     "value": 0.75,
+     "min": 0.01,
+     "max": 0.99
+    },
+    {
+     "label": "size",
+     "value": 40,
+     "min": 1,
+     "max": 1000
+    },
+    {
+     "label": "resolution",
+     "value": 4096,
+     "min": 256,
+     "max": 4096
+    },
+    {
+     "label": "depth",
+     "value": 4,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "profile",
+     "value": 0,
+     "min": 0,
+     "max": 18
+    },
+    {
+     "label": "material",
+     "value": 2,
+     "min": 0,
+     "max": 35
+    },
+    {
+     "label": "blend mode",
+     "value": 0,
+     "min": 0,
+     "max": 12
+    },
+    {
+     "label": "opacity",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "inner fill",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "outer fill",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "threshold",
+    "from": 0.01,
+    "to": 0.745
+   },
+   "identity": false,
+   "sha256": "7e254d014e3d2af6"
+  },
+  {
+   "id": "gaussian-blur",
+   "name": "Gaussian blur",
+   "category": "",
+   "file": "gaussian-blur.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 32.2242,
+   "p99": 148,
+   "max": 236,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "strength",
+     "value": 37.58,
+     "min": 0.3,
+     "max": 50
+    },
+    {
+     "label": "aspect",
+     "value": 0,
+     "min": -2,
+     "max": 2
+    },
+    {
+     "label": "opacity",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "strength",
+    "from": 14,
+    "to": 37.575
+   },
+   "identity": false,
+   "sha256": "67777dbc3592edea"
+  },
+  {
+   "id": "circular-blur",
+   "name": "Circular blur",
+   "category": "",
+   "file": "circular-blur.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 41.7792,
+   "p99": 173,
+   "max": 251,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "radius",
+     "value": 75,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "repetitions",
+     "value": 8,
+     "min": 3,
+     "max": 23
+    },
+    {
+     "label": "passes",
+     "value": 1,
+     "min": 1,
+     "max": 4
+    },
+    {
+     "label": "decay",
+     "value": 0.4,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "radius",
+    "from": 54,
+    "to": 75
+   },
+   "identity": false,
+   "sha256": "660ff136a747f143"
+  },
+  {
+   "id": "motion-blur",
+   "name": "Motion blur",
+   "category": "Blur",
+   "file": "motion-blur.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 26.6056,
+   "p99": 179,
+   "max": 226,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "strength",
+     "value": 37.58,
+     "min": 0.3,
+     "max": 50
+    },
+    {
+     "label": "angle",
+     "value": 0,
+     "min": 0,
+     "max": 360
+    },
+    {
+     "label": "opacity",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "mask radius",
+     "value": 0.35,
+     "min": 0.01,
+     "max": 4
+    },
+    {
+     "label": "mask falloff",
+     "value": 2,
+     "min": 0.5,
+     "max": 6
+    },
+    {
+     "label": "mask aspect stretch",
+     "value": 0,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "mask rotation",
+     "value": 0,
+     "min": -180,
+     "max": 180
+    }
+   ],
+   "adjusted": {
+    "label": "strength",
+    "from": 20,
+    "to": 37.575
+   },
+   "identity": false,
+   "sha256": "852435412ae91cfd"
+  },
+  {
+   "id": "radial-blur",
+   "name": "Radial blur",
+   "category": "Blur",
+   "file": "radial-blur.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 45.5476,
+   "p99": 163,
+   "max": 229,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "angle",
+     "value": 68,
+     "min": 0,
+     "max": 90
+    },
+    {
+     "label": "samples",
+     "value": 45,
+     "min": 1,
+     "max": 100
+    }
+   ],
+   "adjusted": {
+    "label": "angle",
+    "from": 16,
+    "to": 67.5
+   },
+   "identity": false,
+   "sha256": "4b3000d97afc195a"
+  },
+  {
+   "id": "zoom-blur",
+   "name": "Zoom blur",
+   "category": "Blur",
+   "file": "zoom-blur.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 35.444,
+   "p99": 151,
+   "max": 241,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "strength",
+     "value": 0.75,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "samples",
+     "value": 45,
+     "min": 1,
+     "max": 100
+    }
+   ],
+   "adjusted": {
+    "label": "strength",
+    "from": 0.2,
+    "to": 0.75
+   },
+   "identity": false,
+   "sha256": "cc6d60f755ae974b"
+  },
+  {
+   "id": "blur-sharpen",
+   "name": "Blur/sharp",
+   "category": "Blur",
+   "file": "blur-sharpen.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 1.603,
+   "p99": 27,
+   "max": 59,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "blurriness",
+     "value": -0.5,
+     "min": -5,
+     "max": 1
+    },
+    {
+     "label": "threshold",
+     "value": 0.75,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "ringing",
+     "value": 0.75,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "ringing",
+    "from": 0.2,
+    "to": 0.75
+   },
+   "identity": true,
+   "sha256": "bd4d4e0096a4e21c"
+  },
+  {
+   "id": "depth-of-field",
+   "name": "Depth of field",
+   "category": "Blur",
+   "file": "depth-of-field.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 2.0399,
+   "p99": 68,
+   "max": 162,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "radius",
+     "value": 3,
+     "min": 0.01,
+     "max": 4
+    },
+    {
+     "label": "aspect stretch",
+     "value": 3.75,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "mask rotation",
+     "value": 0,
+     "min": -180,
+     "max": 180
+    },
+    {
+     "label": "falloff",
+     "value": 2,
+     "min": 0.5,
+     "max": 6
+    },
+    {
+     "label": "blur strength",
+     "value": 0.01,
+     "min": 0,
+     "max": 0.1
+    },
+    {
+     "label": "samples",
+     "value": 150,
+     "min": 10,
+     "max": 1000
+    },
+    {
+     "label": "blades",
+     "value": 6,
+     "min": 3,
+     "max": 10
+    },
+    {
+     "label": "blade roundness",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "aperture rotation",
+     "value": 0,
+     "min": -180,
+     "max": 180
+    },
+    {
+     "label": "aperture feather",
+     "value": 0,
+     "min": 0,
+     "max": 0.9
+    },
+    {
+     "label": "anamorphic stretch",
+     "value": 1,
+     "min": 1,
+     "max": 3
+    },
+    {
+     "label": "catadioptric",
+     "value": 0,
+     "min": 0,
+     "max": 0.7
+    }
+   ],
+   "adjusted": {
+    "label": "aspect stretch",
+    "from": 0,
+    "to": 3.75
+   },
+   "identity": false,
+   "sha256": "1e6fde94540851f4"
+  },
+  {
+   "id": "camera-shake",
+   "name": "Camera shake",
+   "category": "Blur",
+   "file": "camera-shake.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 23.0326,
+   "p99": 200,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Motion Scale",
+     "value": 3,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "Speed Scale",
+     "value": 0.899,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "Motion Blur",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Pan Amplitude",
+     "value": 0.597,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Tilt Amplitude",
+     "value": 0.023,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Rotation Amplitude",
+     "value": 0.1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "PTR Speed",
+     "value": 0.5,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "Zoom Amplitude",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Zoom Speed",
+     "value": 0,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "Phase",
+     "value": 0.75,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Randomness Scale",
+     "value": 1,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Randomness Speed",
+     "value": 1.457,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "Pause Length",
+     "value": 0.419,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Pause Interval",
+     "value": 18,
+     "min": 1,
+     "max": 60
+    },
+    {
+     "label": "Pause Randomness",
+     "value": 0.155,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Random Seed",
+     "value": 8,
+     "min": 0,
+     "max": 100
+    }
+   ],
+   "adjusted": {
+    "label": "Motion Scale",
+    "from": 2,
+    "to": 3
+   },
+   "identity": false,
+   "sha256": "a9c1dc2753dcb5f5"
+  },
+  {
+   "id": "motion-trails",
+   "name": "Motion trails",
+   "category": "",
+   "file": "motion-trails.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 22.0272,
+   "p99": 165,
+   "max": 230,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "threshold",
+     "value": 0.75,
+     "min": 0,
+     "max": 4
+    },
+    {
+     "label": "knee",
+     "value": 0.12,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "dimming",
+     "value": 0.06,
+     "min": 0,
+     "max": 0.5
+    },
+    {
+     "label": "shake",
+     "value": 0.15,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "shake speed",
+     "value": 5,
+     "min": 0,
+     "max": 10
+    },
+    {
+     "label": "intensity",
+     "value": 1,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "source dim",
+     "value": 0.75,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": null,
+   "identity": false,
+   "sha256": "eebf5e97862e4538"
+  },
+  {
+   "id": "texture-blur",
+   "name": "Texture Blur",
+   "category": "Blur",
+   "file": "texture-blur.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 22.1817,
+   "p99": 159,
+   "max": 240,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "texture scale",
+     "value": 1,
+     "min": 1,
+     "max": 5
+    },
+    {
+     "label": "blur strength",
+     "value": 0.5,
+     "min": 0,
+     "max": 0.5
+    },
+    {
+     "label": "highlight boost",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "texture influence",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": null,
+   "identity": false,
+   "sha256": "b0d77b49e22a3dad"
+  },
+  {
+   "id": "elastic-grid",
+   "name": "Elastic grid",
+   "category": "Distort",
+   "file": "elastic-grid.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 51.2033,
+   "p99": 234,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "grid X divisions",
+     "value": 48,
+     "min": 1,
+     "max": 64
+    },
+    {
+     "label": "grid Y divisions",
+     "value": 8,
+     "min": 1,
+     "max": 64
+    },
+    {
+     "label": "stretch amount",
+     "value": -0.7,
+     "min": -1,
+     "max": 1
+    },
+    {
+     "label": "effect radius",
+     "value": 0.5,
+     "min": 0.01,
+     "max": 1
+    },
+    {
+     "label": "noise size",
+     "value": 4,
+     "min": 0.1,
+     "max": 32
+    },
+    {
+     "label": "noise speed",
+     "value": 0.5,
+     "min": 0.2,
+     "max": 5
+    },
+    {
+     "label": "noise blend",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "noise loop (sec)",
+     "value": 5,
+     "min": 0,
+     "max": 20
+    }
+   ],
+   "adjusted": {
+    "label": "grid X divisions",
+    "from": 8,
+    "to": 48.25
+   },
+   "identity": false,
+   "sha256": "bbd1f4d671c9c29d"
+  },
+  {
+   "id": "reeded-glass",
+   "name": "Reeded glass",
+   "category": "Distort",
+   "file": "reeded-glass.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 74.6089,
+   "p99": 242,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "amount",
+     "value": 7.5,
+     "min": 0,
+     "max": 10
+    },
+    {
+     "label": "dispersion",
+     "value": 0.3,
+     "min": 0,
+     "max": 0.5
+    },
+    {
+     "label": "reflection",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "reflection scale",
+     "value": 1,
+     "min": 0.1,
+     "max": 2
+    },
+    {
+     "label": "pattern type",
+     "value": 0,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "pattern repeats",
+     "value": 7,
+     "min": 1,
+     "max": 64
+    },
+    {
+     "label": "pattern angle",
+     "value": 0,
+     "min": 0,
+     "max": 360
+    },
+    {
+     "label": "pattern contrast",
+     "value": 4,
+     "min": 0.1,
+     "max": 5
+    },
+    {
+     "label": "shift speed",
+     "value": 1,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "shift loop (sec)",
+     "value": 5,
+     "min": 0,
+     "max": 10
+    },
+    {
+     "label": "imperfections",
+     "value": 0.3,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "imperfections scale",
+     "value": 10,
+     "min": 0.2,
+     "max": 25
+    }
+   ],
+   "adjusted": {
+    "label": "amount",
+    "from": 1,
+    "to": 7.5
+   },
+   "identity": false,
+   "sha256": "424e10d9e22d6d89"
+  },
+  {
+   "id": "cubify",
+   "name": "Cubify",
+   "category": "Distort",
+   "file": "cubify.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 2.924,
+   "p99": 49,
+   "max": 95,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "cube size",
+     "value": 6,
+     "min": 0,
+     "max": 8
+    },
+    {
+     "label": "cube stretch",
+     "value": 0,
+     "min": -1,
+     "max": 1
+    },
+    {
+     "label": "depth distortion",
+     "value": 1.8,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "rotation angle",
+     "value": 0,
+     "min": 0,
+     "max": 90
+    },
+    {
+     "label": "dispersion",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "cube size",
+    "from": 1.1,
+    "to": 6
+   },
+   "identity": false,
+   "sha256": "8b932e342dc910d3"
+  },
+  {
+   "id": "perspective",
+   "name": "Perspective",
+   "category": "Distort",
+   "file": "perspective.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 71.7379,
+   "p99": 246,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "camera zoom",
+     "value": 2.5,
+     "min": -5,
+     "max": 5
+    },
+    {
+     "label": "field of view",
+     "value": 60,
+     "min": 10,
+     "max": 170
+    },
+    {
+     "label": "rotate X",
+     "value": -25,
+     "min": -90,
+     "max": 90
+    },
+    {
+     "label": "rotate Y",
+     "value": 0,
+     "min": -90,
+     "max": 90
+    },
+    {
+     "label": "rotate Z",
+     "value": 0,
+     "min": -90,
+     "max": 90
+    },
+    {
+     "label": "background opacity",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "depth key value",
+     "value": -0.79,
+     "min": -3,
+     "max": 3
+    },
+    {
+     "label": "depth range",
+     "value": 1.89,
+     "min": 0,
+     "max": 3
+    }
+   ],
+   "adjusted": {
+    "label": "camera zoom",
+    "from": 0.17,
+    "to": 2.5
+   },
+   "identity": false,
+   "sha256": "90885d08a2a3f778"
+  },
+  {
+   "id": "pinch",
+   "name": "Pinch",
+   "category": "Distort",
+   "file": "pinch.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 37.2008,
+   "p99": 231,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "strength",
+     "value": 0.5,
+     "min": -1,
+     "max": 1
+    },
+    {
+     "label": "radius",
+     "value": 1.5,
+     "min": 0.01,
+     "max": 2
+    }
+   ],
+   "adjusted": {
+    "label": "strength",
+    "from": 0.4,
+    "to": 0.5
+   },
+   "identity": false,
+   "sha256": "f74de9dde9bd93de"
+  },
+  {
+   "id": "polar-to-rectangular",
+   "name": "Polar to rectangular",
+   "category": "Distort",
+   "file": "polar-to-rectangular.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 85.0829,
+   "p99": 242,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "angle",
+     "value": 270,
+     "min": 0,
+     "max": 360
+    },
+    {
+     "label": "radius",
+     "value": 1,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "distortion",
+     "value": 0,
+     "min": -1,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "angle",
+    "from": 0,
+    "to": 270
+   },
+   "identity": false,
+   "sha256": "17ce22c21d8a5236"
+  },
+  {
+   "id": "rectangular-to-polar",
+   "name": "Rectangular to polar",
+   "category": "Distort",
+   "file": "rectangular-to-polar.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 94.2724,
+   "p99": 245,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "angle",
+     "value": 270,
+     "min": 0,
+     "max": 360
+    },
+    {
+     "label": "radius",
+     "value": 1,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "distortion",
+     "value": 0.2,
+     "min": -1,
+     "max": 1
+    },
+    {
+     "label": "overlap",
+     "value": 0,
+     "min": 0,
+     "max": 0.5
+    }
+   ],
+   "adjusted": {
+    "label": "angle",
+    "from": 0,
+    "to": 270
+   },
+   "identity": false,
+   "sha256": "a369c53cdb60868d"
+  },
+  {
+   "id": "ripple",
+   "name": "Ripple",
+   "category": "Distort",
+   "file": "ripple.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 23.306,
+   "p99": 226,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "amplitude",
+     "value": 0.035,
+     "min": 0,
+     "max": 0.2
+    },
+    {
+     "label": "frequency",
+     "value": 50,
+     "min": 0,
+     "max": 200
+    },
+    {
+     "label": "phase",
+     "value": 0,
+     "min": 0,
+     "max": 360
+    },
+    {
+     "label": "animation speed",
+     "value": 0.8,
+     "min": -10,
+     "max": 10
+    },
+    {
+     "label": "dispersion",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": null,
+   "identity": false,
+   "sha256": "816c133c355eff9e"
+  },
+  {
+   "id": "swirl",
+   "name": "Swirl",
+   "category": "Distort",
+   "file": "swirl.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 88.1685,
+   "p99": 246,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "strength",
+     "value": 2.5,
+     "min": -5,
+     "max": 5
+    },
+    {
+     "label": "frequency",
+     "value": 41.4,
+     "min": 1,
+     "max": 100
+    },
+    {
+     "label": "amplitude",
+     "value": 0,
+     "min": 0,
+     "max": 1.5
+    },
+    {
+     "label": "phase",
+     "value": 0,
+     "min": 0,
+     "max": 360
+    }
+   ],
+   "adjusted": {
+    "label": "strength",
+    "from": 0.66,
+    "to": 2.5
+   },
+   "identity": false,
+   "sha256": "b090ba7373ae04db"
+  },
+  {
+   "id": "scatter",
+   "name": "Scatter",
+   "category": "Distort",
+   "file": "scatter.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 33.3457,
+   "p99": 229,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Shape",
+     "value": 0,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "Size",
+     "value": 0.52,
+     "min": 0.05,
+     "max": 10
+    },
+    {
+     "label": "Min Size",
+     "value": 3,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "Max Size",
+     "value": 3,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "Width Variance",
+     "value": 0,
+     "min": 0,
+     "max": 0.5
+    },
+    {
+     "label": "Rotation Variance",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Color",
+     "value": 2,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Color variation",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Mode",
+     "value": 0,
+     "min": 0,
+     "max": 5
+    },
+    {
+     "label": "Threshold",
+     "value": 0.7,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Density",
+     "value": 60,
+     "min": 2,
+     "max": 300
+    },
+    {
+     "label": "Grid Angle",
+     "value": 0,
+     "min": -90,
+     "max": 90
+    },
+    {
+     "label": "Spread",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Seed",
+     "value": 0,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Size",
+     "value": 0.5,
+     "min": 0,
+     "max": 2
+    },
+    {
+     "label": "Softness",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Opacity",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Angle",
+     "value": -45,
+     "min": -180,
+     "max": 180
+    },
+    {
+     "label": "Distance",
+     "value": 0.15,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Spread",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Blur",
+     "value": 0.3,
+     "min": 0,
+     "max": 4
+    }
+   ],
+   "adjusted": null,
+   "identity": false,
+   "sha256": "373b04347d4a0919"
+  },
+  {
+   "id": "texture-displacement",
+   "name": "Displacement",
+   "category": "",
+   "file": "texture-displacement.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 29.6575,
+   "p99": 225,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "texture scale",
+     "value": 4,
+     "min": 1,
+     "max": 5
+    },
+    {
+     "label": "map blur",
+     "value": 0,
+     "min": 0,
+     "max": 50
+    },
+    {
+     "label": "amount",
+     "value": 1,
+     "min": 0,
+     "max": 10
+    }
+   ],
+   "adjusted": {
+    "label": "texture scale",
+    "from": 1,
+    "to": 4
+   },
+   "identity": false,
+   "sha256": "ab676148849dd740"
+  },
+  {
+   "id": "transform",
+   "name": "Transform",
+   "category": "Distort",
+   "file": "transform.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 81.5722,
+   "p99": 223,
+   "max": 255,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "scale amount",
+     "value": 1.5,
+     "min": -3,
+     "max": 3
+    },
+    {
+     "label": "rotation",
+     "value": 0,
+     "min": 0,
+     "max": 360
+    },
+    {
+     "label": "symmetry axes",
+     "value": 5,
+     "min": 0,
+     "max": 16
+    },
+    {
+     "label": "axis angle",
+     "value": 0,
+     "min": 0,
+     "max": 360
+    },
+    {
+     "label": "background opacity",
+     "value": 0,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "scale amount",
+    "from": 0.39,
+    "to": 1.5
+   },
+   "identity": false,
+   "sha256": "f7e729f05ebeafc5"
+  },
+  {
+   "id": "text",
+   "name": "Text",
+   "category": "Overlay",
+   "file": "text.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 0,
+   "p99": 0,
+   "max": 0,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "Size",
+     "value": 0.453,
+     "min": 0.01,
+     "max": 0.6
+    },
+    {
+     "label": "Rotation",
+     "value": 180,
+     "min": -360,
+     "max": 360
+    },
+    {
+     "label": "Line Height",
+     "value": 2.4,
+     "min": 0.5,
+     "max": 3
+    },
+    {
+     "label": "Letter Spacing",
+     "value": 0.425,
+     "min": -0.1,
+     "max": 0.6
+    },
+    {
+     "label": "Opacity",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "Stroke Width",
+     "value": 0,
+     "min": 0,
+     "max": 30
+    },
+    {
+     "label": "Blend",
+     "value": 0,
+     "min": 0,
+     "max": 23
+    }
+   ],
+   "adjusted": {
+    "label": "Letter Spacing",
+    "from": 0,
+    "to": 0.42499999999999993
+   },
+   "identity": true,
+   "sha256": "4bb3191efb3b5981"
+  },
+  {
+   "id": "noise",
+   "name": "Noise",
+   "category": "Overlay",
+   "file": "noise.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 4.4954,
+   "p99": 20,
+   "max": 41,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "amount",
+     "value": 0.9,
+     "min": 0,
+     "max": 3
+    },
+    {
+     "label": "size",
+     "value": 1,
+     "min": 0.5,
+     "max": 3
+    },
+    {
+     "label": "floor",
+     "value": 0.02,
+     "min": 0,
+     "max": 0.3
+    },
+    {
+     "label": "chroma",
+     "value": 0.8,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "shadow",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "mid-tone",
+     "value": 0.5,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "highlight",
+     "value": 0.8,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "speed",
+     "value": 0,
+     "min": 0,
+     "max": 60
+    }
+   ],
+   "adjusted": null,
+   "identity": false,
+   "sha256": "c93a34d08df31b99"
+  },
+  {
+   "id": "blob-tracker",
+   "name": "Blob Tracker",
+   "category": "",
+   "error": "timeout Runtime.evaluate"
+  },
+  {
+   "id": "layer-mix",
+   "name": "Layer Mix",
+   "category": "Overlay",
+   "file": "layer-mix.png",
+   "w": 1024,
+   "h": 1024,
+   "mean": 25.6725,
+   "p99": 145,
+   "max": 199,
+   "params": [
+    {
+     "label": "Opacity",
+     "value": 100,
+     "min": 0,
+     "max": 100
+    },
+    {
+     "label": "opacity",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "scale",
+     "value": 3.78,
+     "min": 0.1,
+     "max": 5
+    },
+    {
+     "label": "rotation",
+     "value": 0,
+     "min": -180,
+     "max": 180
+    },
+    {
+     "label": "tolerance",
+     "value": 0.05,
+     "min": 0,
+     "max": 1
+    },
+    {
+     "label": "softness",
+     "value": 0.1,
+     "min": 0,
+     "max": 0.5
+    },
+    {
+     "label": "despill",
+     "value": 1,
+     "min": 0,
+     "max": 1
+    }
+   ],
+   "adjusted": {
+    "label": "scale",
+    "from": 1,
+    "to": 3.7750000000000004
+   },
+   "identity": false,
+   "sha256": "333f6e4642844f6c"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "effect": "camera-shake",
+ "name": "Camera shake",
+ "passes": [
+  "camera-shake.glsl"
+ ],
+ "params": [
+  {
+   "key": "motion_scale",
+   "label": "Motion Scale",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.01,
+   "default": 2,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "speed_scale",
+   "label": "Speed Scale",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.001,
+   "default": 0.899,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "motion_blur",
+   "label": "Motion Blur",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "pan_amplitude",
+   "label": "Pan Amplitude",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.001,
+   "default": 0.597,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "tilt_amplitude",
+   "label": "Tilt Amplitude",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.001,
+   "default": 0.023,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "rotation_amplitude",
+   "label": "Rotation Amplitude",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.001,
+   "default": 0.1,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "ptr_speed",
+   "label": "PTR Speed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.001,
+   "default": 0.5,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "zoom_amplitude",
+   "label": "Zoom Amplitude",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.001,
+   "default": 0,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "zoom_speed",
+   "label": "Zoom Speed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.001,
+   "default": 0,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "phase",
+   "label": "Phase",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.001,
+   "default": 0.75,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "randomness_scale",
+   "label": "Randomness Scale",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.001,
+   "default": 1,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "randomness_speed",
+   "label": "Randomness Speed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.001,
+   "default": 1.457,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "pause_length",
+   "label": "Pause Length",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.001,
+   "default": 0.419,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "pause_interval",
+   "label": "Pause Interval",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 60,
+   "step": 1,
+   "default": 18,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "pause_randomness",
+   "label": "Pause Randomness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.001,
+   "default": 0.155,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  },
+  {
+   "key": "random_seed",
+   "label": "Random Seed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 8,
+   "pass": "camera-shake.glsl",
+   "passes": [
+    "camera-shake.glsl"
+   ]
+  }
+ ]
+}

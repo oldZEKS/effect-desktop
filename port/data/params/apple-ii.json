@@ -1,0 +1,218 @@
+{
+ "effect": "apple-ii",
+ "name": "Apple II",
+ "passes": [
+  "apple-ii.glsl"
+ ],
+ "params": [
+  {
+   "key": "mode",
+   "label": "Mode",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Hi-Res",
+     "value": 0
+    },
+    {
+     "label": "Hi-Res Mono",
+     "value": 1
+    },
+    {
+     "label": "Double Hi-Res",
+     "value": 2
+    }
+   ],
+   "pass": "apple-ii.glsl",
+   "passes": [
+    "apple-ii.glsl"
+   ]
+  },
+  {
+   "key": "screen_43",
+   "label": "4:3 raster",
+   "kind": "scalar",
+   "type": "int",
+   "default": 0,
+   "desc": "Squash the source into the real 280x192 screen",
+   "pass": "apple-ii.glsl",
+   "passes": [
+    "apple-ii.glsl"
+   ]
+  },
+  {
+   "key": "exposure",
+   "label": "Exposure",
+   "kind": "range",
+   "type": "float",
+   "min": -2,
+   "max": 2,
+   "step": 0.01,
+   "default": 0,
+   "pass": "apple-ii.glsl",
+   "passes": [
+    "apple-ii.glsl"
+   ]
+  },
+  {
+   "key": "color_drive",
+   "label": "Color priority",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "How much chroma steers the 1-bit decision. At 0 it is a pure luma dither",
+   "pass": "apple-ii.glsl",
+   "passes": [
+    "apple-ii.glsl"
+   ]
+  },
+  {
+   "key": "dither",
+   "label": "Dither",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "pass": "apple-ii.glsl",
+   "passes": [
+    "apple-ii.glsl"
+   ]
+  },
+  {
+   "key": "dither_mode",
+   "label": "Dither pattern",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Ordered 4x4",
+     "value": 0
+    },
+    {
+     "label": "Ordered 8x8",
+     "value": 1
+    },
+    {
+     "label": "Noise",
+     "value": 2
+    }
+   ],
+   "pass": "apple-ii.glsl",
+   "passes": [
+    "apple-ii.glsl"
+   ]
+  },
+  {
+   "key": "luma_bw",
+   "label": "Luma blur",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 8,
+   "step": 0.1,
+   "default": 4,
+   "desc": "Luma filter width in 14 MHz samples",
+   "pass": "apple-ii.glsl",
+   "passes": [
+    "apple-ii.glsl"
+   ]
+  },
+  {
+   "key": "chroma_bw",
+   "label": "Color bleed",
+   "kind": "range",
+   "type": "float",
+   "min": 2,
+   "max": 8,
+   "step": 0.1,
+   "default": 8,
+   "desc": "Chroma filter width in 14 MHz samples. Color modes only",
+   "pass": "apple-ii.glsl",
+   "passes": [
+    "apple-ii.glsl"
+   ]
+  },
+  {
+   "key": "tint",
+   "label": "Tint",
+   "kind": "range",
+   "type": "float",
+   "min": -60,
+   "max": 60,
+   "step": 0.5,
+   "default": 0,
+   "pass": "apple-ii.glsl",
+   "passes": [
+    "apple-ii.glsl"
+   ]
+  },
+  {
+   "key": "saturation",
+   "label": "Saturation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 1,
+   "pass": "apple-ii.glsl",
+   "passes": [
+    "apple-ii.glsl"
+   ]
+  },
+  {
+   "key": "crt_gamma",
+   "label": "CRT gamma",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.6,
+   "step": 0.01,
+   "default": 0.3,
+   "random": 0,
+   "pass": "apple-ii.glsl",
+   "passes": [
+    "apple-ii.glsl"
+   ]
+  },
+  {
+   "key": "phosphor",
+   "label": "Phosphor",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.29,
+    1,
+    0.44
+   ],
+   "desc": "Mono mode only",
+   "random": 0,
+   "pass": "apple-ii.glsl",
+   "passes": [
+    "apple-ii.glsl"
+   ]
+  },
+  {
+   "key": "scanline",
+   "label": "Scanlines",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "pass": "apple-ii.glsl",
+   "passes": [
+    "apple-ii.glsl"
+   ]
+  }
+ ]
+}

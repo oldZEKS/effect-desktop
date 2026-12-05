@@ -1,0 +1,92 @@
+{
+ "effect": "gaussian-blur",
+ "name": "Gaussian blur",
+ "passes": [
+  "gaussian-blur-1.glsl",
+  "gaussian-blur-2.glsl",
+  "gaussian-blur-3.glsl"
+ ],
+ "params": [
+  {
+   "key": "strength",
+   "label": "strength",
+   "kind": "range",
+   "type": "float",
+   "min": 0.3,
+   "max": 50,
+   "step": 0.01,
+   "default": 14,
+   "pass": "gaussian-blur-1.glsl",
+   "passes": [
+    "gaussian-blur-1.glsl",
+    "gaussian-blur-2.glsl"
+   ]
+  },
+  {
+   "key": "aspect",
+   "label": "aspect",
+   "kind": "range",
+   "type": "float",
+   "min": -2,
+   "max": 2,
+   "default": 0,
+   "pass": "gaussian-blur-1.glsl",
+   "passes": [
+    "gaussian-blur-1.glsl",
+    "gaussian-blur-2.glsl"
+   ]
+  },
+  {
+   "key": "opacity",
+   "label": "opacity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "opacity of blurred layer",
+   "pass": "gaussian-blur-3.glsl",
+   "passes": [
+    "gaussian-blur-3.glsl"
+   ]
+  },
+  {
+   "key": "blendMode",
+   "label": "Blend mode",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Normal",
+     "value": 0
+    },
+    {
+     "label": "Multiply",
+     "value": 1
+    },
+    {
+     "label": "Subtract",
+     "value": 2
+    },
+    {
+     "label": "Divide",
+     "value": 3
+    },
+    {
+     "label": "Lighten",
+     "value": 4
+    },
+    {
+     "label": "Screen",
+     "value": 5
+    }
+   ],
+   "pass": "gaussian-blur-3.glsl",
+   "passes": [
+    "gaussian-blur-3.glsl"
+   ]
+  }
+ ]
+}

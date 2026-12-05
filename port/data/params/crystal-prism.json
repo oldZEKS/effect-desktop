@@ -1,0 +1,338 @@
+{
+ "effect": "crystal-prism",
+ "name": "Crystal prism",
+ "passes": [
+  "crystal-prism-1.glsl",
+  "crystal-prism-2.glsl",
+  "crystal-prism-3.glsl",
+  "crystal-prism-4.glsl"
+ ],
+ "params": [
+  {
+   "key": "shape",
+   "label": "Stone",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Crystal",
+     "value": 0
+    },
+    {
+     "label": "Prism",
+     "value": 1
+    },
+    {
+     "label": "Diamond",
+     "value": 2
+    },
+    {
+     "label": "Drop",
+     "value": 3
+    },
+    {
+     "label": "Quartz",
+     "value": 4
+    },
+    {
+     "label": "Kaleidoscope",
+     "value": 5
+    },
+    {
+     "label": "Strips",
+     "value": 6
+    },
+    {
+     "label": "Wedge",
+     "value": 7
+    },
+    {
+     "label": "Ball",
+     "value": 8
+    },
+    {
+     "label": "Rod",
+     "value": 9
+    },
+    {
+     "label": "Lens",
+     "value": 10
+    },
+    {
+     "label": "Melted glass",
+     "value": 11
+    }
+   ],
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "center",
+   "label": "Position",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -2,
+   "max": 2,
+   "default": [
+    -0.41,
+    0.02
+   ],
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "size",
+   "label": "Size",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 3,
+   "step": 0.01,
+   "default": 2.52,
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "facets",
+   "label": "Facets",
+   "kind": "range",
+   "type": "float",
+   "min": 3,
+   "max": 16,
+   "step": 1,
+   "default": 11,
+   "desc": "crystal / kaleidoscope / strips",
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "irregularity",
+   "label": "Irregularity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.76,
+   "desc": "crystal / melted glass",
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "seed",
+   "label": "Seed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 22,
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "roundness",
+   "label": "Roundness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "rounded facet edges: the picture bends around them",
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "tiltX",
+   "label": "Tilt X",
+   "kind": "range",
+   "type": "float",
+   "min": -180,
+   "max": 180,
+   "step": 1,
+   "default": -85,
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "tiltY",
+   "label": "Tilt Y",
+   "kind": "range",
+   "type": "float",
+   "min": -180,
+   "max": 180,
+   "step": 1,
+   "default": -15,
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "spin",
+   "label": "Spin",
+   "kind": "range",
+   "type": "float",
+   "min": -180,
+   "max": 180,
+   "step": 1,
+   "default": 0,
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "ior",
+   "label": "Refraction",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 2.4,
+   "step": 0.01,
+   "default": 1.16,
+   "desc": "index of refraction",
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "clarity",
+   "label": "Clarity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.66,
+   "desc": "sharpness of the image seen through the glass",
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl",
+    "crystal-prism-4.glsl"
+   ]
+  },
+  {
+   "key": "chroma",
+   "label": "Chroma",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.33,
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "reflection",
+   "label": "Reflection",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "internal reflection ghosts",
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "proximity",
+   "label": "Proximity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.8,
+   "step": 0.01,
+   "default": 0.04,
+   "desc": "how out of focus the stone is",
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "samples",
+   "label": "Quality",
+   "kind": "range",
+   "type": "float",
+   "min": 4,
+   "max": 32,
+   "step": 1,
+   "default": 12,
+   "desc": "aperture rays per pixel",
+   "random": 0,
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "spinSpeed",
+   "label": "Spin speed",
+   "kind": "range",
+   "type": "float",
+   "min": -90,
+   "max": 90,
+   "step": 0.5,
+   "default": 2,
+   "desc": "degrees per second",
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "shake",
+   "label": "Shake",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.01,
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  },
+  {
+   "key": "shakeSpeed",
+   "label": "Shake speed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.01,
+   "default": 1,
+   "pass": "crystal-prism-3.glsl",
+   "passes": [
+    "crystal-prism-3.glsl"
+   ]
+  }
+ ]
+}

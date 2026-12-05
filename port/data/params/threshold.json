@@ -1,0 +1,154 @@
+{
+ "effect": "threshold",
+ "name": "Threshold",
+ "passes": [
+  "threshold-1.glsl",
+  "threshold-2.glsl",
+  "threshold-3.glsl"
+ ],
+ "params": [
+  {
+   "key": "threshold",
+   "label": "threshold",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 255,
+   "step": 1,
+   "default": 128,
+   "desc": "threshold level (0-255, like Photoshop)",
+   "pass": "threshold-1.glsl",
+   "passes": [
+    "threshold-1.glsl"
+   ]
+  },
+  {
+   "key": "edgeMode",
+   "label": "edge mode",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0,
+   "desc": "show 1px edge line at threshold",
+   "pass": "threshold-1.glsl",
+   "passes": [
+    "threshold-1.glsl"
+   ]
+  },
+  {
+   "key": "offsetAmount",
+   "label": "offset amount",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 10,
+   "step": 1,
+   "default": 0,
+   "desc": "number of offset threshold lines",
+   "pass": "threshold-1.glsl",
+   "passes": [
+    "threshold-1.glsl"
+   ]
+  },
+  {
+   "key": "offsetDistance",
+   "label": "distance",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 50,
+   "step": 1,
+   "default": 0,
+   "desc": "distance between offset threshold lines",
+   "pass": "threshold-1.glsl",
+   "passes": [
+    "threshold-1.glsl"
+   ]
+  },
+  {
+   "key": "dilationSize",
+   "label": "outline",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 10,
+   "step": 1,
+   "default": 0,
+   "desc": "dilation kernel size (0 disables)",
+   "pass": "threshold-2.glsl",
+   "passes": [
+    "threshold-2.glsl"
+   ]
+  },
+  {
+   "key": "dilationStrength",
+   "label": "outline strength",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "dilation blend strength",
+   "pass": "threshold-2.glsl",
+   "passes": [
+    "threshold-2.glsl"
+   ]
+  },
+  {
+   "key": "kernelType",
+   "label": "outline type",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 1,
+   "default": 0,
+   "desc": "kernel: 0=box",
+   "pass": "threshold-2.glsl",
+   "passes": [
+    "threshold-2.glsl"
+   ]
+  },
+  {
+   "key": "mixAmount",
+   "label": "blend strength",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "blend strength with original",
+   "pass": "threshold-3.glsl",
+   "passes": [
+    "threshold-3.glsl"
+   ]
+  },
+  {
+   "key": "blendMode",
+   "label": "blend mode",
+   "kind": "range",
+   "type": "int",
+   "min": 0,
+   "max": 6,
+   "step": 1,
+   "default": 5,
+   "desc": "blend mode: 0=normal",
+   "pass": "threshold-3.glsl",
+   "passes": [
+    "threshold-3.glsl"
+   ]
+  },
+  {
+   "key": "thresholdColor",
+   "label": "color",
+   "kind": "color",
+   "type": "vec3",
+   "desc": "threshold layer color",
+   "pass": "threshold-3.glsl",
+   "passes": [
+    "threshold-3.glsl"
+   ]
+  }
+ ]
+}

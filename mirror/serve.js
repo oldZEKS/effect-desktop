@@ -94,6 +94,27 @@ http
       return;
     }
 
+    if (p.startsWith('/__blob/')) {
+      // render sink: POST raw bytes to /__blob/<dir>/<name> -> port/effects/<dir>/<name>.png
+      if (req.method !== 'POST') {
+        res.writeHead(405, { 'content-type': 'text/plain' });
+        res.end('POST only');
+        return;
+      }
+      const parts = p.slice('/__blob/'.length).split('/').map((s) => s.replace(/[^a-z0-9._-]/gi, ''));
+      const dir = path.join(path.dirname(PUBLIC), 'port', 'effects', parts[0]);
+      const name = parts[1] || 'out';
+      const chunks = [];
+      req.on('data', (c) => chunks.push(c));
+      req.on('end', () => {
+        fs.mkdirSync(dir, { recursive: true });
+        fs.writeFileSync(path.join(dir, name), Buffer.concat(chunks));
+        res.writeHead(200, { 'content-type': 'application/json' });
+        res.end(JSON.stringify({ saved: `${parts[0]}/${name}`, bytes: chunks.reduce((a, c) => a + c.length, 0) }));
+      });
+      return;
+    }
+
     if (p.startsWith('/api/')) {      if (p.startsWith('/api/presets/shared/')) {
         return json(res, presetsShared(p.split('/api/presets/shared/')[1]));
       }
@@ -105,6 +126,36 @@ http
     }
 
     if (p === '/') p = '/index.html';
+
+    // direct shader runner + port assets (shaders, textures, data)
+    if (p.startsWith('/runner')) {
+      const rel = p === '/runner' || p === '/runner/' ? 'index.html' : p.slice('/runner/'.length);
+      const file = path.join(__dirname, 'runner', rel);
+      return fs.readFile(file, (e, buf) => {
+        if (e) { res.writeHead(404, { 'content-type': 'text/plain' }); res.end('404 ' + p); return; }
+        res.writeHead(200, { 'content-type': mime[path.extname(file).toLowerCase()] || 'application/octet-stream', 'cache-control': 'no-store' });
+        res.end(buf);
+      });
+    }
+    if (p.startsWith('/p/')) {
+      const rel = p.slice(3).split('/').filter((s) => s && s !== '..').join('/');
+      const file = path.join(path.dirname(PUBLIC), 'port', rel);
+      return fs.readFile(file, (e, buf) => {
+        if (e) { res.writeHead(404, { 'content-type': 'text/plain' }); res.end('404 ' + p); return; }
+        res.writeHead(200, { 'content-type': mime[path.extname(file).toLowerCase()] || 'application/octet-stream', 'cache-control': 'no-store' });
+        res.end(buf);
+      });
+    }
+
+    // oracle fixtures live under port/input, not public/
+    if (p === '/chart.png' || p === '/portrait.png') {
+      const fixture = path.join(path.dirname(PUBLIC), 'port', 'input', p.slice(1));
+      return fs.readFile(fixture, (e, buf) => {
+        if (e) { res.writeHead(404, { 'content-type': 'text/plain' }); res.end('404 ' + p); return; }
+        res.writeHead(200, { 'content-type': 'image/png', 'cache-control': 'no-store' });
+        res.end(buf);
+      });
+    }
     let file = path.join(PUBLIC, p);
     fs.stat(file, (err, st) => {
       if (!err && st.isDirectory()) {

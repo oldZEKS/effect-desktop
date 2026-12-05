@@ -1,0 +1,116 @@
+{
+ "id": "jpeg-glitch",
+ "name": "JPEG glitch",
+ "category": "Glitch",
+ "file": "jpeg-glitch.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 5.215,
+ "p99": 62,
+ "max": 255,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Compression",
+   "value": 75,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Block size",
+   "value": 1,
+   "min": 1,
+   "max": 16
+  },
+  {
+   "label": "AC gain",
+   "value": 1,
+   "min": -2,
+   "max": 2
+  },
+  {
+   "label": "Corruption",
+   "value": 0,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Detail loss",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Start",
+   "value": 0,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "End",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Seed",
+   "value": 1,
+   "min": 1,
+   "max": 9999
+  },
+  {
+   "label": "Breaking bytes",
+   "value": 0,
+   "min": 0,
+   "max": 64
+  },
+  {
+   "label": "Max random value",
+   "value": 255,
+   "min": 1,
+   "max": 255
+  },
+  {
+   "label": "Chroma / luma",
+   "value": 0,
+   "min": -1,
+   "max": 1
+  },
+  {
+   "label": "Decoder mismatch",
+   "value": 0,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "QTC position",
+   "value": -1,
+   "min": -1,
+   "max": 63
+  },
+  {
+   "label": "QTC value",
+   "value": 16,
+   "min": 1,
+   "max": 255
+  },
+  {
+   "label": "QTC target",
+   "value": 2,
+   "min": 0,
+   "max": 2
+  }
+ ],
+ "adjusted": {
+  "label": "Compression",
+  "from": 96,
+  "to": 75
+ },
+ "identity": false,
+ "sha256": "2cf816ce8fc4c799"
+}

@@ -1,0 +1,69 @@
+{
+ "effect": "rectangular-to-polar",
+ "name": "Rectangular to polar",
+ "passes": [
+  "rectangular-to-polar-v2.glsl"
+ ],
+ "params": [
+  {
+   "key": "center",
+   "label": "center",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -2,
+   "max": 2,
+   "pass": "rectangular-to-polar-v2.glsl",
+   "passes": [
+    "rectangular-to-polar-v2.glsl"
+   ]
+  },
+  {
+   "key": "angle",
+   "label": "angle",
+   "kind": "scalar",
+   "type": "float",
+   "max": 360,
+   "step": 1,
+   "desc": "rotation",
+   "pass": "rectangular-to-polar-v2.glsl",
+   "passes": [
+    "rectangular-to-polar-v2.glsl"
+   ]
+  },
+  {
+   "key": "radius",
+   "label": "radius",
+   "kind": "scalar",
+   "type": "float",
+   "max": 3,
+   "default": 1,
+   "pass": "rectangular-to-polar-v2.glsl",
+   "passes": [
+    "rectangular-to-polar-v2.glsl"
+   ]
+  },
+  {
+   "key": "distortion",
+   "label": "distortion",
+   "kind": "scalar",
+   "type": "float",
+   "min": -1,
+   "default": 0.2,
+   "pass": "rectangular-to-polar-v2.glsl",
+   "passes": [
+    "rectangular-to-polar-v2.glsl"
+   ]
+  },
+  {
+   "key": "overlap",
+   "label": "overlap",
+   "kind": "scalar",
+   "type": "float",
+   "max": 0.5,
+   "pass": "rectangular-to-polar-v2.glsl",
+   "passes": [
+    "rectangular-to-polar-v2.glsl"
+   ]
+  }
+ ]
+}

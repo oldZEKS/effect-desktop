@@ -1,0 +1,122 @@
+{
+ "id": "camera-shake",
+ "name": "Camera shake",
+ "category": "Blur",
+ "file": "camera-shake.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 23.0326,
+ "p99": 200,
+ "max": 255,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Motion Scale",
+   "value": 3,
+   "min": 0,
+   "max": 4
+  },
+  {
+   "label": "Speed Scale",
+   "value": 0.899,
+   "min": 0,
+   "max": 4
+  },
+  {
+   "label": "Motion Blur",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Pan Amplitude",
+   "value": 0.597,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Tilt Amplitude",
+   "value": 0.023,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Rotation Amplitude",
+   "value": 0.1,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "PTR Speed",
+   "value": 0.5,
+   "min": 0,
+   "max": 4
+  },
+  {
+   "label": "Zoom Amplitude",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Zoom Speed",
+   "value": 0,
+   "min": 0,
+   "max": 4
+  },
+  {
+   "label": "Phase",
+   "value": 0.75,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Randomness Scale",
+   "value": 1,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "label": "Randomness Speed",
+   "value": 1.457,
+   "min": 0,
+   "max": 4
+  },
+  {
+   "label": "Pause Length",
+   "value": 0.419,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Pause Interval",
+   "value": 18,
+   "min": 1,
+   "max": 60
+  },
+  {
+   "label": "Pause Randomness",
+   "value": 0.155,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Random Seed",
+   "value": 8,
+   "min": 0,
+   "max": 100
+  }
+ ],
+ "adjusted": {
+  "label": "Motion Scale",
+  "from": 2,
+  "to": 3
+ },
+ "identity": false,
+ "sha256": "a9c1dc2753dcb5f5"
+}

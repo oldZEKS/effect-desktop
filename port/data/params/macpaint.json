@@ -1,0 +1,240 @@
+{
+ "effect": "macpaint",
+ "name": "MacPaint",
+ "passes": [
+  "macpaint.glsl"
+ ],
+ "params": [
+  {
+   "key": "slots",
+   "label": "Patterns",
+   "kind": "range",
+   "type": "int",
+   "min": 0,
+   "max": 524287,
+   "step": 1,
+   "default": 131141,
+   "desc": "bitmask of enabled patterns",
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "slots_hi",
+   "label": "slots hi",
+   "kind": "range",
+   "type": "int",
+   "min": 0,
+   "max": 524287,
+   "step": 1,
+   "default": 410112,
+   "desc": "bitmask of enabled patterns",
+   "hidden": true,
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "bitmap_width",
+   "label": "Bitmap width",
+   "kind": "range",
+   "type": "float",
+   "min": 32,
+   "max": 4096,
+   "step": 1,
+   "default": 342,
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "threshold",
+   "label": "Threshold",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.001,
+   "default": 0.354,
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "contrast",
+   "label": "Contrast",
+   "kind": "range",
+   "type": "float",
+   "min": 0.1,
+   "max": 4,
+   "step": 0.01,
+   "default": 2.5,
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "grain",
+   "label": "Grain",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "smoothing",
+   "label": "Smooth",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": 1,
+   "desc": "flattens noise into even tone",
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "sharpen",
+   "label": "Sharpen",
+   "kind": "range",
+   "type": "float",
+   "min": -1,
+   "max": 2,
+   "step": 0.01,
+   "default": -0.83,
+   "desc": "negative values denoise",
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "radius",
+   "label": "Radius",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 5,
+   "step": 0.1,
+   "default": 1.2,
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "edge_mode",
+   "label": "Edges",
+   "kind": "select",
+   "type": "int",
+   "default": 1,
+   "options": [
+    {
+     "label": "Off",
+     "value": 0
+    },
+    {
+     "label": "Ink",
+     "value": 1
+    },
+    {
+     "label": "Shade",
+     "value": 2
+    }
+   ],
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "edge_threshold",
+   "label": "Edge threshold",
+   "kind": "range",
+   "type": "float",
+   "min": 0.01,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.1,
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "edge_width",
+   "label": "Edge width",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 3,
+   "step": 0.1,
+   "default": 1.1,
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "ink_color",
+   "label": "Ink",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.06,
+    0.06,
+    0.07
+   ],
+   "random": 0,
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "paper_color",
+   "label": "Paper",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.97,
+    0.96,
+    0.92
+   ],
+   "random": 0,
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  },
+  {
+   "key": "blend",
+   "label": "Blend",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "random": 0,
+   "pass": "macpaint.glsl",
+   "passes": [
+    "macpaint.glsl"
+   ]
+  }
+ ]
+}

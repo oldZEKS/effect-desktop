@@ -1,0 +1,62 @@
+{
+ "id": "film-grain",
+ "name": "Film Grain",
+ "category": "Film",
+ "file": "film-grain.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 2.1979,
+ "p99": 12,
+ "max": 34,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Type",
+   "value": 13,
+   "min": 0,
+   "max": 17
+  },
+  {
+   "label": "Amount",
+   "value": 0.75,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Highlights",
+   "value": 0.75,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Midtones",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Shadows",
+   "value": 0.5,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Frame Interval",
+   "value": 0,
+   "min": 0,
+   "max": 60
+  }
+ ],
+ "adjusted": {
+  "label": "Highlights",
+  "from": 0.5,
+  "to": 0.75
+ },
+ "identity": false,
+ "sha256": "5e6c6a95c427ea54"
+}

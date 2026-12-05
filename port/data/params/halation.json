@@ -1,0 +1,141 @@
+{
+ "effect": "halation",
+ "name": "Halation",
+ "passes": [
+  "halation-1.glsl",
+  "halation-2.glsl",
+  "halation-3.glsl",
+  "halation-4.glsl"
+ ],
+ "params": [
+  {
+   "key": "threshold",
+   "label": "Threshold",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.6,
+   "pass": "halation-1.glsl",
+   "passes": [
+    "halation-1.glsl"
+   ]
+  },
+  {
+   "key": "smoothness",
+   "label": "Knee",
+   "kind": "range",
+   "type": "float",
+   "min": 0.01,
+   "max": 0.8,
+   "step": 0.01,
+   "default": 0.25,
+   "pass": "halation-1.glsl",
+   "passes": [
+    "halation-1.glsl"
+   ]
+  },
+  {
+   "key": "amplify",
+   "label": "Boost",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "halation-1.glsl",
+   "passes": [
+    "halation-1.glsl",
+    "halation-4.glsl"
+   ]
+  },
+  {
+   "key": "localDiffusion",
+   "label": "Local Diffusion",
+   "kind": "range",
+   "type": "float",
+   "min": 0.005,
+   "max": 0.2,
+   "step": 0.005,
+   "default": 0.04,
+   "pass": "halation-2.glsl",
+   "passes": [
+    "halation-2.glsl",
+    "halation-3.glsl"
+   ]
+  },
+  {
+   "key": "globalDiffusion",
+   "label": "Global Diffusion",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.4,
+   "step": 0.005,
+   "default": 0.12,
+   "pass": "halation-2.glsl",
+   "passes": [
+    "halation-2.glsl",
+    "halation-3.glsl"
+   ]
+  },
+  {
+   "key": "intensity",
+   "label": "Intensity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.7,
+   "pass": "halation-4.glsl",
+   "passes": [
+    "halation-4.glsl"
+   ]
+  },
+  {
+   "key": "hue",
+   "label": "Hue",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "halation-4.glsl",
+   "passes": [
+    "halation-4.glsl"
+   ]
+  },
+  {
+   "key": "backgroundGain",
+   "label": "Background Gain",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.85,
+   "pass": "halation-4.glsl",
+   "passes": [
+    "halation-4.glsl"
+   ]
+  },
+  {
+   "key": "blueComp",
+   "label": "Compensation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "halation-4.glsl",
+   "passes": [
+    "halation-4.glsl"
+   ]
+  }
+ ]
+}

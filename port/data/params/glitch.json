@@ -1,0 +1,93 @@
+{
+ "effect": "glitch",
+ "name": "Glitch",
+ "passes": [
+  "glitch.glsl"
+ ],
+ "params": [
+  {
+   "key": "gscale",
+   "label": "glitch scale",
+   "kind": "scalar",
+   "type": "float",
+   "max": 5,
+   "default": 0.38,
+   "desc": "global scale (logarithmic)",
+   "pass": "glitch.glsl",
+   "passes": [
+    "glitch.glsl"
+   ]
+  },
+  {
+   "key": "oscale",
+   "label": "offset scale",
+   "kind": "scalar",
+   "type": "float",
+   "max": 5,
+   "default": 3.44,
+   "desc": "octave scale (logarithmic)",
+   "pass": "glitch.glsl",
+   "passes": [
+    "glitch.glsl"
+   ]
+  },
+  {
+   "key": "angle",
+   "label": "angle",
+   "kind": "scalar",
+   "type": "float",
+   "max": 180,
+   "step": 1,
+   "default": 34,
+   "pass": "glitch.glsl",
+   "passes": [
+    "glitch.glsl"
+   ]
+  },
+  {
+   "key": "strength",
+   "label": "(red shift strength, green shift strength, blue shift strength)",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.29,
+    0.29,
+    0.25
+   ],
+   "desc": "strength (low/mid/high octave)",
+   "pass": "glitch.glsl",
+   "passes": [
+    "glitch.glsl"
+   ]
+  },
+  {
+   "key": "threshold",
+   "label": "(red threshold, green threshold, bleu threshold)",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.76,
+    0.9,
+    0.66
+   ],
+   "desc": "threshold (low/mid/high octave)",
+   "pass": "glitch.glsl",
+   "passes": [
+    "glitch.glsl"
+   ]
+  },
+  {
+   "key": "seed",
+   "label": "random seed",
+   "kind": "scalar",
+   "type": "float",
+   "step": 0.001,
+   "default": 0.365,
+   "desc": "random seed",
+   "pass": "glitch.glsl",
+   "passes": [
+    "glitch.glsl"
+   ]
+  }
+ ]
+}

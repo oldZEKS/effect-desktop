@@ -1,0 +1,233 @@
+{
+ "effect": "vhs",
+ "name": "VHS",
+ "passes": [
+  "vhs.glsl"
+ ],
+ "params": [
+  {
+   "key": "internalWidth",
+   "label": "resolution",
+   "kind": "range",
+   "type": "float",
+   "min": 128,
+   "max": 1024,
+   "step": 1,
+   "default": 320,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "distortion",
+   "label": "distortion",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2.5,
+   "step": 0.01,
+   "default": 0.23,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "colorBleed",
+   "label": "color fringing",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 2,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "tapeWave",
+   "label": "wobble",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 2,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "tapeCrease",
+   "label": "tape crease",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "tracking",
+   "label": "tracking noise",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 2,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "verticalJump",
+   "label": "vertical jump",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.05,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "creaseSparkle",
+   "label": "sparkle",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 1,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "acBeat",
+   "label": "flicker",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.06,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "chromaNoise",
+   "label": "grain",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.75,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "saturation",
+   "label": "saturation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2.5,
+   "step": 0.01,
+   "default": 2,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "yiqShift",
+   "label": "color shift",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.1,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "colorUnderMix",
+   "label": "color blend",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "lumaBandwidth",
+   "label": "softness",
+   "kind": "range",
+   "type": "float",
+   "min": 0.4,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "chromaDelay",
+   "label": "color delay",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 8,
+   "step": 0.1,
+   "default": 5.8,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  },
+  {
+   "key": "sharpening",
+   "label": "sharpening",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.25,
+   "pass": "vhs.glsl",
+   "passes": [
+    "vhs.glsl"
+   ]
+  }
+ ]
+}

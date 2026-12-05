@@ -1,0 +1,44 @@
+{
+ "id": "duotone",
+ "name": "Duotone",
+ "category": "Color",
+ "file": "duotone.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 69.2757,
+ "p99": 230,
+ "max": 230,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "red gamma",
+   "value": 2.33,
+   "min": 0.3,
+   "max": 3
+  },
+  {
+   "label": "green gamma",
+   "value": 1,
+   "min": 0.3,
+   "max": 3
+  },
+  {
+   "label": "blue gamma",
+   "value": 1,
+   "min": 0.3,
+   "max": 3
+  }
+ ],
+ "adjusted": {
+  "label": "red gamma",
+  "from": 1,
+  "to": 2.325
+ },
+ "identity": false,
+ "sha256": "8d8feb1d948b740c"
+}

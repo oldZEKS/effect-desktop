@@ -1,0 +1,134 @@
+{
+ "effect": "texture-displacement",
+ "name": "Displacement",
+ "passes": [
+  "texture-displacement-1.glsl",
+  "texture-displacement-2.glsl",
+  "texture-displacement-3.glsl",
+  "texture-displacement-4.glsl"
+ ],
+ "params": [
+  {
+   "key": "d_texture",
+   "label": "Texture",
+   "kind": "texture",
+   "type": "int",
+   "channel": 2,
+   "textureDefault": "atmosphere.jpg",
+   "pass": "texture-displacement-1.glsl",
+   "passes": [
+    "texture-displacement-1.glsl"
+   ]
+  },
+  {
+   "key": "fit",
+   "label": "Fit type",
+   "kind": "select",
+   "type": "int",
+   "options": [
+    {
+     "label": "Fill",
+     "value": 0
+    },
+    {
+     "label": "Stretch",
+     "value": 1
+    },
+    {
+     "label": "Tile",
+     "value": 2
+    }
+   ],
+   "pass": "texture-displacement-1.glsl",
+   "passes": [
+    "texture-displacement-1.glsl"
+   ]
+  },
+  {
+   "key": "textureScale",
+   "label": "texture scale",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 5,
+   "step": 0.01,
+   "default": 1,
+   "pass": "texture-displacement-1.glsl",
+   "passes": [
+    "texture-displacement-1.glsl"
+   ]
+  },
+  {
+   "key": "direction",
+   "label": "Direction",
+   "kind": "select",
+   "type": "int",
+   "options": [
+    {
+     "label": "XY",
+     "value": 0
+    },
+    {
+     "label": "X",
+     "value": 1
+    },
+    {
+     "label": "Y",
+     "value": 2
+    }
+   ],
+   "pass": "texture-displacement-1.glsl",
+   "passes": [
+    "texture-displacement-1.glsl",
+    "texture-displacement-4.glsl"
+   ]
+  },
+  {
+   "key": "mapBlur",
+   "label": "map blur",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 50,
+   "step": 0.1,
+   "default": 0,
+   "desc": "blur the displacement map",
+   "pass": "texture-displacement-2.glsl",
+   "passes": [
+    "texture-displacement-2.glsl",
+    "texture-displacement-3.glsl"
+   ]
+  },
+  {
+   "key": "amount",
+   "label": "amount",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 10,
+   "step": 0.01,
+   "default": 1,
+   "desc": "overall displacement strength",
+   "pass": "texture-displacement-4.glsl",
+   "passes": [
+    "texture-displacement-4.glsl"
+   ]
+  },
+  {
+   "key": "debugMap",
+   "label": "debug map",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "desc": "visualize the displacement map",
+   "random": 0,
+   "pass": "texture-displacement-4.glsl",
+   "passes": [
+    "texture-displacement-4.glsl"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "effect": "dither",
+ "name": "Dither",
+ "passes": [
+  "dither.glsl"
+ ],
+ "params": [
+  {
+   "key": "color_levels",
+   "label": "color levels",
+   "kind": "range",
+   "type": "float",
+   "min": 2,
+   "max": 64,
+   "step": 1,
+   "default": 2,
+   "pass": "dither.glsl",
+   "passes": [
+    "dither.glsl"
+   ]
+  },
+  {
+   "key": "dithering",
+   "label": "dithering",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "desc": "enable dithering",
+   "pass": "dither.glsl",
+   "passes": [
+    "dither.glsl"
+   ]
+  },
+  {
+   "key": "randomness",
+   "label": "randomness",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0.08,
+   "desc": "dither randomness",
+   "pass": "dither.glsl",
+   "passes": [
+    "dither.glsl"
+   ]
+  },
+  {
+   "key": "gamma_correction",
+   "label": "gamma correction",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "desc": "gamma-correct dithering",
+   "pass": "dither.glsl",
+   "passes": [
+    "dither.glsl"
+   ]
+  },
+  {
+   "key": "gamma",
+   "label": "gamma",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 5,
+   "default": 1.6,
+   "pass": "dither.glsl",
+   "passes": [
+    "dither.glsl"
+   ]
+  },
+  {
+   "key": "pixelStep",
+   "label": "pixelStep",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 7,
+   "step": 1,
+   "default": 2,
+   "desc": "Pixelation Step (Log2)",
+   "pass": "dither.glsl",
+   "passes": [
+    "dither.glsl"
+   ]
+  }
+ ],
+ "archived": true
+}

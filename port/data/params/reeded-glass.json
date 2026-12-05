@@ -1,0 +1,179 @@
+{
+ "effect": "reeded-glass",
+ "name": "Reeded glass",
+ "passes": [
+  "reeded-glass.glsl"
+ ],
+ "params": [
+  {
+   "key": "amount",
+   "label": "amount",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 10,
+   "step": 0.01,
+   "default": 1,
+   "pass": "reeded-glass.glsl",
+   "passes": [
+    "reeded-glass.glsl"
+   ]
+  },
+  {
+   "key": "dispersion",
+   "label": "dispersion",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.5,
+   "step": 0.001,
+   "default": 0.3,
+   "pass": "reeded-glass.glsl",
+   "passes": [
+    "reeded-glass.glsl"
+   ]
+  },
+  {
+   "key": "fresnelStrength",
+   "label": "reflection",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "pass": "reeded-glass.glsl",
+   "passes": [
+    "reeded-glass.glsl"
+   ]
+  },
+  {
+   "key": "reflectionScale",
+   "label": "reflection scale",
+   "kind": "range",
+   "type": "float",
+   "min": 0.1,
+   "max": 2,
+   "step": 0.05,
+   "default": 1,
+   "pass": "reeded-glass.glsl",
+   "passes": [
+    "reeded-glass.glsl"
+   ]
+  },
+  {
+   "key": "patternMode",
+   "label": "pattern type",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": 0,
+   "desc": "0=sine 1=triangle 2=dots 3=honeycomb",
+   "pass": "reeded-glass.glsl",
+   "passes": [
+    "reeded-glass.glsl"
+   ]
+  },
+  {
+   "key": "gridRepeats",
+   "label": "pattern repeats",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 64,
+   "step": 1,
+   "default": 7,
+   "pass": "reeded-glass.glsl",
+   "passes": [
+    "reeded-glass.glsl"
+   ]
+  },
+  {
+   "key": "gridAngle",
+   "label": "pattern angle",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 360,
+   "step": 1,
+   "default": 0,
+   "pass": "reeded-glass.glsl",
+   "passes": [
+    "reeded-glass.glsl"
+   ]
+  },
+  {
+   "key": "gridContrast",
+   "label": "pattern contrast",
+   "kind": "range",
+   "type": "float",
+   "min": 0.1,
+   "max": 5,
+   "step": 0.05,
+   "default": 4,
+   "pass": "reeded-glass.glsl",
+   "passes": [
+    "reeded-glass.glsl"
+   ]
+  },
+  {
+   "key": "shiftSpeed",
+   "label": "shift speed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.1,
+   "default": 1,
+   "pass": "reeded-glass.glsl",
+   "passes": [
+    "reeded-glass.glsl"
+   ]
+  },
+  {
+   "key": "shiftLoop",
+   "label": "shift loop (sec)",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 10,
+   "step": 0.5,
+   "default": 5,
+   "desc": "loop period - one cycle completes per period",
+   "pass": "reeded-glass.glsl",
+   "passes": [
+    "reeded-glass.glsl"
+   ]
+  },
+  {
+   "key": "imperfectionsBlend",
+   "label": "imperfections",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.3,
+   "pass": "reeded-glass.glsl",
+   "passes": [
+    "reeded-glass.glsl"
+   ]
+  },
+  {
+   "key": "imperfectionsScale",
+   "label": "imperfections scale",
+   "kind": "range",
+   "type": "float",
+   "min": 0.2,
+   "max": 25,
+   "step": 0.1,
+   "default": 10,
+   "pass": "reeded-glass.glsl",
+   "passes": [
+    "reeded-glass.glsl"
+   ]
+  }
+ ]
+}

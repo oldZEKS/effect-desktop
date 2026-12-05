@@ -1,0 +1,81 @@
+{
+ "effect": "color-matrix",
+ "name": "Color matrix",
+ "passes": [
+  "color-matrix.glsl"
+ ],
+ "params": [
+  {
+   "key": "mixR",
+   "label": "(Red from Red, Red from Green, Red from Blue)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -2,
+   "max": 2,
+   "default": [
+    -0.5,
+    1.6,
+    0.33
+   ],
+   "desc": "red mix",
+   "pass": "color-matrix.glsl",
+   "passes": [
+    "color-matrix.glsl"
+   ]
+  },
+  {
+   "key": "mixG",
+   "label": "(Green from Red, Green from Green, Green from Blue)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -2,
+   "max": 2,
+   "default": [
+    -0.75,
+    -1.4,
+    1.8
+   ],
+   "desc": "green mix",
+   "pass": "color-matrix.glsl",
+   "passes": [
+    "color-matrix.glsl"
+   ]
+  },
+  {
+   "key": "mixB",
+   "label": "(Blue from Red, Blue from Green, Blue from Blue)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -2,
+   "max": 2,
+   "default": [
+    0.8,
+    -1,
+    1
+   ],
+   "desc": "blue mix",
+   "pass": "color-matrix.glsl",
+   "passes": [
+    "color-matrix.glsl"
+   ]
+  },
+  {
+   "key": "offset",
+   "label": "(Red Offset, Green Offset, Blue Offset)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -2,
+   "max": 2,
+   "default": [
+    1.35,
+    1.3,
+    -0.2
+   ],
+   "desc": "RGB offset",
+   "pass": "color-matrix.glsl",
+   "passes": [
+    "color-matrix.glsl"
+   ]
+  }
+ ]
+}

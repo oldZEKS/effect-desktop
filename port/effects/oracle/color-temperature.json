@@ -1,0 +1,44 @@
+{
+ "id": "color-temperature",
+ "name": "Color temperature",
+ "category": "Adjust",
+ "file": "color-temperature.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 3.677,
+ "p99": 60,
+ "max": 97,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "shadow temperature",
+   "value": 8000,
+   "min": 2000,
+   "max": 10000
+  },
+  {
+   "label": "highlight temperature",
+   "value": 8000,
+   "min": 2000,
+   "max": 10000
+  },
+  {
+   "label": "gamma",
+   "value": 7.63,
+   "min": 0.5,
+   "max": 10
+  }
+ ],
+ "adjusted": {
+  "label": "gamma",
+  "from": 2.2,
+  "to": 7.625
+ },
+ "identity": false,
+ "sha256": "28abfce6ba82e0b0"
+}

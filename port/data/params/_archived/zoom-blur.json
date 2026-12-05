@@ -1,0 +1,61 @@
+{
+ "effect": "zoom-blur",
+ "name": "Zoom blur",
+ "passes": [
+  "zoom-blur.glsl"
+ ],
+ "params": [
+  {
+   "key": "center",
+   "label": "center",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -2,
+   "max": 2,
+   "pass": "zoom-blur.glsl",
+   "passes": [
+    "zoom-blur.glsl"
+   ]
+  },
+  {
+   "key": "strength",
+   "label": "strength",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0.2,
+   "desc": "strength (exponential)",
+   "pass": "zoom-blur.glsl",
+   "passes": [
+    "zoom-blur.glsl"
+   ]
+  },
+  {
+   "key": "samples",
+   "label": "samples",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 100,
+   "step": 1,
+   "default": 45,
+   "desc": "sample count (quality)",
+   "pass": "zoom-blur.glsl",
+   "passes": [
+    "zoom-blur.glsl"
+   ]
+  },
+  {
+   "key": "box",
+   "label": "box",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0,
+   "desc": "box blur (instead of Gaussian)",
+   "pass": "zoom-blur.glsl",
+   "passes": [
+    "zoom-blur.glsl"
+   ]
+  }
+ ],
+ "archived": true
+}

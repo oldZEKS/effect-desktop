@@ -1,0 +1,307 @@
+{
+ "effect": "halftone-screen-v2",
+ "name": "halftone-screen-v2",
+ "passes": [
+  "halftone-screen-v2.glsl"
+ ],
+ "params": [
+  {
+   "key": "uPatternType",
+   "label": "Pattern",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 1,
+   "default": 0,
+   "desc": "halftone pattern type (0=dots, 1=squares, 2=diamonds, 3=horizontal lines, 4=cross-hatch)",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uHalftoneFreq",
+   "label": "Frequency",
+   "kind": "range",
+   "type": "float",
+   "min": 10,
+   "max": 300,
+   "step": 1,
+   "default": 80,
+   "desc": "halftone dot frequency",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uRoughness",
+   "label": "Roughness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1.5,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "roughness of dot edges (0.0 for perfect circles)",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uFuzziness",
+   "label": "Fuzziness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.5,
+   "step": 0.01,
+   "default": 0.1,
+   "desc": "fuzz range for optical dot gain",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uPaperNoise",
+   "label": "Paper Fiber",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.5,
+   "step": 0.01,
+   "default": 0.1,
+   "desc": "amount of noise for paper texture",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uInkNoise",
+   "label": "Ink Texture",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "amount of noise for ink",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uInkAmount",
+   "label": "Ink Density",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1.2,
+   "step": 0.01,
+   "default": 0.9,
+   "desc": "ink density",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uCyanAngle",
+   "label": "Cyan Angle",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 90,
+   "step": 1,
+   "default": 15,
+   "desc": "cyan screen angle (degrees)",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uMagentaAngle",
+   "label": "Magenta Angle",
+   "kind": "range",
+   "type": "float",
+   "min": -90,
+   "max": 90,
+   "step": 1,
+   "default": -15,
+   "desc": "magenta screen angle (degrees)",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uYellowAngle",
+   "label": "Yellow Angle",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 90,
+   "step": 1,
+   "default": 0,
+   "desc": "yellow screen angle (degrees)",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uBlackAngle",
+   "label": "Black Angle",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 90,
+   "step": 1,
+   "default": 45,
+   "desc": "black screen angle (degrees)",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uCyanEnabled",
+   "label": "Cyan",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "desc": "enable cyan channel",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uMagentaEnabled",
+   "label": "Magenta",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "desc": "enable magenta channel",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uYellowEnabled",
+   "label": "Yellow",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "desc": "enable yellow channel",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uBlackEnabled",
+   "label": "Black",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "desc": "enable black channel",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uCyanDisplace",
+   "label": "Cyan Shift",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -0.1,
+   "max": 0.1,
+   "step": 0.001,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "cyan channel displacement",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uMagentaDisplace",
+   "label": "Magenta Shift",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -0.1,
+   "max": 0.1,
+   "step": 0.001,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "magenta channel displacement",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uYellowDisplace",
+   "label": "Yellow Shift",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -0.1,
+   "max": 0.1,
+   "step": 0.001,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "yellow channel displacement",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  },
+  {
+   "key": "uBlackDisplace",
+   "label": "Black Shift",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -0.1,
+   "max": 0.1,
+   "step": 0.001,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "black channel displacement",
+   "pass": "halftone-screen-v2.glsl",
+   "passes": [
+    "halftone-screen-v2.glsl"
+   ]
+  }
+ ],
+ "archived": true
+}

@@ -1,0 +1,110 @@
+{
+ "effect": "cubify",
+ "name": "Cubify",
+ "passes": [
+  "cubify.glsl"
+ ],
+ "params": [
+  {
+   "key": "scale",
+   "label": "cube size",
+   "kind": "scalar",
+   "type": "float",
+   "max": 8,
+   "default": 1.1,
+   "desc": "scale (logarithmic)",
+   "pass": "cubify.glsl",
+   "passes": [
+    "cubify.glsl"
+   ]
+  },
+  {
+   "key": "aspect",
+   "label": "cube stretch",
+   "kind": "scalar",
+   "type": "float",
+   "min": -1,
+   "pass": "cubify.glsl",
+   "passes": [
+    "cubify.glsl"
+   ]
+  },
+  {
+   "key": "strength",
+   "label": "depth distortion",
+   "kind": "scalar",
+   "type": "float",
+   "max": 5,
+   "default": 1.8,
+   "pass": "cubify.glsl",
+   "passes": [
+    "cubify.glsl"
+   ]
+  },
+  {
+   "key": "hard",
+   "label": "hard edges",
+   "kind": "scalar",
+   "type": "float",
+   "desc": "hard pixels",
+   "pass": "cubify.glsl",
+   "passes": [
+    "cubify.glsl"
+   ]
+  },
+  {
+   "key": "angle",
+   "label": "rotation angle",
+   "kind": "scalar",
+   "type": "float",
+   "max": 90,
+   "step": 1,
+   "pass": "cubify.glsl",
+   "passes": [
+    "cubify.glsl"
+   ]
+  },
+  {
+   "key": "phase",
+   "label": "position offset",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1,
+   "pass": "cubify.glsl",
+   "passes": [
+    "cubify.glsl"
+   ]
+  },
+  {
+   "key": "animateSpeed",
+   "label": "animation speed",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -5,
+   "max": 5,
+   "default": [
+    0.1,
+    0
+   ],
+   "desc": "speed of animation",
+   "pass": "cubify.glsl",
+   "passes": [
+    "cubify.glsl"
+   ]
+  },
+  {
+   "key": "dispersion",
+   "label": "dispersion",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.001,
+   "default": 0,
+   "pass": "cubify.glsl",
+   "passes": [
+    "cubify.glsl"
+   ]
+  }
+ ]
+}

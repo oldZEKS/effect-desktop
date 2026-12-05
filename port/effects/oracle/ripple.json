@@ -1,0 +1,52 @@
+{
+ "id": "ripple",
+ "name": "Ripple",
+ "category": "Distort",
+ "file": "ripple.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 23.306,
+ "p99": 226,
+ "max": 255,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "amplitude",
+   "value": 0.035,
+   "min": 0,
+   "max": 0.2
+  },
+  {
+   "label": "frequency",
+   "value": 50,
+   "min": 0,
+   "max": 200
+  },
+  {
+   "label": "phase",
+   "value": 0,
+   "min": 0,
+   "max": 360
+  },
+  {
+   "label": "animation speed",
+   "value": 0.8,
+   "min": -10,
+   "max": 10
+  },
+  {
+   "label": "dispersion",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": null,
+ "identity": false,
+ "sha256": "816c133c355eff9e"
+}

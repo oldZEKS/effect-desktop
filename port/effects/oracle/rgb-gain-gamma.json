@@ -1,0 +1,80 @@
+{
+ "id": "rgb-gain-gamma",
+ "name": "RGB Gain",
+ "category": "Adjust",
+ "file": "rgb-gain-gamma.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 17.122,
+ "p99": 130,
+ "max": 140,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "red midpoint",
+   "value": 0.75,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "green midpoint",
+   "value": 0.75,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "blue midpoint",
+   "value": 0.75,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "red gain",
+   "value": 3.75,
+   "min": 0,
+   "max": 5
+  },
+  {
+   "label": "green gain",
+   "value": 1,
+   "min": 0,
+   "max": 5
+  },
+  {
+   "label": "blue gain",
+   "value": 1,
+   "min": 0,
+   "max": 5
+  },
+  {
+   "label": "red gamma",
+   "value": 1,
+   "min": 0.2,
+   "max": 5
+  },
+  {
+   "label": "green gamma",
+   "value": 1,
+   "min": 0.2,
+   "max": 5
+  },
+  {
+   "label": "blue gamma",
+   "value": 1,
+   "min": 0.2,
+   "max": 5
+  }
+ ],
+ "adjusted": {
+  "label": "red gain",
+  "from": 1,
+  "to": 3.75
+ },
+ "identity": false,
+ "sha256": "ef426fe0757b913b"
+}

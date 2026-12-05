@@ -1,0 +1,160 @@
+{
+ "effect": "stripe",
+ "name": "Stripe",
+ "passes": [
+  "stripe.glsl"
+ ],
+ "params": [
+  {
+   "key": "uFreq",
+   "label": "repetitions",
+   "kind": "range",
+   "type": "float",
+   "min": 5,
+   "max": 60,
+   "step": 1,
+   "default": 33,
+   "pass": "stripe.glsl",
+   "passes": [
+    "stripe.glsl"
+   ]
+  },
+  {
+   "key": "uWMin",
+   "label": "minimum thickness",
+   "kind": "range",
+   "type": "float",
+   "min": 0.001,
+   "max": 0.1,
+   "step": 0.001,
+   "default": 0,
+   "pass": "stripe.glsl",
+   "passes": [
+    "stripe.glsl"
+   ]
+  },
+  {
+   "key": "uWMax",
+   "label": "maximum thickness",
+   "kind": "range",
+   "type": "float",
+   "min": 0.1,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "pass": "stripe.glsl",
+   "passes": [
+    "stripe.glsl"
+   ]
+  },
+  {
+   "key": "uAngle",
+   "label": "angle",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 360,
+   "step": 1,
+   "default": 90,
+   "pass": "stripe.glsl",
+   "passes": [
+    "stripe.glsl"
+   ]
+  },
+  {
+   "key": "uEdge",
+   "label": "edge softness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "stripe.glsl",
+   "passes": [
+    "stripe.glsl"
+   ]
+  },
+  {
+   "key": "uPattern",
+   "label": "pattern type",
+   "kind": "range",
+   "type": "int",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "pass": "stripe.glsl",
+   "passes": [
+    "stripe.glsl"
+   ]
+  },
+  {
+   "key": "uScrollSpeed",
+   "label": "animation speed",
+   "kind": "range",
+   "type": "float",
+   "min": -5,
+   "max": 5,
+   "step": 0.01,
+   "default": 0,
+   "pass": "stripe.glsl",
+   "passes": [
+    "stripe.glsl"
+   ]
+  },
+  {
+   "key": "ledMode",
+   "label": "color mode",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "pass": "stripe.glsl",
+   "passes": [
+    "stripe.glsl"
+   ]
+  },
+  {
+   "key": "uPhaseRGB",
+   "label": "(red shift, green shift, blue shift)",
+   "kind": "color",
+   "type": "vec3",
+   "min": 0,
+   "max": 1,
+   "default": [
+    0.1,
+    0,
+    0
+   ],
+   "pass": "stripe.glsl",
+   "passes": [
+    "stripe.glsl"
+   ]
+  },
+  {
+   "key": "bendayMode",
+   "label": "shift",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0,
+   "pass": "stripe.glsl",
+   "passes": [
+    "stripe.glsl"
+   ]
+  },
+  {
+   "key": "uShiftFreq",
+   "label": "row shift freq",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 50,
+   "step": 1,
+   "default": 8,
+   "pass": "stripe.glsl",
+   "passes": [
+    "stripe.glsl"
+   ]
+  }
+ ]
+}

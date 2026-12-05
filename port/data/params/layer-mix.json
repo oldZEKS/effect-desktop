@@ -1,0 +1,225 @@
+{
+ "effect": "layer-mix",
+ "name": "Layer Mix",
+ "passes": [
+  "layer-mix.glsl"
+ ],
+ "params": [
+  {
+   "key": "d_texture",
+   "label": "Texture",
+   "kind": "texture",
+   "type": "int",
+   "channel": 2,
+   "textureDefault": "paint-chips-texture.jpg",
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  },
+  {
+   "key": "fit",
+   "label": "Fit type",
+   "kind": "select",
+   "type": "int",
+   "options": [
+    {
+     "label": "Fill",
+     "value": 0
+    },
+    {
+     "label": "Stretch",
+     "value": 1
+    },
+    {
+     "label": "Tile",
+     "value": 2
+    }
+   ],
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  },
+  {
+   "key": "textureScale",
+   "label": "texture scale",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 5,
+   "step": 0.01,
+   "default": 1,
+   "desc": "zoom (mode 0) or tile repetitions (mode 2)",
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  },
+  {
+   "key": "blendChannel",
+   "label": "blendChannel",
+   "kind": "range",
+   "type": "int",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": 0,
+   "desc": "blend if channel: 0=gray",
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  },
+  {
+   "key": "currentLayerMin",
+   "label": "currentLayerMin",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "current layer min threshold",
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  },
+  {
+   "key": "currentLayerMax",
+   "label": "currentLayerMax",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.72,
+   "desc": "current layer max threshold",
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  },
+  {
+   "key": "currentMinShoulder",
+   "label": "currentMinShoulder",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.2,
+   "step": 0.01,
+   "default": 0,
+   "desc": "current layer min shoulder (soft transition)",
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  },
+  {
+   "key": "currentMaxShoulder",
+   "label": "currentMaxShoulder",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.2,
+   "step": 0.01,
+   "default": 0,
+   "desc": "current layer max shoulder (soft transition)",
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  },
+  {
+   "key": "underlyingMin",
+   "label": "underlyingMin",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "underlying layer min threshold",
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  },
+  {
+   "key": "underlyingMax",
+   "label": "underlyingMax",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "underlying layer max threshold",
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  },
+  {
+   "key": "underlyingMinShoulder",
+   "label": "underlyingMinShoulder",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.2,
+   "step": 0.01,
+   "default": 0.2,
+   "desc": "underlying layer min shoulder (soft transition)",
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  },
+  {
+   "key": "underlyingMaxShoulder",
+   "label": "underlyingMaxShoulder",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.2,
+   "step": 0.01,
+   "default": 0,
+   "desc": "underlying layer max shoulder (soft transition)",
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  },
+  {
+   "key": "opacity",
+   "label": "opacity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "layer opacity",
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  },
+  {
+   "key": "blendMode",
+   "label": "blendMode",
+   "kind": "range",
+   "type": "int",
+   "min": 0,
+   "max": 6,
+   "step": 1,
+   "default": 1,
+   "desc": "blend mode: 0=normal",
+   "pass": "layer-mix.glsl",
+   "passes": [
+    "layer-mix.glsl"
+   ]
+  }
+ ]
+}

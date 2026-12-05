@@ -1,0 +1,70 @@
+{
+ "id": "ink-bleed",
+ "name": "Ink bleed",
+ "category": "Print",
+ "file": "ink-bleed.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 43.6152,
+ "p99": 245,
+ "max": 248,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "spread",
+   "value": 5,
+   "min": 0,
+   "max": 30
+  },
+  {
+   "label": "decay",
+   "value": 0,
+   "min": 0,
+   "max": 0.2
+  },
+  {
+   "label": "intensity",
+   "value": 0.15,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "noise size",
+   "value": 90,
+   "min": 4,
+   "max": 120
+  },
+  {
+   "label": "grain",
+   "value": 0.4,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "grain size",
+   "value": 1,
+   "min": 0.5,
+   "max": 3
+  },
+  {
+   "label": "mask strength",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Ink reset (sec)",
+   "value": 0,
+   "min": 0,
+   "max": 10
+  }
+ ],
+ "adjusted": null,
+ "identity": false,
+ "sha256": "916dc8b416aa2350"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "film-infrared",
+ "name": "Infrared Film",
+ "category": "Film",
+ "file": "film-infrared.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 19.4518,
+ "p99": 130,
+ "max": 168,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Type",
+   "value": 3,
+   "min": 0,
+   "max": 4
+  }
+ ],
+ "adjusted": {
+  "label": "Type",
+  "from": 0,
+  "to": 3
+ },
+ "identity": false,
+ "sha256": "b5b6503543060956"
+}

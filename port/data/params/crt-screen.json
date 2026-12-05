@@ -1,0 +1,162 @@
+{
+ "effect": "crt-screen",
+ "name": "CRT screen",
+ "passes": [
+  "crt-screen.glsl"
+ ],
+ "params": [
+  {
+   "key": "distance",
+   "label": "distance",
+   "kind": "range",
+   "type": "float",
+   "min": 1.5,
+   "max": 10,
+   "default": 2,
+   "pass": "crt-screen.glsl",
+   "passes": [
+    "crt-screen.glsl"
+   ]
+  },
+  {
+   "key": "curvature",
+   "label": "curvature",
+   "kind": "range",
+   "type": "float",
+   "min": 0.01,
+   "max": 0.7,
+   "default": 0.2,
+   "pass": "crt-screen.glsl",
+   "passes": [
+    "crt-screen.glsl"
+   ]
+  },
+  {
+   "key": "bezel",
+   "label": "bezel",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0.02,
+   "desc": "bevel width",
+   "pass": "crt-screen.glsl",
+   "passes": [
+    "crt-screen.glsl"
+   ]
+  },
+  {
+   "key": "vignette",
+   "label": "vignette",
+   "kind": "scalar",
+   "type": "float",
+   "max": 10,
+   "default": 6,
+   "desc": "depth vignetting",
+   "pass": "crt-screen.glsl",
+   "passes": [
+    "crt-screen.glsl"
+   ]
+  },
+  {
+   "key": "bg",
+   "label": "bg",
+   "kind": "color",
+   "type": "vec3",
+   "desc": "background color",
+   "pass": "crt-screen.glsl",
+   "passes": [
+    "crt-screen.glsl"
+   ]
+  },
+  {
+   "key": "bgOpacity",
+   "label": "bgOpacity",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "desc": "background color opacity",
+   "pass": "crt-screen.glsl",
+   "passes": [
+    "crt-screen.glsl"
+   ]
+  },
+  {
+   "key": "gridEn",
+   "label": "phosphor dots",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "desc": "enable shadow mask",
+   "pass": "crt-screen.glsl",
+   "passes": [
+    "crt-screen.glsl"
+   ]
+  },
+  {
+   "key": "density",
+   "label": "density",
+   "kind": "scalar",
+   "type": "float",
+   "max": 10,
+   "default": 4.5,
+   "desc": "grid size",
+   "pass": "crt-screen.glsl",
+   "passes": [
+    "crt-screen.glsl"
+   ]
+  },
+  {
+   "key": "dotSize",
+   "label": "size",
+   "kind": "scalar",
+   "type": "float",
+   "max": 0.5,
+   "default": 0.4,
+   "desc": "dot size",
+   "pass": "crt-screen.glsl",
+   "passes": [
+    "crt-screen.glsl"
+   ]
+  },
+  {
+   "key": "dotSmooth",
+   "label": "dot softness",
+   "kind": "range",
+   "type": "float",
+   "min": 0.001,
+   "max": 0.5,
+   "default": 0.1,
+   "desc": "dot smoothness",
+   "pass": "crt-screen.glsl",
+   "passes": [
+    "crt-screen.glsl"
+   ]
+  },
+  {
+   "key": "gamma",
+   "label": "gamma correction",
+   "kind": "range",
+   "type": "float",
+   "min": 0.1,
+   "max": 10,
+   "default": 2.8,
+   "desc": "working gamma",
+   "pass": "crt-screen.glsl",
+   "passes": [
+    "crt-screen.glsl"
+   ]
+  },
+  {
+   "key": "gain",
+   "label": "brightness gain",
+   "kind": "scalar",
+   "type": "float",
+   "max": 10,
+   "default": 1,
+   "desc": "exposure gain",
+   "pass": "crt-screen.glsl",
+   "passes": [
+    "crt-screen.glsl"
+   ]
+  }
+ ]
+}

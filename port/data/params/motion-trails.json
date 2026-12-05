@@ -1,0 +1,173 @@
+{
+ "effect": "motion-trails",
+ "name": "Motion trails",
+ "passes": [
+  "motion-trails-1.glsl",
+  "motion-trails-2.glsl"
+ ],
+ "params": [
+  {
+   "key": "threshold",
+   "label": "threshold",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.01,
+   "default": 0.75,
+   "pass": "motion-trails-1.glsl",
+   "passes": [
+    "motion-trails-1.glsl"
+   ]
+  },
+  {
+   "key": "knee",
+   "label": "knee",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.12,
+   "pass": "motion-trails-1.glsl",
+   "passes": [
+    "motion-trails-1.glsl"
+   ]
+  },
+  {
+   "key": "dimming",
+   "label": "dimming",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.5,
+   "step": 0.001,
+   "default": 0.06,
+   "desc": "fades accumulated motion trails each frame",
+   "pass": "motion-trails-1.glsl",
+   "passes": [
+    "motion-trails-1.glsl"
+   ]
+  },
+  {
+   "key": "direction_shift",
+   "label": "direction",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -4,
+   "max": 4,
+   "step": 0.1,
+   "default": [
+    0,
+    -2
+   ],
+   "desc": "per-frame drift in pixels",
+   "pass": "motion-trails-1.glsl",
+   "passes": [
+    "motion-trails-1.glsl"
+   ]
+  },
+  {
+   "key": "shake_amount",
+   "label": "shake",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 5,
+   "step": 0.01,
+   "default": 0.15,
+   "pass": "motion-trails-1.glsl",
+   "passes": [
+    "motion-trails-1.glsl"
+   ]
+  },
+  {
+   "key": "shake_speed",
+   "label": "shake speed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 10,
+   "step": 0.01,
+   "default": 5,
+   "pass": "motion-trails-1.glsl",
+   "passes": [
+    "motion-trails-1.glsl"
+   ]
+  },
+  {
+   "key": "trace_intensity",
+   "label": "intensity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 0.01,
+   "default": 1,
+   "pass": "motion-trails-2.glsl",
+   "passes": [
+    "motion-trails-2.glsl"
+   ]
+  },
+  {
+   "key": "source_dim",
+   "label": "source dim",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.75,
+   "desc": "dims the incoming source before motion trails are applied",
+   "pass": "motion-trails-2.glsl",
+   "passes": [
+    "motion-trails-2.glsl"
+   ]
+  },
+  {
+   "key": "blend_mode",
+   "label": "Blend mode",
+   "kind": "select",
+   "type": "int",
+   "default": 2,
+   "options": [
+    {
+     "label": "Add",
+     "value": 0
+    },
+    {
+     "label": "Multiply",
+     "value": 1
+    },
+    {
+     "label": "Screen",
+     "value": 2
+    },
+    {
+     "label": "Overlay",
+     "value": 3
+    },
+    {
+     "label": "Soft light",
+     "value": 4
+    },
+    {
+     "label": "Hard light",
+     "value": 5
+    },
+    {
+     "label": "Color dodge",
+     "value": 6
+    },
+    {
+     "label": "Lighten",
+     "value": 7
+    }
+   ],
+   "pass": "motion-trails-2.glsl",
+   "passes": [
+    "motion-trails-2.glsl"
+   ]
+  }
+ ]
+}

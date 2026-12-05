@@ -1,0 +1,52 @@
+{
+ "effect": "frame-drop",
+ "name": "Frame drop",
+ "passes": [
+  "frame-drop.glsl"
+ ],
+ "params": [
+  {
+   "key": "rate",
+   "label": "FPS",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 30,
+   "step": 1,
+   "default": 8,
+   "pass": "frame-drop.glsl",
+   "passes": [
+    "frame-drop.glsl"
+   ]
+  },
+  {
+   "key": "irregularity",
+   "label": "Irregularity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.35,
+   "pass": "frame-drop.glsl",
+   "passes": [
+    "frame-drop.glsl"
+   ]
+  },
+  {
+   "key": "liveMix",
+   "label": "Opacity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "accumulates over the hold",
+   "pass": "frame-drop.glsl",
+   "passes": [
+    "frame-drop.glsl"
+   ]
+  }
+ ]
+}

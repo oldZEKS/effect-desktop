@@ -1,0 +1,53 @@
+{
+ "chart": {
+  "file": "chart.png",
+  "w": 1024,
+  "h": 1024,
+  "purpose": "oracle input for every effect"
+ },
+ "portrait": {
+  "file": "portrait.png",
+  "w": 768,
+  "h": 1152,
+  "purpose": "fit and zoom states"
+ },
+ "regions": {
+  "colour-chart": [
+   0,
+   0,
+   512,
+   512
+  ],
+  "luma-ramp": [
+   512,
+   0,
+   1024,
+   205
+  ],
+  "chroma-ramps": [
+   512,
+   205,
+   1024,
+   512
+  ],
+  "zone-plate": [
+   512,
+   512,
+   1024,
+   768
+  ],
+  "gradient-checker": [
+   512,
+   768,
+   1024,
+   1024
+  ],
+  "fractal": [
+   0,
+   512,
+   512,
+   1024
+  ]
+ },
+ "why": "deterministic, license-free, harder than a photo: hue+saturation, transfer curves, aliasing, blur kernels, sampler filtering, banding"
+}

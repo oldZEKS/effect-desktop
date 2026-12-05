@@ -31,3 +31,6 @@ c/build/
 c/out/
 *.spv
 *.exe
+
+# scratch from oracle capture runs
+port/ui/_tmp/

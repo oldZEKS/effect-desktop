@@ -1,0 +1,53 @@
+{
+ "effect": "color-temperature",
+ "name": "Color temperature",
+ "passes": [
+  "color-temperature.glsl"
+ ],
+ "params": [
+  {
+   "key": "shadow_temperature",
+   "label": "shadow temperature",
+   "kind": "range",
+   "type": "float",
+   "min": 2000,
+   "max": 10000,
+   "step": 1,
+   "default": 9249,
+   "desc": "source color temperature",
+   "pass": "color-temperature.glsl",
+   "passes": [
+    "color-temperature.glsl"
+   ]
+  },
+  {
+   "key": "highlight_temperature",
+   "label": "highlight temperature",
+   "kind": "range",
+   "type": "float",
+   "min": 2000,
+   "max": 10000,
+   "step": 1,
+   "default": 8026,
+   "desc": "target color temperature",
+   "pass": "color-temperature.glsl",
+   "passes": [
+    "color-temperature.glsl"
+   ]
+  },
+  {
+   "key": "gamma",
+   "label": "gamma",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 10,
+   "default": 2.2,
+   "desc": "working gamma",
+   "pass": "color-temperature.glsl",
+   "passes": [
+    "color-temperature.glsl"
+   ]
+  }
+ ]
+}

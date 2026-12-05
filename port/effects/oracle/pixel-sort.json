@@ -1,0 +1,80 @@
+{
+ "id": "pixel-sort",
+ "name": "Pixel sort",
+ "category": "",
+ "file": "pixel-sort.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 7.1043,
+ "p99": 101,
+ "max": 255,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Angle",
+   "value": 270,
+   "min": 0,
+   "max": 360
+  },
+  {
+   "label": "Sort by",
+   "value": 0,
+   "min": 0,
+   "max": 3
+  },
+  {
+   "label": "Mask by",
+   "value": 0,
+   "min": 0,
+   "max": 3
+  },
+  {
+   "label": "Threshold low",
+   "value": 0.25,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Threshold high",
+   "value": 0.8,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Amount",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Stage",
+   "value": 1,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "label": "Mode",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Patch size",
+   "value": 48,
+   "min": 1,
+   "max": 512
+  }
+ ],
+ "adjusted": {
+  "label": "Angle",
+  "from": 0,
+  "to": 270
+ },
+ "identity": false,
+ "sha256": "16cd7bfa6e4d198b"
+}

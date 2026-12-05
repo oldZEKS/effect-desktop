@@ -1,0 +1,50 @@
+{
+ "id": "circular-blur",
+ "name": "Circular blur",
+ "category": "",
+ "file": "circular-blur.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 41.7792,
+ "p99": 173,
+ "max": 251,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "radius",
+   "value": 75,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "repetitions",
+   "value": 8,
+   "min": 3,
+   "max": 23
+  },
+  {
+   "label": "passes",
+   "value": 1,
+   "min": 1,
+   "max": 4
+  },
+  {
+   "label": "decay",
+   "value": 0.4,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": {
+  "label": "radius",
+  "from": 54,
+  "to": 75
+ },
+ "identity": false,
+ "sha256": "660ff136a747f143"
+}

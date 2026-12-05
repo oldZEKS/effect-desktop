@@ -1,0 +1,254 @@
+{
+ "id": "paper-texture",
+ "name": "Paper texture",
+ "category": "",
+ "file": "paper-texture.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 17.1012,
+ "p99": 71,
+ "max": 190,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Ink",
+   "value": 0.75,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Sheet size",
+   "value": 180,
+   "min": 10,
+   "max": 600
+  },
+  {
+   "label": "Grain direction",
+   "value": 95,
+   "min": -180,
+   "max": 180
+  },
+  {
+   "label": "Seed",
+   "value": 0,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Fiber length",
+   "value": 3.2,
+   "min": 0.5,
+   "max": 12
+  },
+  {
+   "label": "Bundle width",
+   "value": 1.4,
+   "min": 0.1,
+   "max": 3
+  },
+  {
+   "label": "Width range",
+   "value": 14,
+   "min": 1,
+   "max": 40
+  },
+  {
+   "label": "Thin share",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Curl",
+   "value": 0.5,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Short fibers",
+   "value": 3,
+   "min": 0,
+   "max": 6
+  },
+  {
+   "label": "Fiber contrast",
+   "value": 0.04,
+   "min": 0,
+   "max": 0.3
+  },
+  {
+   "label": "Density",
+   "value": 3,
+   "min": 0.5,
+   "max": 6
+  },
+  {
+   "label": "Spread",
+   "value": 0.43,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Unevenness",
+   "value": 0.8,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "label": "Cloud size",
+   "value": 4,
+   "min": 0.5,
+   "max": 40
+  },
+  {
+   "label": "Mottling",
+   "value": 0,
+   "min": 0,
+   "max": 0.15
+  },
+  {
+   "label": "Fiber relief",
+   "value": 0.056,
+   "min": 0,
+   "max": 0.2
+  },
+  {
+   "label": "Softness",
+   "value": 0.09,
+   "min": 0,
+   "max": 0.25
+  },
+  {
+   "label": "Amount",
+   "value": 2.5,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Length",
+   "value": 0.05,
+   "min": 0.05,
+   "max": 1
+  },
+  {
+   "label": "Color variety",
+   "value": 0.03,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Pattern",
+   "value": 0,
+   "min": 0,
+   "max": 5
+  },
+  {
+   "label": "Pattern size",
+   "value": 1,
+   "min": 0.15,
+   "max": 8
+  },
+  {
+   "label": "Pattern depth",
+   "value": 0.03,
+   "min": 0,
+   "max": 0.2
+  },
+  {
+   "label": "Felt mark",
+   "value": 0,
+   "min": 0,
+   "max": 0.2
+  },
+  {
+   "label": "Felt size",
+   "value": 1.2,
+   "min": 0.3,
+   "max": 6
+  },
+  {
+   "label": "Waves",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Coating",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Smoothing",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Ink texture",
+   "value": 0.07,
+   "min": -1,
+   "max": 1
+  },
+  {
+   "label": "Feathering",
+   "value": 0.5,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Edge ripple",
+   "value": 1,
+   "min": 0,
+   "max": 4
+  },
+  {
+   "label": "Print mottle",
+   "value": 0.1,
+   "min": 0,
+   "max": 3
+  },
+  {
+   "label": "Light angle",
+   "value": 50,
+   "min": 0,
+   "max": 360
+  },
+  {
+   "label": "Light height",
+   "value": 28,
+   "min": 10,
+   "max": 90
+  },
+  {
+   "label": "Shading",
+   "value": 1,
+   "min": 0,
+   "max": 3
+  },
+  {
+   "label": "Sheen",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Ink sheen",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": {
+  "label": "Ink",
+  "from": 1,
+  "to": 0.75
+ },
+ "identity": false,
+ "sha256": "3da5eaf2072d3aa7"
+}

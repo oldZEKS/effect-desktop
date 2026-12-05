@@ -1,0 +1,71 @@
+{
+ "effect": "hue-curves",
+ "name": "Hue curves",
+ "passes": [
+  "hue-curves.glsl"
+ ],
+ "params": [
+  {
+   "key": "curve_model",
+   "label": "Model",
+   "kind": "select",
+   "type": "int",
+   "options": [
+    {
+     "label": "HSV",
+     "value": 0
+    },
+    {
+     "label": "OKLAB",
+     "value": 1
+    }
+   ],
+   "pass": "hue-curves.glsl",
+   "passes": [
+    "hue-curves.glsl"
+   ]
+  },
+  {
+   "key": "hue_softness",
+   "label": "Hue softness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.25,
+   "step": 0.005,
+   "default": 0.025,
+   "pass": "hue-curves.glsl",
+   "passes": [
+    "hue-curves.glsl"
+   ]
+  },
+  {
+   "key": "luma_softness",
+   "label": "Luma softness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.35,
+   "step": 0.005,
+   "default": 0.08,
+   "pass": "hue-curves.glsl",
+   "passes": [
+    "hue-curves.glsl"
+   ]
+  },
+  {
+   "key": "amount",
+   "label": "Amount",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "pass": "hue-curves.glsl",
+   "passes": [
+    "hue-curves.glsl"
+   ]
+  }
+ ]
+}

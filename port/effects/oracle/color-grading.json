@@ -1,0 +1,134 @@
+{
+ "id": "color-grading",
+ "name": "Color grading",
+ "category": "Adjust",
+ "file": "color-grading.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 60.3195,
+ "p99": 116,
+ "max": 118,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Global Exposure",
+   "value": 2,
+   "min": -4,
+   "max": 4
+  },
+  {
+   "label": "Global Saturation",
+   "value": 1,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "label": "Black Exposure",
+   "value": 0,
+   "min": -4,
+   "max": 4
+  },
+  {
+   "label": "Black Saturation",
+   "value": 1,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "label": "Shadow Exposure",
+   "value": 0,
+   "min": -4,
+   "max": 4
+  },
+  {
+   "label": "Shadow Saturation",
+   "value": 1,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "label": "Light Exposure",
+   "value": 0,
+   "min": -4,
+   "max": 4
+  },
+  {
+   "label": "Light Saturation",
+   "value": 1,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "label": "Highlight Exposure",
+   "value": 0,
+   "min": -4,
+   "max": 4
+  },
+  {
+   "label": "Highlight Saturation",
+   "value": 1,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "label": "Specular Exposure",
+   "value": 0,
+   "min": -4,
+   "max": 4
+  },
+  {
+   "label": "Specular Saturation",
+   "value": 1,
+   "min": 0,
+   "max": 2
+  },
+  {
+   "label": "Black | Shadow",
+   "value": -4,
+   "min": -8,
+   "max": -1
+  },
+  {
+   "label": "Shadow | Light",
+   "value": 0,
+   "min": -3,
+   "max": 1.5
+  },
+  {
+   "label": "Light | Highlight",
+   "value": 1.2,
+   "min": 0,
+   "max": 2.4
+  },
+  {
+   "label": "Highlight | Specular",
+   "value": 2,
+   "min": 0.5,
+   "max": 2.5
+  },
+  {
+   "label": "Zone Falloff",
+   "value": 1,
+   "min": 0.25,
+   "max": 2.5
+  },
+  {
+   "label": "Strength",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": {
+  "label": "Global Exposure",
+  "from": 0,
+  "to": 2
+ },
+ "identity": false,
+ "sha256": "55c3ae48e374ac84"
+}

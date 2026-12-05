@@ -1,0 +1,44 @@
+{
+ "id": "led-screen",
+ "name": "LED screen",
+ "category": "Retro",
+ "file": "led-screen.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 64.8763,
+ "p99": 144,
+ "max": 173,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "pixel size",
+   "value": 7.5,
+   "min": 0,
+   "max": 10
+  },
+  {
+   "label": "gap",
+   "value": 0,
+   "min": 0,
+   "max": 0.2
+  },
+  {
+   "label": "pixel blur",
+   "value": 0.6,
+   "min": 0,
+   "max": 5
+  }
+ ],
+ "adjusted": {
+  "label": "pixel size",
+  "from": 2.82,
+  "to": 7.5
+ },
+ "identity": false,
+ "sha256": "ca48afacf7863b60"
+}

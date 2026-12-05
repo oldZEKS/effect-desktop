@@ -1,0 +1,74 @@
+{
+ "id": "elastic-grid",
+ "name": "Elastic grid",
+ "category": "Distort",
+ "file": "elastic-grid.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 51.2033,
+ "p99": 234,
+ "max": 255,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "grid X divisions",
+   "value": 48,
+   "min": 1,
+   "max": 64
+  },
+  {
+   "label": "grid Y divisions",
+   "value": 8,
+   "min": 1,
+   "max": 64
+  },
+  {
+   "label": "stretch amount",
+   "value": -0.7,
+   "min": -1,
+   "max": 1
+  },
+  {
+   "label": "effect radius",
+   "value": 0.5,
+   "min": 0.01,
+   "max": 1
+  },
+  {
+   "label": "noise size",
+   "value": 4,
+   "min": 0.1,
+   "max": 32
+  },
+  {
+   "label": "noise speed",
+   "value": 0.5,
+   "min": 0.2,
+   "max": 5
+  },
+  {
+   "label": "noise blend",
+   "value": 0.5,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "noise loop (sec)",
+   "value": 5,
+   "min": 0,
+   "max": 20
+  }
+ ],
+ "adjusted": {
+  "label": "grid X divisions",
+  "from": 8,
+  "to": 48.25
+ },
+ "identity": false,
+ "sha256": "bbd1f4d671c9c29d"
+}

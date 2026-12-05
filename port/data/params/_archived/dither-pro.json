@@ -1,0 +1,115 @@
+{
+ "effect": "dither-pro",
+ "name": "dither-pro",
+ "passes": [
+  "dither-pro.glsl"
+ ],
+ "params": [
+  {
+   "key": "pattern_type",
+   "label": "pattern type",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 22,
+   "step": 1,
+   "default": 0,
+   "desc": "Dither Pattern (0=Random, 1=Bayer16x16, 2=XOR, 3=ADD, 4=Bayer2x2, 5=Bayer4x4, 6=Bayer8x8, 7=HatchH, 8=HatchV, 9=HatchR, 10=HatchL, 11=CrossHatchH, 12=CrossHatchV, 13=ZigzagH4x4, 14=ZigzagV4x4, 15=ZigzagH8x8, 16=ZigzagV8x8, 17=Checkerboard, 18=Fishnet, 19=Dot4x4, 20=Dot8x8, 21=Halftone, 22=Square4x4)",
+   "pass": "dither-pro.glsl",
+   "passes": [
+    "dither-pro.glsl"
+   ]
+  },
+  {
+   "key": "palette_type",
+   "label": "palette type",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 11,
+   "step": 1,
+   "default": 2,
+   "desc": "Color Palette (0=Elevate, 1=Primaries, 2=Imperial, 3=Galaxy, 4=Ocean, 5=Sepia, 6=Neon, 7=Monochrome, 8=Wildberry, 9=Crystals, 10=Faded, 11=Sunny)",
+   "pass": "dither-pro.glsl",
+   "passes": [
+    "dither-pro.glsl"
+   ]
+  },
+  {
+   "key": "color_count",
+   "label": "color count",
+   "kind": "range",
+   "type": "float",
+   "min": 2,
+   "max": 18,
+   "step": 1,
+   "default": 18,
+   "desc": "Number of Colors",
+   "pass": "dither-pro.glsl",
+   "passes": [
+    "dither-pro.glsl"
+   ]
+  },
+  {
+   "key": "distance_mode",
+   "label": "distance mode",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "desc": "Color Distance (0=RGB, 1=Luma)",
+   "pass": "dither-pro.glsl",
+   "passes": [
+    "dither-pro.glsl"
+   ]
+  },
+  {
+   "key": "dither_strength",
+   "label": "dither strength",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.1,
+   "default": 2,
+   "desc": "Dither Strength",
+   "pass": "dither-pro.glsl",
+   "passes": [
+    "dither-pro.glsl"
+   ]
+  },
+  {
+   "key": "gamma",
+   "label": "gamma",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 5,
+   "step": 0.1,
+   "default": 1.6,
+   "desc": "Gamma Correction",
+   "pass": "dither-pro.glsl",
+   "passes": [
+    "dither-pro.glsl"
+   ]
+  },
+  {
+   "key": "pixelStep",
+   "label": "pixelStep",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 4,
+   "step": 1,
+   "default": 2,
+   "desc": "Pixelation Step (Log2)",
+   "pass": "dither-pro.glsl",
+   "passes": [
+    "dither-pro.glsl"
+   ]
+  }
+ ],
+ "archived": true
+}

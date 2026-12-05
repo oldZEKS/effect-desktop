@@ -1,0 +1,122 @@
+{
+ "id": "halftone-screen",
+ "name": "Halftone screen",
+ "category": "Print",
+ "file": "halftone-screen.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 67.4772,
+ "p99": 237,
+ "max": 255,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Pattern",
+   "value": 5,
+   "min": 0,
+   "max": 6
+  },
+  {
+   "label": "Frequency",
+   "value": 80,
+   "min": 10,
+   "max": 300
+  },
+  {
+   "label": "Black generation",
+   "value": 0.5,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Total ink",
+   "value": 300,
+   "min": 200,
+   "max": 400
+  },
+  {
+   "label": "Dot gain",
+   "value": 0.05,
+   "min": 0,
+   "max": 0.4
+  },
+  {
+   "label": "Ink density",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Edge roughness",
+   "value": 0.3,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "Seed",
+   "value": 0,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Color",
+   "value": 4,
+   "min": 0,
+   "max": 34
+  },
+  {
+   "label": "Angle",
+   "value": 15,
+   "min": -90,
+   "max": 90
+  },
+  {
+   "label": "Color",
+   "value": 30,
+   "min": 0,
+   "max": 34
+  },
+  {
+   "label": "Angle",
+   "value": 75,
+   "min": -90,
+   "max": 90
+  },
+  {
+   "label": "Color",
+   "value": 13,
+   "min": 0,
+   "max": 34
+  },
+  {
+   "label": "Angle",
+   "value": 0,
+   "min": -90,
+   "max": 90
+  },
+  {
+   "label": "Color",
+   "value": 0,
+   "min": 0,
+   "max": 34
+  },
+  {
+   "label": "Angle",
+   "value": 45,
+   "min": -90,
+   "max": 90
+  }
+ ],
+ "adjusted": {
+  "label": "Pattern",
+  "from": 0,
+  "to": 4.5
+ },
+ "identity": false,
+ "sha256": "d287083e7335bd7a"
+}

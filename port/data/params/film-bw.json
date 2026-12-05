@@ -1,0 +1,26 @@
+{
+ "effect": "film-bw",
+ "name": "Black & White",
+ "passes": [
+  "film-bw.glsl"
+ ],
+ "params": [
+  {
+   "key": "amounts",
+   "label": "Amount",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": [
+    1,
+    1
+   ],
+   "pass": "film-bw.glsl",
+   "passes": [
+    "film-bw.glsl"
+   ]
+  }
+ ]
+}

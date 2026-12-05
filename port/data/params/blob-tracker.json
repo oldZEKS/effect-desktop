@@ -1,0 +1,301 @@
+{
+ "effect": "blob-tracker",
+ "name": "Blob Tracker",
+ "passes": [
+  "blob-tracker-1.glsl",
+  "blob-tracker-2.glsl"
+ ],
+ "params": [
+  {
+   "key": "keyColor",
+   "label": "key color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    1,
+    1,
+    1
+   ],
+   "desc": "color used to build the mask",
+   "pass": "blob-tracker-1.glsl",
+   "passes": [
+    "blob-tracker-1.glsl"
+   ]
+  },
+  {
+   "key": "threshold",
+   "label": "threshold",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.001,
+   "default": 0.55,
+   "desc": "key color match cutoff",
+   "random": 0,
+   "pass": "blob-tracker-1.glsl",
+   "passes": [
+    "blob-tracker-1.glsl"
+   ]
+  },
+  {
+   "key": "persistence",
+   "label": "persistence",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 0.99,
+   "step": 0.01,
+   "default": 0.82,
+   "desc": "key color mask decay",
+   "random": 0,
+   "pass": "blob-tracker-1.glsl",
+   "passes": [
+    "blob-tracker-1.glsl"
+   ]
+  },
+  {
+   "key": "debugMask",
+   "label": "debug mask",
+   "kind": "scalar",
+   "type": "int",
+   "default": 0,
+   "desc": "show the mask as the blob tracker reads it",
+   "random": 0,
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "boxColorMode",
+   "label": "random palette",
+   "kind": "scalar",
+   "type": "int",
+   "default": 1,
+   "desc": "use palette colors instead of one shared box color",
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "boxColor",
+   "label": "box color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0,
+    0.95,
+    1
+   ],
+   "desc": "shared color when box color mode is single color",
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "boxPalette",
+   "label": "palette set",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": 0,
+   "desc": "0 current",
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "boxType",
+   "label": "box type",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": 1,
+   "desc": "0 none",
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "boxBlendMode",
+   "label": "box blend",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Default",
+     "value": 0
+    },
+    {
+     "label": "Mask on black",
+     "value": 1
+    },
+    {
+     "label": "Invert inside",
+     "value": 2
+    }
+   ],
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "boxThickness",
+   "label": "box thickness px",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 8,
+   "step": 0.5,
+   "default": 1.5,
+   "desc": "outline width",
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "boxOpacity",
+   "label": "box outline opacity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.05,
+   "default": 1,
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "boxFillOpacity",
+   "label": "box fill opacity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.02,
+   "default": 0.12,
+   "desc": "interior tint under the outline",
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "centerType",
+   "label": "center type",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 1,
+   "default": 4,
+   "desc": "0 off",
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "centerSize",
+   "label": "center size px",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 16,
+   "step": 0.5,
+   "default": 3,
+   "desc": "centroid marker size in pixels",
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "captionType",
+   "label": "caption position",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 8,
+   "step": 1,
+   "default": 1,
+   "desc": "0 none",
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "captionSize",
+   "label": "caption size px",
+   "kind": "range",
+   "type": "float",
+   "min": 6,
+   "max": 48,
+   "step": 1,
+   "default": 22,
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "captionBgOpacity",
+   "label": "caption bg opacity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.05,
+   "default": 0.45,
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "lineType",
+   "label": "line type",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": 1,
+   "desc": "0 none",
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  },
+  {
+   "key": "lineStyle",
+   "label": "line style",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 1,
+   "default": 2,
+   "desc": "0 solid",
+   "pass": "blob-tracker-2.glsl",
+   "passes": [
+    "blob-tracker-2.glsl"
+   ]
+  }
+ ]
+}

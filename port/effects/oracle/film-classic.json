@@ -1,0 +1,32 @@
+{
+ "id": "film-classic",
+ "name": "Classic Film",
+ "category": "Film",
+ "file": "film-classic.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 12.5349,
+ "p99": 67,
+ "max": 109,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Type",
+   "value": 11,
+   "min": 0,
+   "max": 14
+  }
+ ],
+ "adjusted": {
+  "label": "Type",
+  "from": 0,
+  "to": 10.5
+ },
+ "identity": false,
+ "sha256": "3b673b84dacf3011"
+}

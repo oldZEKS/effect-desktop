@@ -1,0 +1,38 @@
+{
+ "id": "gradient-map",
+ "name": "Gradient map",
+ "category": "Color",
+ "file": "gradient-map.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 86.3425,
+ "p99": 255,
+ "max": 255,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Gradient shift",
+   "value": 0.5,
+   "min": -1,
+   "max": 1
+  },
+  {
+   "label": "Gradient repeat",
+   "value": 1,
+   "min": 1,
+   "max": 8
+  }
+ ],
+ "adjusted": {
+  "label": "Gradient shift",
+  "from": 0,
+  "to": 0.5
+ },
+ "identity": false,
+ "sha256": "6df6bd8e71d126e1"
+}

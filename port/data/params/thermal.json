@@ -1,0 +1,146 @@
+{
+ "effect": "thermal",
+ "name": "Thermal",
+ "passes": [
+  "thermal-1.glsl",
+  "thermal-2.glsl",
+  "thermal-3.glsl"
+ ],
+ "params": [
+  {
+   "key": "invert",
+   "label": "invert",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "desc": "invert gradient",
+   "pass": "thermal-1.glsl",
+   "passes": [
+    "thermal-1.glsl"
+   ]
+  },
+  {
+   "key": "shadows",
+   "label": "shadows",
+   "kind": "range",
+   "type": "float",
+   "min": -0.5,
+   "max": 0.5,
+   "step": 0.01,
+   "default": -0.5,
+   "desc": "shadows adjustment",
+   "pass": "thermal-1.glsl",
+   "passes": [
+    "thermal-1.glsl"
+   ]
+  },
+  {
+   "key": "midtones",
+   "label": "midtones",
+   "kind": "range",
+   "type": "float",
+   "min": -0.5,
+   "max": 0.5,
+   "step": 0.01,
+   "default": -0.22,
+   "desc": "midtones adjustment",
+   "pass": "thermal-1.glsl",
+   "passes": [
+    "thermal-1.glsl"
+   ]
+  },
+  {
+   "key": "highlights",
+   "label": "highlights",
+   "kind": "range",
+   "type": "float",
+   "min": -0.5,
+   "max": 0.5,
+   "step": 0.01,
+   "default": -0.05,
+   "desc": "highlights adjustment",
+   "pass": "thermal-1.glsl",
+   "passes": [
+    "thermal-1.glsl"
+   ]
+  },
+  {
+   "key": "gradient_type",
+   "label": "gradient type",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 9,
+   "step": 1,
+   "default": 3,
+   "desc": "gradient preset",
+   "pass": "thermal-2.glsl",
+   "passes": [
+    "thermal-2.glsl"
+   ]
+  },
+  {
+   "key": "gradient_shift",
+   "label": "gradient shift",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "shift gradient mapping",
+   "pass": "thermal-2.glsl",
+   "passes": [
+    "thermal-2.glsl"
+   ]
+  },
+  {
+   "key": "gradient_repeat",
+   "label": "gradient repeat",
+   "kind": "range",
+   "type": "float",
+   "min": 0.1,
+   "max": 10,
+   "step": 0.1,
+   "default": 0.7,
+   "desc": "gradient repetitions",
+   "pass": "thermal-2.glsl",
+   "passes": [
+    "thermal-2.glsl"
+   ]
+  },
+  {
+   "key": "show_edges",
+   "label": "show edges",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "desc": "show edge overlay",
+   "pass": "thermal-3.glsl",
+   "passes": [
+    "thermal-3.glsl"
+   ]
+  },
+  {
+   "key": "edge_range",
+   "label": "edge range",
+   "kind": "range",
+   "type": "float",
+   "min": 0.15,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "edge detection sensitivity",
+   "pass": "thermal-3.glsl",
+   "passes": [
+    "thermal-3.glsl"
+   ]
+  }
+ ]
+}

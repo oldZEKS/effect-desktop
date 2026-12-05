@@ -1,0 +1,938 @@
+{
+ "effect": "grid-split",
+ "name": "Grid split",
+ "passes": [
+  "grid-split-1.glsl",
+  "grid-split-2.glsl"
+ ],
+ "params": [
+  {
+   "key": "gridDensity",
+   "label": "Grid density",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 64,
+   "step": 1,
+   "default": 8,
+   "desc": "Tiles along the shorter canvas side",
+   "pass": "grid-split-1.glsl",
+   "passes": [
+    "grid-split-1.glsl",
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "gridAspect",
+   "label": "Grid aspect",
+   "kind": "range",
+   "type": "float",
+   "min": -1,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "-1 only rows; 0 balanced grid; 1 only columns",
+   "random": 0,
+   "pass": "grid-split-1.glsl",
+   "passes": [
+    "grid-split-1.glsl",
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "seed",
+   "label": "Seed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1000,
+   "step": 1,
+   "default": 1,
+   "desc": "Stable layout and tile variation and noise origin for every group",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "irregularity",
+   "label": "Strength",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "Independent width and height irregularity; 0 keeps an axis evenly spaced and 1 applies its full irregularity",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "driver",
+   "label": "Source",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Lightness",
+     "value": 0
+    },
+    {
+     "label": "Saturation",
+     "value": 2
+    },
+    {
+     "label": "Edges",
+     "value": 3
+    }
+   ],
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "irregularityInvert",
+   "label": "Invert",
+   "kind": "scalar",
+   "type": "int",
+   "default": 0,
+   "desc": "Off moves boundaries where the source is above the activation level; on moves them where it is below",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "threshold",
+   "label": "Activation level",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.3,
+   "desc": "Only source values past this level react; Invert picks which side reacts",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "softness",
+   "label": "Softness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "irregularityNoise",
+   "label": "Noise",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "Blends animated noise into this Source; 0 uses the image alone and 1 replaces it",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "irregularityNoiseSize",
+   "label": "Noise size",
+   "kind": "range",
+   "type": "float",
+   "min": 0.02,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.25,
+   "desc": "Feature size as a fraction of the shorter canvas side",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "irregularityNoiseSpeed",
+   "label": "Noise speed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "Features crossed per second; 0 freezes the field",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "gridLayout",
+   "label": "Merge cutoff",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "Cutoff for the sampled mean of a candidate region after irregularity; 0 merges nothing and 1 merges every candidate",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "adaptivityDriver",
+   "label": "Source",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Lightness",
+     "value": 0
+    },
+    {
+     "label": "Saturation",
+     "value": 2
+    },
+    {
+     "label": "Edges",
+     "value": 3
+    }
+   ],
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "mergeDirection",
+   "label": "Invert",
+   "kind": "scalar",
+   "type": "int",
+   "default": 0,
+   "desc": "Off merges the lowest scoring regions first; on merges the highest scoring first; requires Merge depth above 0",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "mergePasses",
+   "label": "Merge depth",
+   "kind": "range",
+   "type": "int",
+   "min": 0,
+   "max": 8,
+   "step": 1,
+   "default": 5,
+   "desc": "0 preserves base tiles; each level doubles the maximum base-cell count in a candidate region",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "uvShift",
+   "label": "UV shift",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -2,
+   "max": 2,
+   "step": 0.01,
+   "default": [
+    0.47,
+    0
+   ],
+   "desc": "Per tile image translation in tile widths and heights",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "uvStretch",
+   "label": "UV stretch",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -3,
+   "max": 3,
+   "step": 0.01,
+   "default": [
+    1.49,
+    0.76
+   ],
+   "desc": "Per tile logarithmic image scale; 0 unchanged and 1 double size",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "tileRotation",
+   "label": "Tile rotation",
+   "kind": "range",
+   "type": "float",
+   "min": -360,
+   "max": 360,
+   "step": 1,
+   "default": 0,
+   "desc": "Rotate the image around each tile center",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "variation",
+   "label": "Tile variation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "0 transforms every tile alike; 1 gives each tile a signed transform from the selected source",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "variationDriver",
+   "label": "Source",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Lightness",
+     "value": 0
+    },
+    {
+     "label": "Saturation",
+     "value": 2
+    },
+    {
+     "label": "Edges",
+     "value": 3
+    }
+   ],
+   "desc": "Image sources map the tile average from negative through zero to positive transforms",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "variationNoise",
+   "label": "Noise",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "Blends animated noise into this Source; every transform component gets its own independent draw",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "variationNoiseSize",
+   "label": "Noise size",
+   "kind": "range",
+   "type": "float",
+   "min": 0.02,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.25,
+   "desc": "Feature size as a fraction of the shorter canvas side",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "variationNoiseSpeed",
+   "label": "Noise speed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "Features crossed per second; 0 freezes the field",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "strokeWidth",
+   "label": "Grid strokes",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 20,
+   "step": 0.1,
+   "default": 1.5,
+   "desc": "Grid line width in source pixels; 0 hides lines",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "strokeMode",
+   "label": "Stroke mode",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Lattice",
+     "value": 0
+    },
+    {
+     "label": "Frames",
+     "value": 1
+    }
+   ],
+   "desc": "Lattice shares each boundary between neighbours; Frames gives every tile a complete outline of its own separated by a gutter",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "strokeGap",
+   "label": "Tile gap",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 40,
+   "step": 0.5,
+   "default": 6,
+   "desc": "Gutter around each tile in source pixels; Frames mode only",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "strokeColor",
+   "label": "Grid stroke color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.06,
+    0.06,
+    0.07
+   ],
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "centerMarker",
+   "label": "Tile center marker",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 20,
+   "step": 0.1,
+   "default": 5.1,
+   "desc": "Marker radius in source pixels; 0 hides markers",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "markerShape",
+   "label": "Marker shape",
+   "kind": "select",
+   "type": "int",
+   "default": 2,
+   "options": [
+    {
+     "label": "Dot",
+     "value": 0
+    },
+    {
+     "label": "Ring",
+     "value": 1
+    },
+    {
+     "label": "Plus",
+     "value": 2
+    },
+    {
+     "label": "Cross",
+     "value": 3
+    },
+    {
+     "label": "Square",
+     "value": 4
+    },
+    {
+     "label": "Diamond",
+     "value": 5
+    }
+   ],
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "markerStroke",
+   "label": "Marker stroke",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 6,
+   "step": 0.1,
+   "default": 1.5,
+   "desc": "Line width for rings and plus and cross markers",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "markerColor",
+   "label": "Center marker color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.46,
+    1,
+    0.22
+   ],
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "guideHidden",
+   "label": "Guides on hidden tiles",
+   "kind": "scalar",
+   "type": "int",
+   "default": 1,
+   "desc": "Draw outlines and markers for hidden tiles; neighbouring outlines may extend across their edges either way",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "guideRevealed",
+   "label": "Guides on revealed tiles",
+   "kind": "scalar",
+   "type": "int",
+   "default": 0,
+   "desc": "Draw outlines and markers for revealed tiles; neighbouring outlines may extend across their edges either way",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "hideTiles",
+   "label": "Hide tiles",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "0 shows all tiles and 1 hides all unfiltered tiles; Background cutoff preserves the clean image in matching tiles",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "hideDriver",
+   "label": "Source",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Lightness",
+     "value": 0
+    },
+    {
+     "label": "Saturation",
+     "value": 2
+    },
+    {
+     "label": "Edges",
+     "value": 3
+    },
+    {
+     "label": "Tile size",
+     "value": 5
+    }
+   ],
+   "desc": "Image sources use the tile average before transforms; Tile size is the square root of the canvas fraction the tile covers",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "hideInvert",
+   "label": "Invert",
+   "kind": "scalar",
+   "type": "int",
+   "default": 0,
+   "desc": "Off hides the lowest scoring tiles first; on hides the highest scoring tiles first",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "hideNoise",
+   "label": "Noise",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "Blends animated noise into this Source; 0 uses the image alone and 1 replaces it",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "hideNoiseSize",
+   "label": "Noise size",
+   "kind": "range",
+   "type": "float",
+   "min": 0.02,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.25,
+   "desc": "Feature size as a fraction of the shorter canvas side",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "hideNoiseSpeed",
+   "label": "Noise speed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "Features crossed per second; 0 freezes the field",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "bgColor",
+   "label": "Background color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.035,
+    0.035,
+    0.045
+   ],
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "backgroundCutoff",
+   "label": "Background cutoff",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "Reveal the clean image in tiles selected by this threshold; 0 reveals nothing and 1 reveals every tile; overrides tile hiding and transforms and guides",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "backgroundDriver",
+   "label": "Source",
+   "kind": "select",
+   "type": "int",
+   "default": 8,
+   "options": [
+    {
+     "label": "Color",
+     "value": 8
+    },
+    {
+     "label": "Lightness",
+     "value": 0
+    },
+    {
+     "label": "Saturation",
+     "value": 2
+    },
+    {
+     "label": "Edges",
+     "value": 3
+    }
+   ],
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "backgroundInvert",
+   "label": "Invert",
+   "kind": "scalar",
+   "type": "int",
+   "default": 0,
+   "desc": "Off reveals the lowest scoring tiles first; on reveals the highest scoring first; Color scores distance from the key color",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "backgroundBlendMode",
+   "label": "Blend",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Normal",
+     "value": 0
+    },
+    {
+     "label": "Darken",
+     "value": 1
+    },
+    {
+     "label": "Multiply",
+     "value": 2
+    },
+    {
+     "label": "Color burn",
+     "value": 3
+    },
+    {
+     "label": "Linear burn",
+     "value": 4
+    },
+    {
+     "label": "Lighten",
+     "value": 5
+    },
+    {
+     "label": "Screen",
+     "value": 6
+    },
+    {
+     "label": "Color dodge",
+     "value": 7
+    },
+    {
+     "label": "Linear dodge (add)",
+     "value": 8
+    },
+    {
+     "label": "Overlay",
+     "value": 9
+    },
+    {
+     "label": "Soft light",
+     "value": 10
+    },
+    {
+     "label": "Hard light",
+     "value": 11
+    },
+    {
+     "label": "Vivid light",
+     "value": 12
+    },
+    {
+     "label": "Linear light",
+     "value": 13
+    },
+    {
+     "label": "Pin light",
+     "value": 14
+    },
+    {
+     "label": "Hard mix",
+     "value": 15
+    },
+    {
+     "label": "Difference",
+     "value": 16
+    },
+    {
+     "label": "Exclusion",
+     "value": 17
+    },
+    {
+     "label": "Subtract",
+     "value": 18
+    },
+    {
+     "label": "Divide",
+     "value": 19
+    },
+    {
+     "label": "Hue",
+     "value": 20
+    },
+    {
+     "label": "Saturation",
+     "value": 21
+    },
+    {
+     "label": "Color",
+     "value": 22
+    },
+    {
+     "label": "Luminosity",
+     "value": 23
+    }
+   ],
+   "desc": "Blends image tiles and hidden tile colors over the original image; revealed tiles stay unchanged",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "backgroundNoise",
+   "label": "Noise",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "Blends animated noise into this Source; the cutoff is calibrated against the key color so raise this only for random reveals",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "backgroundNoiseSize",
+   "label": "Noise size",
+   "kind": "range",
+   "type": "float",
+   "min": 0.02,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.25,
+   "desc": "Feature size as a fraction of the shorter canvas side",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "backgroundNoiseSpeed",
+   "label": "Noise speed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "Features crossed per second; 0 freezes the field",
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  },
+  {
+   "key": "backgroundKey",
+   "label": "Background key color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    1,
+    1,
+    1
+   ],
+   "desc": "Key used by the Color driver",
+   "random": 0,
+   "pass": "grid-split-2.glsl",
+   "passes": [
+    "grid-split-2.glsl"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "effect": "jpeg-glitch",
+ "name": "JPEG glitch",
+ "passes": [
+  "jpeg-glitch.glsl"
+ ],
+ "params": [
+  {
+   "key": "compression",
+   "label": "Compression",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 96,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "block_size",
+   "label": "Block size",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 16,
+   "step": 1,
+   "default": 1,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "ac_gain",
+   "label": "AC gain",
+   "kind": "range",
+   "type": "float",
+   "min": -2,
+   "max": 2,
+   "step": 0.01,
+   "default": 1,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "corruption",
+   "label": "Corruption",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 0,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "ac_collapse",
+   "label": "Detail loss",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 100,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "damage_start",
+   "label": "Start",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 0.1,
+   "default": 0,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "damage_end",
+   "label": "End",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 0.1,
+   "default": 100,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "seed",
+   "label": "Seed",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 9999,
+   "step": 1,
+   "default": 1,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "breaking_bytes",
+   "label": "Breaking bytes",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 64,
+   "step": 1,
+   "default": 0,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "max_random",
+   "label": "Max random value",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 255,
+   "step": 1,
+   "default": 255,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "table_bias",
+   "label": "Chroma / luma",
+   "kind": "range",
+   "type": "float",
+   "min": -1,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "table_mismatch",
+   "label": "Decoder mismatch",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 0,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "qtc_position",
+   "label": "QTC position",
+   "kind": "range",
+   "type": "float",
+   "min": -1,
+   "max": 63,
+   "step": 1,
+   "default": -1,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "qtc_value",
+   "label": "QTC value",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 255,
+   "step": 1,
+   "default": 16,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "qtc_target",
+   "label": "QTC target",
+   "kind": "select",
+   "type": "int",
+   "default": 2,
+   "options": [
+    {
+     "label": "Luma",
+     "value": 0
+    },
+    {
+     "label": "Chroma",
+     "value": 1
+    },
+    {
+     "label": "Both",
+     "value": 2
+    }
+   ],
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "inverse_dct",
+   "label": "Inverse DCT",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "random": 0,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "ycbcr_to_rgb",
+   "label": "YCbCr to RGB",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "random": 0,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "dequantize",
+   "label": "Dequantize",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "random": 0,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  },
+  {
+   "key": "js_ready",
+   "label": "js ready",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0,
+   "hidden": true,
+   "pass": "jpeg-glitch.glsl",
+   "passes": [
+    "jpeg-glitch.glsl"
+   ]
+  }
+ ]
+}

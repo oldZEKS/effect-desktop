@@ -1,0 +1,980 @@
+{
+ "effect": "halftone-screen",
+ "name": "Halftone screen",
+ "passes": [
+  "halftone-screen-v3.glsl"
+ ],
+ "params": [
+  {
+   "key": "uPattern",
+   "label": "Pattern",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Round",
+     "value": 0
+    },
+    {
+     "label": "Euclidean",
+     "value": 1
+    },
+    {
+     "label": "Elliptical",
+     "value": 2
+    },
+    {
+     "label": "Square",
+     "value": 3
+    },
+    {
+     "label": "Diamond",
+     "value": 4
+    },
+    {
+     "label": "Lines",
+     "value": 5
+    },
+    {
+     "label": "Cross-hatch",
+     "value": 6
+    }
+   ],
+   "desc": "dot shape; every shape prints the exact requested coverage",
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uFrequency",
+   "label": "Frequency",
+   "kind": "range",
+   "type": "float",
+   "min": 10,
+   "max": 300,
+   "step": 1,
+   "default": 80,
+   "desc": "screen ruling in dots per image height",
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uPaperColor",
+   "label": "Paper color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.937,
+    0.945,
+    0.961
+   ],
+   "random": 0,
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uBlackGen",
+   "label": "Black generation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "how much of the neutral tone ink 4 carries (GCR)",
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInkLimit",
+   "label": "Total ink",
+   "kind": "range",
+   "type": "float",
+   "min": 200,
+   "max": 400,
+   "step": 5,
+   "default": 300,
+   "desc": "maximum combined coverage of all inks; about 300 for coated and 240 for newsprint",
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uDotGain",
+   "label": "Dot gain",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.4,
+   "step": 0.01,
+   "default": 0.05,
+   "desc": "ink spreading that fattens midtone dots beyond the separation",
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInkDensity",
+   "label": "Ink density",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "strength of the solid ink film",
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uRoughness",
+   "label": "Edge roughness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.3,
+   "desc": "ragged dot edges; independent per ink",
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uSeed",
+   "label": "Seed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 0,
+   "desc": "a fresh sheet per whole value: new ragged edges and paper texture plus sheet-to-sheet register and dot gain drift; animate it to re-print every frame",
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk1On",
+   "label": "Enable",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "random": 0,
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk1Color",
+   "label": "Color",
+   "kind": "select",
+   "type": "int",
+   "default": 4,
+   "options": [
+    {
+     "label": "Black",
+     "value": 0
+    },
+    {
+     "label": "Black Simulated",
+     "value": 1
+    },
+    {
+     "label": "Risofederal Blue",
+     "value": 2
+    },
+    {
+     "label": "Medium Blue",
+     "value": 3
+    },
+    {
+     "label": "Blue",
+     "value": 4
+    },
+    {
+     "label": "Cornflower",
+     "value": 5
+    },
+    {
+     "label": "Aqua",
+     "value": 6
+    },
+    {
+     "label": "Mint",
+     "value": 7
+    },
+    {
+     "label": "Teal",
+     "value": 8
+    },
+    {
+     "label": "Hunter Green",
+     "value": 9
+    },
+    {
+     "label": "Green",
+     "value": 10
+    },
+    {
+     "label": "Kelly Green",
+     "value": 11
+    },
+    {
+     "label": "Moss",
+     "value": 12
+    },
+    {
+     "label": "Yellow",
+     "value": 13
+    },
+    {
+     "label": "Sunflower",
+     "value": 14
+    },
+    {
+     "label": "Melon",
+     "value": 15
+    },
+    {
+     "label": "Apricot",
+     "value": 16
+    },
+    {
+     "label": "Orange",
+     "value": 17
+    },
+    {
+     "label": "Red",
+     "value": 18
+    },
+    {
+     "label": "Coral",
+     "value": 19
+    },
+    {
+     "label": "Bright Red",
+     "value": 20
+    },
+    {
+     "label": "Marine Red",
+     "value": 21
+    },
+    {
+     "label": "Burgundy",
+     "value": 22
+    },
+    {
+     "label": "Violet",
+     "value": 23
+    },
+    {
+     "label": "Grape",
+     "value": 24
+    },
+    {
+     "label": "Purple",
+     "value": 25
+    },
+    {
+     "label": "Brown",
+     "value": 26
+    },
+    {
+     "label": "Light Grey",
+     "value": 27
+    },
+    {
+     "label": "Flat Gold",
+     "value": 28
+    },
+    {
+     "label": "Metallic Gold",
+     "value": 29
+    },
+    {
+     "label": "Fluorescent Pink",
+     "value": 30
+    },
+    {
+     "label": "Fluorescent Orange",
+     "value": 31
+    },
+    {
+     "label": "Fluorescent Red",
+     "value": 32
+    },
+    {
+     "label": "Fluorescent Yellow",
+     "value": 33
+    },
+    {
+     "label": "Fluorescent Green",
+     "value": 34
+    }
+   ],
+   "desc": "prints the cyan separation",
+   "random": 0,
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk1Angle",
+   "label": "Angle",
+   "kind": "range",
+   "type": "float",
+   "min": -90,
+   "max": 90,
+   "step": 0.5,
+   "default": 15,
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk1Shift",
+   "label": "Shift",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1.5,
+   "max": 1.5,
+   "step": 0.05,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "how far this ink prints out of register",
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk2On",
+   "label": "Enable",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "random": 0,
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk2Color",
+   "label": "Color",
+   "kind": "select",
+   "type": "int",
+   "default": 30,
+   "options": [
+    {
+     "label": "Black",
+     "value": 0
+    },
+    {
+     "label": "Black Simulated",
+     "value": 1
+    },
+    {
+     "label": "Risofederal Blue",
+     "value": 2
+    },
+    {
+     "label": "Medium Blue",
+     "value": 3
+    },
+    {
+     "label": "Blue",
+     "value": 4
+    },
+    {
+     "label": "Cornflower",
+     "value": 5
+    },
+    {
+     "label": "Aqua",
+     "value": 6
+    },
+    {
+     "label": "Mint",
+     "value": 7
+    },
+    {
+     "label": "Teal",
+     "value": 8
+    },
+    {
+     "label": "Hunter Green",
+     "value": 9
+    },
+    {
+     "label": "Green",
+     "value": 10
+    },
+    {
+     "label": "Kelly Green",
+     "value": 11
+    },
+    {
+     "label": "Moss",
+     "value": 12
+    },
+    {
+     "label": "Yellow",
+     "value": 13
+    },
+    {
+     "label": "Sunflower",
+     "value": 14
+    },
+    {
+     "label": "Melon",
+     "value": 15
+    },
+    {
+     "label": "Apricot",
+     "value": 16
+    },
+    {
+     "label": "Orange",
+     "value": 17
+    },
+    {
+     "label": "Red",
+     "value": 18
+    },
+    {
+     "label": "Coral",
+     "value": 19
+    },
+    {
+     "label": "Bright Red",
+     "value": 20
+    },
+    {
+     "label": "Marine Red",
+     "value": 21
+    },
+    {
+     "label": "Burgundy",
+     "value": 22
+    },
+    {
+     "label": "Violet",
+     "value": 23
+    },
+    {
+     "label": "Grape",
+     "value": 24
+    },
+    {
+     "label": "Purple",
+     "value": 25
+    },
+    {
+     "label": "Brown",
+     "value": 26
+    },
+    {
+     "label": "Light Grey",
+     "value": 27
+    },
+    {
+     "label": "Flat Gold",
+     "value": 28
+    },
+    {
+     "label": "Metallic Gold",
+     "value": 29
+    },
+    {
+     "label": "Fluorescent Pink",
+     "value": 30
+    },
+    {
+     "label": "Fluorescent Orange",
+     "value": 31
+    },
+    {
+     "label": "Fluorescent Red",
+     "value": 32
+    },
+    {
+     "label": "Fluorescent Yellow",
+     "value": 33
+    },
+    {
+     "label": "Fluorescent Green",
+     "value": 34
+    }
+   ],
+   "desc": "prints the magenta separation",
+   "random": 0,
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk2Angle",
+   "label": "Angle",
+   "kind": "range",
+   "type": "float",
+   "min": -90,
+   "max": 90,
+   "step": 0.5,
+   "default": 75,
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk2Shift",
+   "label": "Shift",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1.5,
+   "max": 1.5,
+   "step": 0.05,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "how far this ink prints out of register",
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk3On",
+   "label": "Enable",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "random": 0,
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk3Color",
+   "label": "Color",
+   "kind": "select",
+   "type": "int",
+   "default": 13,
+   "options": [
+    {
+     "label": "Black",
+     "value": 0
+    },
+    {
+     "label": "Black Simulated",
+     "value": 1
+    },
+    {
+     "label": "Risofederal Blue",
+     "value": 2
+    },
+    {
+     "label": "Medium Blue",
+     "value": 3
+    },
+    {
+     "label": "Blue",
+     "value": 4
+    },
+    {
+     "label": "Cornflower",
+     "value": 5
+    },
+    {
+     "label": "Aqua",
+     "value": 6
+    },
+    {
+     "label": "Mint",
+     "value": 7
+    },
+    {
+     "label": "Teal",
+     "value": 8
+    },
+    {
+     "label": "Hunter Green",
+     "value": 9
+    },
+    {
+     "label": "Green",
+     "value": 10
+    },
+    {
+     "label": "Kelly Green",
+     "value": 11
+    },
+    {
+     "label": "Moss",
+     "value": 12
+    },
+    {
+     "label": "Yellow",
+     "value": 13
+    },
+    {
+     "label": "Sunflower",
+     "value": 14
+    },
+    {
+     "label": "Melon",
+     "value": 15
+    },
+    {
+     "label": "Apricot",
+     "value": 16
+    },
+    {
+     "label": "Orange",
+     "value": 17
+    },
+    {
+     "label": "Red",
+     "value": 18
+    },
+    {
+     "label": "Coral",
+     "value": 19
+    },
+    {
+     "label": "Bright Red",
+     "value": 20
+    },
+    {
+     "label": "Marine Red",
+     "value": 21
+    },
+    {
+     "label": "Burgundy",
+     "value": 22
+    },
+    {
+     "label": "Violet",
+     "value": 23
+    },
+    {
+     "label": "Grape",
+     "value": 24
+    },
+    {
+     "label": "Purple",
+     "value": 25
+    },
+    {
+     "label": "Brown",
+     "value": 26
+    },
+    {
+     "label": "Light Grey",
+     "value": 27
+    },
+    {
+     "label": "Flat Gold",
+     "value": 28
+    },
+    {
+     "label": "Metallic Gold",
+     "value": 29
+    },
+    {
+     "label": "Fluorescent Pink",
+     "value": 30
+    },
+    {
+     "label": "Fluorescent Orange",
+     "value": 31
+    },
+    {
+     "label": "Fluorescent Red",
+     "value": 32
+    },
+    {
+     "label": "Fluorescent Yellow",
+     "value": 33
+    },
+    {
+     "label": "Fluorescent Green",
+     "value": 34
+    }
+   ],
+   "desc": "prints the yellow separation",
+   "random": 0,
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk3Angle",
+   "label": "Angle",
+   "kind": "range",
+   "type": "float",
+   "min": -90,
+   "max": 90,
+   "step": 0.5,
+   "default": 0,
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk3Shift",
+   "label": "Shift",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1.5,
+   "max": 1.5,
+   "step": 0.05,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "how far this ink prints out of register",
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk4On",
+   "label": "Enable",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "random": 0,
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk4Color",
+   "label": "Color",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Black",
+     "value": 0
+    },
+    {
+     "label": "Black Simulated",
+     "value": 1
+    },
+    {
+     "label": "Risofederal Blue",
+     "value": 2
+    },
+    {
+     "label": "Medium Blue",
+     "value": 3
+    },
+    {
+     "label": "Blue",
+     "value": 4
+    },
+    {
+     "label": "Cornflower",
+     "value": 5
+    },
+    {
+     "label": "Aqua",
+     "value": 6
+    },
+    {
+     "label": "Mint",
+     "value": 7
+    },
+    {
+     "label": "Teal",
+     "value": 8
+    },
+    {
+     "label": "Hunter Green",
+     "value": 9
+    },
+    {
+     "label": "Green",
+     "value": 10
+    },
+    {
+     "label": "Kelly Green",
+     "value": 11
+    },
+    {
+     "label": "Moss",
+     "value": 12
+    },
+    {
+     "label": "Yellow",
+     "value": 13
+    },
+    {
+     "label": "Sunflower",
+     "value": 14
+    },
+    {
+     "label": "Melon",
+     "value": 15
+    },
+    {
+     "label": "Apricot",
+     "value": 16
+    },
+    {
+     "label": "Orange",
+     "value": 17
+    },
+    {
+     "label": "Red",
+     "value": 18
+    },
+    {
+     "label": "Coral",
+     "value": 19
+    },
+    {
+     "label": "Bright Red",
+     "value": 20
+    },
+    {
+     "label": "Marine Red",
+     "value": 21
+    },
+    {
+     "label": "Burgundy",
+     "value": 22
+    },
+    {
+     "label": "Violet",
+     "value": 23
+    },
+    {
+     "label": "Grape",
+     "value": 24
+    },
+    {
+     "label": "Purple",
+     "value": 25
+    },
+    {
+     "label": "Brown",
+     "value": 26
+    },
+    {
+     "label": "Light Grey",
+     "value": 27
+    },
+    {
+     "label": "Flat Gold",
+     "value": 28
+    },
+    {
+     "label": "Metallic Gold",
+     "value": 29
+    },
+    {
+     "label": "Fluorescent Pink",
+     "value": 30
+    },
+    {
+     "label": "Fluorescent Orange",
+     "value": 31
+    },
+    {
+     "label": "Fluorescent Red",
+     "value": 32
+    },
+    {
+     "label": "Fluorescent Yellow",
+     "value": 33
+    },
+    {
+     "label": "Fluorescent Green",
+     "value": 34
+    }
+   ],
+   "desc": "prints the black separation",
+   "random": 0,
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk4Angle",
+   "label": "Angle",
+   "kind": "range",
+   "type": "float",
+   "min": -90,
+   "max": 90,
+   "step": 0.5,
+   "default": 45,
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  },
+  {
+   "key": "uInk4Shift",
+   "label": "Shift",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1.5,
+   "max": 1.5,
+   "step": 0.05,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "how far this ink prints out of register",
+   "pass": "halftone-screen-v3.glsl",
+   "passes": [
+    "halftone-screen-v3.glsl"
+   ]
+  }
+ ]
+}

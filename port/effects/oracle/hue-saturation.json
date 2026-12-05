@@ -1,0 +1,38 @@
+{
+ "id": "hue-saturation",
+ "name": "Hue/saturation",
+ "category": "Adjust",
+ "file": "hue-saturation.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 42.5824,
+ "p99": 178,
+ "max": 216,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "hue rotation",
+   "value": 270,
+   "min": 0,
+   "max": 360
+  },
+  {
+   "label": "saturation",
+   "value": 1,
+   "min": 0,
+   "max": 5
+  }
+ ],
+ "adjusted": {
+  "label": "hue rotation",
+  "from": 262,
+  "to": 270
+ },
+ "identity": false,
+ "sha256": "b72890a52304f0b2"
+}

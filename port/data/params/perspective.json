@@ -1,0 +1,140 @@
+{
+ "effect": "perspective",
+ "name": "Perspective",
+ "passes": [
+  "perspective.glsl"
+ ],
+ "params": [
+  {
+   "key": "zoom",
+   "label": "camera zoom",
+   "kind": "range",
+   "type": "float",
+   "min": -5,
+   "max": 5,
+   "default": 0.17,
+   "desc": "camera zoom (logarithmic)",
+   "pass": "perspective.glsl",
+   "passes": [
+    "perspective.glsl"
+   ]
+  },
+  {
+   "key": "fov",
+   "label": "field of view",
+   "kind": "range",
+   "type": "float",
+   "min": 10,
+   "max": 170,
+   "default": 60,
+   "desc": "camera field of view in degrees",
+   "pass": "perspective.glsl",
+   "passes": [
+    "perspective.glsl"
+   ]
+  },
+  {
+   "key": "camPos",
+   "label": "camera position",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -2,
+   "max": 2,
+   "desc": "camera offset",
+   "pass": "perspective.glsl",
+   "passes": [
+    "perspective.glsl"
+   ]
+  },
+  {
+   "key": "rotation",
+   "label": "(rotate X, rotate Y, rotate Z)",
+   "kind": "color",
+   "type": "vec3",
+   "min": -90,
+   "max": 90,
+   "default": [
+    -25,
+    0,
+    0
+   ],
+   "desc": "plane rotation",
+   "pass": "perspective.glsl",
+   "passes": [
+    "perspective.glsl"
+   ]
+  },
+  {
+   "key": "background",
+   "label": "background color",
+   "kind": "color",
+   "type": "vec3",
+   "desc": "background color",
+   "pass": "perspective.glsl",
+   "passes": [
+    "perspective.glsl"
+   ]
+  },
+  {
+   "key": "backgroundOpacity",
+   "label": "background opacity",
+   "kind": "scalar",
+   "type": "float",
+   "desc": "background color opacity",
+   "pass": "perspective.glsl",
+   "passes": [
+    "perspective.glsl"
+   ]
+  },
+  {
+   "key": "zAlpha",
+   "label": "depth-based alpha",
+   "kind": "scalar",
+   "type": "float",
+   "desc": "map depth to alpha",
+   "pass": "perspective.glsl",
+   "passes": [
+    "perspective.glsl"
+   ]
+  },
+  {
+   "key": "zKey",
+   "label": "depth key value",
+   "kind": "range",
+   "type": "float",
+   "min": -3,
+   "max": 3,
+   "default": -0.79,
+   "desc": "depth offset",
+   "pass": "perspective.glsl",
+   "passes": [
+    "perspective.glsl"
+   ]
+  },
+  {
+   "key": "zRange",
+   "label": "depth range",
+   "kind": "scalar",
+   "type": "float",
+   "max": 3,
+   "default": 1.89,
+   "desc": "depth range",
+   "pass": "perspective.glsl",
+   "passes": [
+    "perspective.glsl"
+   ]
+  },
+  {
+   "key": "zInvert",
+   "label": "invert depth",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "desc": "invert depth-alpha",
+   "pass": "perspective.glsl",
+   "passes": [
+    "perspective.glsl"
+   ]
+  }
+ ]
+}

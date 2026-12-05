@@ -1,0 +1,70 @@
+{
+ "effect": "led-screen",
+ "name": "LED screen",
+ "passes": [
+  "led-screen.glsl"
+ ],
+ "params": [
+  {
+   "key": "logScale",
+   "label": "pixel size",
+   "kind": "scalar",
+   "type": "float",
+   "max": 10,
+   "default": 2.82,
+   "desc": "scale (logarithmic)",
+   "pass": "led-screen.glsl",
+   "passes": [
+    "led-screen.glsl"
+   ]
+  },
+  {
+   "key": "gap",
+   "label": "gap",
+   "kind": "scalar",
+   "type": "float",
+   "max": 0.2,
+   "default": 0,
+   "desc": "gap size",
+   "pass": "led-screen.glsl",
+   "passes": [
+    "led-screen.glsl"
+   ]
+  },
+  {
+   "key": "blur",
+   "label": "pixel blur",
+   "kind": "scalar",
+   "type": "float",
+   "max": 5,
+   "default": 0.6,
+   "desc": "gap blur",
+   "pass": "led-screen.glsl",
+   "passes": [
+    "led-screen.glsl"
+   ]
+  },
+  {
+   "key": "ledMode",
+   "label": "RGB mode",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "desc": "RGB subpixel mode",
+   "pass": "led-screen.glsl",
+   "passes": [
+    "led-screen.glsl"
+   ]
+  },
+  {
+   "key": "transparent",
+   "label": "transparent",
+   "kind": "scalar",
+   "type": "float",
+   "pass": "led-screen.glsl",
+   "passes": [
+    "led-screen.glsl"
+   ]
+  }
+ ]
+}

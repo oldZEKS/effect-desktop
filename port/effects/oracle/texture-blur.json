@@ -1,0 +1,46 @@
+{
+ "id": "texture-blur",
+ "name": "Texture Blur",
+ "category": "Blur",
+ "file": "texture-blur.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 22.1817,
+ "p99": 159,
+ "max": 240,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "texture scale",
+   "value": 1,
+   "min": 1,
+   "max": 5
+  },
+  {
+   "label": "blur strength",
+   "value": 0.5,
+   "min": 0,
+   "max": 0.5
+  },
+  {
+   "label": "highlight boost",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "texture influence",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": null,
+ "identity": false,
+ "sha256": "b0d77b49e22a3dad"
+}

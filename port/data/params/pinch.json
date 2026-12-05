@@ -1,0 +1,50 @@
+{
+ "effect": "pinch",
+ "name": "Pinch",
+ "passes": [
+  "pinch-v2.glsl"
+ ],
+ "params": [
+  {
+   "key": "strength",
+   "label": "strength",
+   "kind": "scalar",
+   "type": "float",
+   "min": -1,
+   "default": 0.4,
+   "pass": "pinch-v2.glsl",
+   "passes": [
+    "pinch-v2.glsl"
+   ]
+  },
+  {
+   "key": "radius",
+   "label": "radius",
+   "kind": "range",
+   "type": "float",
+   "min": 0.01,
+   "max": 2,
+   "default": 1.5,
+   "pass": "pinch-v2.glsl",
+   "passes": [
+    "pinch-v2.glsl"
+   ]
+  },
+  {
+   "key": "center",
+   "label": "center",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -2,
+   "max": 2,
+   "default": [
+    0.1,
+    0
+   ],
+   "pass": "pinch-v2.glsl",
+   "passes": [
+    "pinch-v2.glsl"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "effect": "ascii",
+ "name": "ASCII",
+ "passes": [
+  "ascii.glsl"
+ ],
+ "params": [
+  {
+   "key": "charSet",
+   "label": "charSet",
+   "kind": "range",
+   "type": "int",
+   "min": 0,
+   "max": 4,
+   "step": 1,
+   "default": 0,
+   "pass": "ascii.glsl",
+   "passes": [
+    "ascii.glsl"
+   ]
+  },
+  {
+   "key": "gridDensity",
+   "label": "density",
+   "kind": "range",
+   "type": "float",
+   "min": 14,
+   "max": 70,
+   "step": 1,
+   "default": 60,
+   "pass": "ascii.glsl",
+   "passes": [
+    "ascii.glsl"
+   ]
+  },
+  {
+   "key": "tileAspectRatio",
+   "label": "tile aspect",
+   "kind": "range",
+   "type": "float",
+   "min": 0.55,
+   "max": 1.5,
+   "step": 0.01,
+   "default": 0.6,
+   "pass": "ascii.glsl",
+   "passes": [
+    "ascii.glsl"
+   ]
+  },
+  {
+   "key": "charColor",
+   "label": "character color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    1,
+    1,
+    1
+   ],
+   "random": 0,
+   "pass": "ascii.glsl",
+   "passes": [
+    "ascii.glsl"
+   ]
+  },
+  {
+   "key": "bgColor",
+   "label": "background color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0,
+    0,
+    0
+   ],
+   "random": 0,
+   "pass": "ascii.glsl",
+   "passes": [
+    "ascii.glsl"
+   ]
+  },
+  {
+   "key": "invert",
+   "label": "invert",
+   "kind": "scalar",
+   "type": "float",
+   "pass": "ascii.glsl",
+   "passes": [
+    "ascii.glsl"
+   ]
+  },
+  {
+   "key": "contrast",
+   "label": "contrast",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 0.01,
+   "default": 1,
+   "pass": "ascii.glsl",
+   "passes": [
+    "ascii.glsl"
+   ]
+  },
+  {
+   "key": "cutDarks",
+   "label": "cut darks",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.5,
+   "step": 0.01,
+   "default": 0.02,
+   "desc": "dark area → space",
+   "pass": "ascii.glsl",
+   "passes": [
+    "ascii.glsl"
+   ]
+  },
+  {
+   "key": "cutLights",
+   "label": "cut lights",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.5,
+   "step": 0.01,
+   "default": 0,
+   "desc": "bright area → max glyph",
+   "pass": "ascii.glsl",
+   "passes": [
+    "ascii.glsl"
+   ]
+  },
+  {
+   "key": "overlayOnImage",
+   "label": "overlay on image",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0,
+   "pass": "ascii.glsl",
+   "passes": [
+    "ascii.glsl"
+   ]
+  }
+ ]
+}

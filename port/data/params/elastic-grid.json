@@ -1,0 +1,132 @@
+{
+ "effect": "elastic-grid",
+ "name": "Elastic grid",
+ "passes": [
+  "elastic-grid.glsl"
+ ],
+ "params": [
+  {
+   "key": "gridX",
+   "label": "grid X divisions",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 64,
+   "step": 1,
+   "default": 8,
+   "pass": "elastic-grid.glsl",
+   "passes": [
+    "elastic-grid.glsl"
+   ]
+  },
+  {
+   "key": "gridY",
+   "label": "grid Y divisions",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 64,
+   "step": 1,
+   "default": 8,
+   "pass": "elastic-grid.glsl",
+   "passes": [
+    "elastic-grid.glsl"
+   ]
+  },
+  {
+   "key": "dotPos",
+   "label": "dot position",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1,
+   "max": 1,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "relative coords",
+   "pass": "elastic-grid.glsl",
+   "passes": [
+    "elastic-grid.glsl"
+   ]
+  },
+  {
+   "key": "amp",
+   "label": "stretch amount",
+   "kind": "range",
+   "type": "float",
+   "min": -1,
+   "max": 1,
+   "default": -0.7,
+   "pass": "elastic-grid.glsl",
+   "passes": [
+    "elastic-grid.glsl"
+   ]
+  },
+  {
+   "key": "radius",
+   "label": "effect radius",
+   "kind": "range",
+   "type": "float",
+   "min": 0.01,
+   "max": 1,
+   "default": 0.5,
+   "pass": "elastic-grid.glsl",
+   "passes": [
+    "elastic-grid.glsl"
+   ]
+  },
+  {
+   "key": "noiseScale",
+   "label": "noise size",
+   "kind": "range",
+   "type": "float",
+   "min": 0.1,
+   "max": 32,
+   "default": 4,
+   "pass": "elastic-grid.glsl",
+   "passes": [
+    "elastic-grid.glsl"
+   ]
+  },
+  {
+   "key": "noiseSpeed",
+   "label": "noise speed",
+   "kind": "range",
+   "type": "float",
+   "min": 0.2,
+   "max": 5,
+   "default": 0.5,
+   "pass": "elastic-grid.glsl",
+   "passes": [
+    "elastic-grid.glsl"
+   ]
+  },
+  {
+   "key": "pointNoiseMix",
+   "label": "noise blend",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "default": 0.5,
+   "pass": "elastic-grid.glsl",
+   "passes": [
+    "elastic-grid.glsl"
+   ]
+  },
+  {
+   "key": "noiseLoop",
+   "label": "noise loop (sec)",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 20,
+   "default": 5,
+   "pass": "elastic-grid.glsl",
+   "passes": [
+    "elastic-grid.glsl"
+   ]
+  }
+ ]
+}

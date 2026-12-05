@@ -1,0 +1,70 @@
+{
+ "effect": "exposure",
+ "name": "Exposure",
+ "passes": [
+  "exposure.glsl"
+ ],
+ "params": [
+  {
+   "key": "exposure",
+   "label": "exposure",
+   "kind": "range",
+   "type": "float",
+   "min": -5,
+   "max": 5,
+   "default": 0,
+   "desc": "EV",
+   "pass": "exposure.glsl",
+   "passes": [
+    "exposure.glsl"
+   ]
+  },
+  {
+   "key": "gamma",
+   "label": "gamma",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 10,
+   "default": 2.2,
+   "desc": "working gamma",
+   "pass": "exposure.glsl",
+   "passes": [
+    "exposure.glsl"
+   ]
+  },
+  {
+   "key": "gamut_mapping",
+   "label": "gamut mapping",
+   "kind": "scalar",
+   "type": "float",
+   "desc": "preserve hue in clipped regions",
+   "pass": "exposure.glsl",
+   "passes": [
+    "exposure.glsl"
+   ]
+  },
+  {
+   "key": "reinhard",
+   "label": "reinhard",
+   "kind": "scalar",
+   "type": "float",
+   "desc": "brighten with Reinhard tone compression",
+   "pass": "exposure.glsl",
+   "passes": [
+    "exposure.glsl"
+   ]
+  },
+  {
+   "key": "show_clipping",
+   "label": "show clipping",
+   "kind": "scalar",
+   "type": "float",
+   "desc": "mark clipped regions",
+   "pass": "exposure.glsl",
+   "passes": [
+    "exposure.glsl"
+   ]
+  }
+ ]
+}

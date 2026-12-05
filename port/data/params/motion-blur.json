@@ -1,0 +1,222 @@
+{
+ "effect": "motion-blur",
+ "name": "Motion blur",
+ "passes": [
+  "motion-blur.glsl"
+ ],
+ "params": [
+  {
+   "key": "strength",
+   "label": "strength",
+   "kind": "range",
+   "type": "float",
+   "min": 0.3,
+   "max": 50,
+   "step": 0.01,
+   "default": 20,
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  },
+  {
+   "key": "angle",
+   "label": "angle",
+   "kind": "scalar",
+   "type": "float",
+   "max": 360,
+   "step": 1,
+   "default": 0,
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  },
+  {
+   "key": "box",
+   "label": "box",
+   "kind": "scalar",
+   "type": "float",
+   "default": 0,
+   "desc": "box blur (instead of Gaussian)",
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  },
+  {
+   "key": "bothDirections",
+   "label": "both directions",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 1,
+   "desc": "sample both forward and backward blur directions",
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  },
+  {
+   "key": "blendMode",
+   "label": "Blend mode",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Normal",
+     "value": 0
+    },
+    {
+     "label": "Multiply",
+     "value": 1
+    },
+    {
+     "label": "Lighten",
+     "value": 2
+    },
+    {
+     "label": "Screen",
+     "value": 3
+    }
+   ],
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  },
+  {
+   "key": "opacity",
+   "label": "opacity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "opacity of blurred layer",
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  },
+  {
+   "key": "maskEnabled",
+   "label": "enable mask",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  },
+  {
+   "key": "center",
+   "label": "mask center",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": 0,
+   "max": 1,
+   "default": [
+    0.5,
+    0.5
+   ],
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  },
+  {
+   "key": "radius",
+   "label": "mask radius",
+   "kind": "range",
+   "type": "float",
+   "min": 0.01,
+   "max": 4,
+   "step": 0.01,
+   "default": 0.35,
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  },
+  {
+   "key": "falloff",
+   "label": "mask falloff",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 6,
+   "step": 0.1,
+   "default": 2,
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  },
+  {
+   "key": "maskAspect",
+   "label": "mask aspect stretch",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 5,
+   "step": 0.05,
+   "default": 0,
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  },
+  {
+   "key": "maskRotation",
+   "label": "mask rotation",
+   "kind": "range",
+   "type": "float",
+   "min": -180,
+   "max": 180,
+   "step": 1,
+   "default": 0,
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  },
+  {
+   "key": "invertMask",
+   "label": "invert mask",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  },
+  {
+   "key": "debugMask",
+   "label": "debug mask",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "random": 0,
+   "pass": "motion-blur.glsl",
+   "passes": [
+    "motion-blur.glsl"
+   ]
+  }
+ ]
+}

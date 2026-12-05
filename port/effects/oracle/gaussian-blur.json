@@ -1,0 +1,44 @@
+{
+ "id": "gaussian-blur",
+ "name": "Gaussian blur",
+ "category": "",
+ "file": "gaussian-blur.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 32.2242,
+ "p99": 148,
+ "max": 236,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "strength",
+   "value": 37.58,
+   "min": 0.3,
+   "max": 50
+  },
+  {
+   "label": "aspect",
+   "value": 0,
+   "min": -2,
+   "max": 2
+  },
+  {
+   "label": "opacity",
+   "value": 1,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": {
+  "label": "strength",
+  "from": 14,
+  "to": 37.575
+ },
+ "identity": false,
+ "sha256": "67777dbc3592edea"
+}

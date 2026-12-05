@@ -1,0 +1,114 @@
+{
+ "effect": "paper-scan",
+ "name": "Paper scan",
+ "passes": [
+  "paper-scan.glsl"
+ ],
+ "params": [
+  {
+   "key": "textureMode",
+   "label": "textureMode",
+   "kind": "range",
+   "type": "int",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "desc": "texture mode: 0=black paper",
+   "pass": "paper-scan.glsl",
+   "passes": [
+    "paper-scan.glsl"
+   ]
+  },
+  {
+   "key": "opacity",
+   "label": "opacity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "blend opacity",
+   "pass": "paper-scan.glsl",
+   "passes": [
+    "paper-scan.glsl"
+   ]
+  },
+  {
+   "key": "texScale",
+   "label": "texScale",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 3,
+   "step": 0.01,
+   "default": 1,
+   "desc": "texture zoom (for scaling in/out only)",
+   "pass": "paper-scan.glsl",
+   "passes": [
+    "paper-scan.glsl"
+   ]
+  },
+  {
+   "key": "brightness",
+   "label": "brightness",
+   "kind": "range",
+   "type": "float",
+   "min": -1,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "overlay brightness",
+   "pass": "paper-scan.glsl",
+   "passes": [
+    "paper-scan.glsl"
+   ]
+  },
+  {
+   "key": "contrast",
+   "label": "contrast",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 0.01,
+   "default": 1,
+   "desc": "overlay contrast",
+   "pass": "paper-scan.glsl",
+   "passes": [
+    "paper-scan.glsl"
+   ]
+  },
+  {
+   "key": "noiseIntensity",
+   "label": "distortion",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 0.1,
+   "default": 1,
+   "desc": "high-frequency noise distortion intensity",
+   "pass": "paper-scan.glsl",
+   "passes": [
+    "paper-scan.glsl"
+   ]
+  },
+  {
+   "key": "noiseScale",
+   "label": "distorion scale",
+   "kind": "range",
+   "type": "float",
+   "min": 300,
+   "max": 1000,
+   "step": 1,
+   "default": 500,
+   "desc": "high-frequency noise pattern scale",
+   "pass": "paper-scan.glsl",
+   "passes": [
+    "paper-scan.glsl"
+   ]
+  }
+ ]
+}

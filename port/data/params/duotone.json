@@ -1,0 +1,58 @@
+{
+ "effect": "duotone",
+ "name": "Duotone",
+ "passes": [
+  "duotone.glsl"
+ ],
+ "params": [
+  {
+   "key": "start_color",
+   "label": "start color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.90196,
+    0.19608,
+    0.0902
+   ],
+   "desc": "lower color",
+   "pass": "duotone.glsl",
+   "passes": [
+    "duotone.glsl"
+   ]
+  },
+  {
+   "key": "end_color",
+   "label": "end color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0.9569,
+    0.7137,
+    0.2588
+   ],
+   "desc": "upper color",
+   "pass": "duotone.glsl",
+   "passes": [
+    "duotone.glsl"
+   ]
+  },
+  {
+   "key": "gamma",
+   "label": "(red gamma, green gamma, blue gamma)",
+   "kind": "color",
+   "type": "vec3",
+   "min": 0.3,
+   "max": 3,
+   "default": [
+    1,
+    1,
+    1
+   ],
+   "pass": "duotone.glsl",
+   "passes": [
+    "duotone.glsl"
+   ]
+  }
+ ]
+}

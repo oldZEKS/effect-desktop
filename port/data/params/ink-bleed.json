@@ -1,0 +1,163 @@
+{
+ "effect": "ink-bleed",
+ "name": "Ink bleed",
+ "passes": [
+  "ink-bleed.glsl"
+ ],
+ "params": [
+  {
+   "key": "amount",
+   "label": "spread",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 30,
+   "step": 0.5,
+   "default": 5,
+   "pass": "ink-bleed.glsl",
+   "passes": [
+    "ink-bleed.glsl"
+   ]
+  },
+  {
+   "key": "decay",
+   "label": "decay",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.2,
+   "step": 0.001,
+   "default": 0,
+   "pass": "ink-bleed.glsl",
+   "passes": [
+    "ink-bleed.glsl"
+   ]
+  },
+  {
+   "key": "intensity",
+   "label": "intensity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.15,
+   "pass": "ink-bleed.glsl",
+   "passes": [
+    "ink-bleed.glsl"
+   ]
+  },
+  {
+   "key": "spreadDir",
+   "label": "direction",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1,
+   "max": 1,
+   "step": 0.001,
+   "default": [
+    0,
+    0
+   ],
+   "desc": "directional bias for ink flow (added to noise)",
+   "pass": "ink-bleed.glsl",
+   "passes": [
+    "ink-bleed.glsl"
+   ]
+  },
+  {
+   "key": "noiseSize",
+   "label": "noise size",
+   "kind": "range",
+   "type": "float",
+   "min": 4,
+   "max": 120,
+   "step": 1,
+   "default": 90,
+   "pass": "ink-bleed.glsl",
+   "passes": [
+    "ink-bleed.glsl"
+   ]
+  },
+  {
+   "key": "grainAmount",
+   "label": "grain",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.4,
+   "pass": "ink-bleed.glsl",
+   "passes": [
+    "ink-bleed.glsl"
+   ]
+  },
+  {
+   "key": "grainSize",
+   "label": "grain size",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 3,
+   "step": 0.1,
+   "default": 1,
+   "pass": "ink-bleed.glsl",
+   "passes": [
+    "ink-bleed.glsl"
+   ]
+  },
+  {
+   "key": "d_maskTexture",
+   "label": "custom mask",
+   "kind": "texture",
+   "type": "int",
+   "channel": 3,
+   "pass": "ink-bleed.glsl",
+   "passes": [
+    "ink-bleed.glsl"
+   ]
+  },
+  {
+   "key": "maskStrength",
+   "label": "mask strength",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "pass": "ink-bleed.glsl",
+   "passes": [
+    "ink-bleed.glsl"
+   ]
+  },
+  {
+   "key": "showMask",
+   "label": "show mask",
+   "kind": "scalar",
+   "type": "int",
+   "default": 0,
+   "random": 0,
+   "pass": "ink-bleed.glsl",
+   "passes": [
+    "ink-bleed.glsl"
+   ]
+  },
+  {
+   "key": "flushTimerSec",
+   "label": "Ink reset (sec)",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 10,
+   "step": 1,
+   "default": 0,
+   "desc": "0 disables auto flush",
+   "pass": "ink-bleed.glsl",
+   "passes": [
+    "ink-bleed.glsl"
+   ]
+  }
+ ]
+}

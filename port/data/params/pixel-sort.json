@@ -1,0 +1,410 @@
+{
+ "effect": "pixel-sort",
+ "name": "Pixel sort",
+ "passes": [
+  "pixel-sort-0.glsl",
+  "pixel-sort-1.glsl",
+  "pixel-sort-2.glsl",
+  "pixel-sort-3.glsl",
+  "pixel-sort-4.glsl",
+  "pixel-sort-5.glsl",
+  "pixel-sort-6.glsl",
+  "pixel-sort-7.glsl",
+  "pixel-sort-8.glsl",
+  "pixel-sort-9.glsl",
+  "pixel-sort-10.glsl",
+  "pixel-sort-11.glsl",
+  "pixel-sort-12.glsl",
+  "pixel-sort-13.glsl"
+ ],
+ "params": [
+  {
+   "key": "angle",
+   "label": "Angle",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 360,
+   "step": 1,
+   "default": 0,
+   "desc": "direction of the sort lines; 0 sorts left to right",
+   "pass": "pixel-sort-0.glsl",
+   "passes": [
+    "pixel-sort-0.glsl",
+    "pixel-sort-1.glsl",
+    "pixel-sort-2.glsl",
+    "pixel-sort-3.glsl",
+    "pixel-sort-4.glsl",
+    "pixel-sort-5.glsl",
+    "pixel-sort-6.glsl",
+    "pixel-sort-7.glsl",
+    "pixel-sort-8.glsl",
+    "pixel-sort-9.glsl",
+    "pixel-sort-10.glsl",
+    "pixel-sort-11.glsl",
+    "pixel-sort-12.glsl",
+    "pixel-sort-13.glsl"
+   ]
+  },
+  {
+   "key": "sort_by",
+   "label": "Sort by",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Brightness",
+     "value": 0
+    },
+    {
+     "label": "Hue",
+     "value": 1
+    },
+    {
+     "label": "Saturation",
+     "value": 2
+    },
+    {
+     "label": "Key color",
+     "value": 3
+    }
+   ],
+   "desc": "what orders the pixels inside each streak; Key color orders them by closeness to the key color",
+   "pass": "pixel-sort-0.glsl",
+   "passes": [
+    "pixel-sort-0.glsl",
+    "pixel-sort-1.glsl",
+    "pixel-sort-2.glsl",
+    "pixel-sort-3.glsl",
+    "pixel-sort-4.glsl",
+    "pixel-sort-5.glsl",
+    "pixel-sort-6.glsl",
+    "pixel-sort-7.glsl",
+    "pixel-sort-8.glsl",
+    "pixel-sort-9.glsl",
+    "pixel-sort-10.glsl",
+    "pixel-sort-11.glsl",
+    "pixel-sort-12.glsl",
+    "pixel-sort-13.glsl"
+   ]
+  },
+  {
+   "key": "mask_by",
+   "label": "Mask by",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Brightness",
+     "value": 0
+    },
+    {
+     "label": "Hue",
+     "value": 1
+    },
+    {
+     "label": "Saturation",
+     "value": 2
+    },
+    {
+     "label": "Key color",
+     "value": 3
+    }
+   ],
+   "desc": "what the thresholds measure to pick the pixels that get sorted; Key color measures closeness to the key color",
+   "pass": "pixel-sort-0.glsl",
+   "passes": [
+    "pixel-sort-0.glsl",
+    "pixel-sort-1.glsl",
+    "pixel-sort-2.glsl",
+    "pixel-sort-3.glsl",
+    "pixel-sort-4.glsl",
+    "pixel-sort-5.glsl",
+    "pixel-sort-6.glsl",
+    "pixel-sort-7.glsl",
+    "pixel-sort-8.glsl",
+    "pixel-sort-9.glsl",
+    "pixel-sort-10.glsl",
+    "pixel-sort-11.glsl",
+    "pixel-sort-12.glsl",
+    "pixel-sort-13.glsl"
+   ]
+  },
+  {
+   "key": "key_color",
+   "label": "Key color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    1,
+    1,
+    1
+   ],
+   "desc": "used when Sort by or Mask by is Key color; closeness runs from 1 for this exact color to 0 for its opposite",
+   "pass": "pixel-sort-0.glsl",
+   "passes": [
+    "pixel-sort-0.glsl",
+    "pixel-sort-1.glsl",
+    "pixel-sort-2.glsl",
+    "pixel-sort-3.glsl",
+    "pixel-sort-4.glsl",
+    "pixel-sort-5.glsl",
+    "pixel-sort-6.glsl",
+    "pixel-sort-7.glsl",
+    "pixel-sort-8.glsl",
+    "pixel-sort-9.glsl",
+    "pixel-sort-10.glsl",
+    "pixel-sort-11.glsl",
+    "pixel-sort-12.glsl",
+    "pixel-sort-13.glsl"
+   ]
+  },
+  {
+   "key": "threshold_low",
+   "label": "Threshold low",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.25,
+   "desc": "pixels measuring between Low and High get sorted; the rest stay put and split the streaks",
+   "pass": "pixel-sort-0.glsl",
+   "passes": [
+    "pixel-sort-0.glsl",
+    "pixel-sort-1.glsl",
+    "pixel-sort-2.glsl",
+    "pixel-sort-3.glsl",
+    "pixel-sort-4.glsl",
+    "pixel-sort-5.glsl",
+    "pixel-sort-6.glsl",
+    "pixel-sort-7.glsl",
+    "pixel-sort-8.glsl",
+    "pixel-sort-9.glsl",
+    "pixel-sort-10.glsl",
+    "pixel-sort-11.glsl",
+    "pixel-sort-12.glsl",
+    "pixel-sort-13.glsl"
+   ]
+  },
+  {
+   "key": "threshold_high",
+   "label": "Threshold high",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.8,
+   "pass": "pixel-sort-0.glsl",
+   "passes": [
+    "pixel-sort-0.glsl",
+    "pixel-sort-1.glsl",
+    "pixel-sort-2.glsl",
+    "pixel-sort-3.glsl",
+    "pixel-sort-4.glsl",
+    "pixel-sort-5.glsl",
+    "pixel-sort-6.glsl",
+    "pixel-sort-7.glsl",
+    "pixel-sort-8.glsl",
+    "pixel-sort-9.glsl",
+    "pixel-sort-10.glsl",
+    "pixel-sort-11.glsl",
+    "pixel-sort-12.glsl",
+    "pixel-sort-13.glsl"
+   ]
+  },
+  {
+   "key": "invert_mask",
+   "label": "Invert mask",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "desc": "sort the pixels outside the thresholds instead",
+   "pass": "pixel-sort-0.glsl",
+   "passes": [
+    "pixel-sort-0.glsl",
+    "pixel-sort-1.glsl",
+    "pixel-sort-2.glsl",
+    "pixel-sort-3.glsl",
+    "pixel-sort-4.glsl",
+    "pixel-sort-5.glsl",
+    "pixel-sort-6.glsl",
+    "pixel-sort-7.glsl",
+    "pixel-sort-8.glsl",
+    "pixel-sort-9.glsl",
+    "pixel-sort-10.glsl",
+    "pixel-sort-11.glsl",
+    "pixel-sort-12.glsl",
+    "pixel-sort-13.glsl"
+   ]
+  },
+  {
+   "key": "cell_size",
+   "label": "Cell size",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": 1,
+   "max": 32,
+   "step": 1,
+   "default": [
+    1,
+    1
+   ],
+   "desc": "sorts blocks instead of single pixels: length along the sort line and width across lines",
+   "random": 0,
+   "pass": "pixel-sort-0.glsl",
+   "passes": [
+    "pixel-sort-0.glsl",
+    "pixel-sort-1.glsl",
+    "pixel-sort-2.glsl",
+    "pixel-sort-3.glsl",
+    "pixel-sort-4.glsl",
+    "pixel-sort-5.glsl",
+    "pixel-sort-6.glsl",
+    "pixel-sort-7.glsl",
+    "pixel-sort-8.glsl",
+    "pixel-sort-9.glsl",
+    "pixel-sort-10.glsl",
+    "pixel-sort-11.glsl",
+    "pixel-sort-12.glsl",
+    "pixel-sort-13.glsl"
+   ]
+  },
+  {
+   "key": "random_color",
+   "label": "Amount",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "how strongly random color is mixed in; 0 is off",
+   "pass": "pixel-sort-0.glsl",
+   "passes": [
+    "pixel-sort-0.glsl",
+    "pixel-sort-1.glsl",
+    "pixel-sort-2.glsl",
+    "pixel-sort-3.glsl",
+    "pixel-sort-4.glsl",
+    "pixel-sort-5.glsl",
+    "pixel-sort-6.glsl",
+    "pixel-sort-7.glsl",
+    "pixel-sort-8.glsl",
+    "pixel-sort-9.glsl",
+    "pixel-sort-10.glsl",
+    "pixel-sort-11.glsl",
+    "pixel-sort-12.glsl",
+    "pixel-sort-13.glsl"
+   ]
+  },
+  {
+   "key": "color_stage",
+   "label": "Stage",
+   "kind": "select",
+   "type": "int",
+   "default": 1,
+   "options": [
+    {
+     "label": "Before mask",
+     "value": 0
+    },
+    {
+     "label": "Before sort",
+     "value": 1
+    },
+    {
+     "label": "After sort",
+     "value": 2
+    }
+   ],
+   "desc": "Before mask colors the image first",
+   "pass": "pixel-sort-0.glsl",
+   "passes": [
+    "pixel-sort-0.glsl",
+    "pixel-sort-1.glsl",
+    "pixel-sort-2.glsl",
+    "pixel-sort-3.glsl",
+    "pixel-sort-4.glsl",
+    "pixel-sort-5.glsl",
+    "pixel-sort-6.glsl",
+    "pixel-sort-7.glsl",
+    "pixel-sort-8.glsl",
+    "pixel-sort-9.glsl",
+    "pixel-sort-10.glsl",
+    "pixel-sort-11.glsl",
+    "pixel-sort-12.glsl",
+    "pixel-sort-13.glsl"
+   ]
+  },
+  {
+   "key": "color_mode",
+   "label": "Mode",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Mix",
+     "value": 0
+    },
+    {
+     "label": "Hue shift",
+     "value": 1
+    }
+   ],
+   "desc": "Mix blends in a random color; Hue shift turns the existing colors to a random hue and keeps their light and texture",
+   "pass": "pixel-sort-0.glsl",
+   "passes": [
+    "pixel-sort-0.glsl",
+    "pixel-sort-1.glsl",
+    "pixel-sort-2.glsl",
+    "pixel-sort-3.glsl",
+    "pixel-sort-4.glsl",
+    "pixel-sort-5.glsl",
+    "pixel-sort-6.glsl",
+    "pixel-sort-7.glsl",
+    "pixel-sort-8.glsl",
+    "pixel-sort-9.glsl",
+    "pixel-sort-10.glsl",
+    "pixel-sort-11.glsl",
+    "pixel-sort-12.glsl",
+    "pixel-sort-13.glsl"
+   ]
+  },
+  {
+   "key": "color_size",
+   "label": "Patch size",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 512,
+   "step": 1,
+   "default": 48,
+   "desc": "random colors come in square patches fixed to the image; this is their size",
+   "pass": "pixel-sort-0.glsl",
+   "passes": [
+    "pixel-sort-0.glsl",
+    "pixel-sort-1.glsl",
+    "pixel-sort-2.glsl",
+    "pixel-sort-3.glsl",
+    "pixel-sort-4.glsl",
+    "pixel-sort-5.glsl",
+    "pixel-sort-6.glsl",
+    "pixel-sort-7.glsl",
+    "pixel-sort-8.glsl",
+    "pixel-sort-9.glsl",
+    "pixel-sort-10.glsl",
+    "pixel-sort-11.glsl",
+    "pixel-sort-12.glsl",
+    "pixel-sort-13.glsl"
+   ]
+  }
+ ]
+}

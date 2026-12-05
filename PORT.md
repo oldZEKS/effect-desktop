@@ -102,17 +102,22 @@ port/ui/texts.json            129 visible strings, in source order
 
 What a clone does not have, and each is a task:
 
-- **parameter metadata** (label, kind, min, max, step, default, options) for 956
-  uniforms — `shaders.json` carries names and types only. Recovered from the
+- **parameter metadata** (label, kind, min, max, step, default, options) for the
+  uniform set — `shaders.json` carries names and types only. Recovered from the
   uniform annotations on the decrypted shaders and cross-checked against the
-  rendered controls, into `port/data/params/<effect>.json` (A03). This is the
-  interface the sliders and the presets both read, so it must be exact.
+  rendered controls, into `port/data/params/<effect>.json` (A03). 761 visible
+  rows across 77 card effects, plus the `hidden` uniforms the render still sets.
+  This is the interface the sliders and the presets both read, so it must be exact.
 - **state goldens** — 28 screenshots + a per-state element tree (A01, A02).
-- **effect oracle renders** — 92 effects at fixed parameters on a fixed input
-  (A04). Produced once on the machine that has the mirror, committed, then used
-  by every parity test. Gemini never needs the browser to verify output.
-- **textures** — the texture library the `ui=texture` parameters choose from:
-  11 files, 22 MB, under `public/effects/users/effect-app/textures` (A07).
+- **effect oracle renders** — 77 card effects at fixed parameters on a fixed
+  input (A04), one PNG each plus the settings that produced it. The 15 archived
+  effects have no card; they are covered by the direct shader runner. Produced
+  once on the machine that has the mirror, committed, then used by every parity
+  test. Gemini never needs the browser to verify output.
+- **textures** — the files the `ui=texture` parameters choose from and the
+  paper/atlas/pattern channels bind: 11 library files in `port/textures/library`,
+  18 Film Grain stocks in `port/textures/film-grain`, hashed crawl uploads beside
+  them, all indexed by sha256 in `port/textures/index.json` (A07).
 - **fonts** — `public/fonts/Baikal.woff2` and `CommitMono.woff2`, converted to
   TTF for Raven (A06).
 
@@ -190,7 +195,7 @@ license-free, and a harder test than a photo.
 
 | phase | ends when |
 |---|---|
-| 0 oracle | 28 states, 28 specs, 92 effect renders, params and channel roles for 92, fonts, 11 textures — committed |
+| 0 oracle | 28 states, 28 specs, 77 effect renders, params and channel roles for every card, fonts, texture library — committed |
 | 1 shell | window, rail, three panels, exact backgrounds and radii; chrome diff passes with no content |
 | 2 stage | PNG/JPEG in, fit, zoom, pan, checkerboard, export unchanged; pass-through diff ≤ 2 |
 | 3 one effect | graph resolves, monochrome renders, sliders move it, preset applies |

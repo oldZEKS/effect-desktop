@@ -1,0 +1,518 @@
+{
+ "effect": "scatter",
+ "name": "Scatter",
+ "passes": [
+  "scatter.glsl"
+ ],
+ "params": [
+  {
+   "key": "shape",
+   "label": "Shape",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Circle",
+     "value": 0
+    },
+    {
+     "label": "Quad",
+     "value": 1
+    },
+    {
+     "label": "Star",
+     "value": 2
+    },
+    {
+     "label": "Crescent",
+     "value": 3
+    },
+    {
+     "label": "Mix",
+     "value": 4
+    },
+    {
+     "label": "Custom",
+     "value": 5
+    }
+   ],
+   "desc": "Mix picks a random built-in shape per sprite; Custom uses the sprite texture below",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "d_spriteTex",
+   "label": "Sprite Texture",
+   "kind": "texture",
+   "type": "int",
+   "channel": 2,
+   "textureDefault": "folder-icon-macos.png",
+   "desc": "PNG with alpha used when Shape is Custom",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "spriteSize",
+   "label": "Size",
+   "kind": "range",
+   "type": "float",
+   "min": 0.05,
+   "max": 10,
+   "step": 0.01,
+   "default": 0.52,
+   "desc": "base sprite radius as % of the image",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "minSize",
+   "label": "Min Size",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 0.01,
+   "default": 3,
+   "desc": "size multiplier on the darkest source pixels",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "maxSize",
+   "label": "Max Size",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 3,
+   "step": 0.01,
+   "default": 3,
+   "desc": "size multiplier on the brightest source pixels",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "widthVariance",
+   "label": "Width Variance",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 0.5,
+   "step": 0.01,
+   "default": 0,
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "rotVariance",
+   "label": "Rotation Variance",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "colorMode",
+   "label": "Color",
+   "kind": "select",
+   "type": "int",
+   "default": 2,
+   "options": [
+    {
+     "label": "Single",
+     "value": 0
+    },
+    {
+     "label": "Original",
+     "value": 1
+    },
+    {
+     "label": "Texture",
+     "value": 2
+    }
+   ],
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "spriteColor",
+   "label": "Sprite Color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    1,
+    1,
+    1
+   ],
+   "desc": "fill in Single mode; tints the custom sprite texture",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "shift",
+   "label": "Color variation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "per-sprite sample offset (Original/Texture) or tone variation (Single)",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "blendMode",
+   "label": "Mode",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Original",
+     "value": 0
+    },
+    {
+     "label": "Multiply",
+     "value": 1
+    },
+    {
+     "label": "Screen",
+     "value": 2
+    },
+    {
+     "label": "Overlay",
+     "value": 3
+    },
+    {
+     "label": "Soft light",
+     "value": 4
+    },
+    {
+     "label": "Hidden",
+     "value": 5
+    }
+   ],
+   "desc": "Original composites over the image; Hidden replaces it with the background color",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "bgColor",
+   "label": "Background Color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0,
+    0,
+    0
+   ],
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "coverage",
+   "label": "Threshold",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.7,
+   "desc": "threshold on the key-color match; closest hue/lightness fills first",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "keyColor",
+   "label": "Key Color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    1,
+    1,
+    1
+   ],
+   "desc": "color key for the selection mask — matched on hue (X) and lightness (Y)",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "density",
+   "label": "Density",
+   "kind": "range",
+   "type": "float",
+   "min": 2,
+   "max": 300,
+   "step": 1,
+   "default": 60,
+   "desc": "square grid cells across the shorter image side",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "gridAngle",
+   "label": "Grid Angle",
+   "kind": "range",
+   "type": "float",
+   "min": -90,
+   "max": 90,
+   "step": 1,
+   "default": 0,
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "spread",
+   "label": "Spread",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "desc": "random position jitter within the cell",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "seed",
+   "label": "Seed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 0,
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "maskEnabled",
+   "label": "Enable",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "invertMask",
+   "label": "Invert",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 1,
+   "default": 0,
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "maskXY",
+   "label": "Center",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": [
+    0.5,
+    0.5
+   ],
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "maskSize",
+   "label": "Size",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "radius of the circular mask",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "maskSoftness",
+   "label": "Softness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "desc": "sprites shrink toward the mask edge",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "shadowOpacity",
+   "label": "Opacity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "0 disables the shadow",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "shadowColor",
+   "label": "Shadow Color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0,
+    0,
+    0
+   ],
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "shadowAngle",
+   "label": "Angle",
+   "kind": "range",
+   "type": "float",
+   "min": -180,
+   "max": 180,
+   "step": 1,
+   "default": -45,
+   "desc": "direction the shadow is cast (0 = right, 90 = down)",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "shadowDistance",
+   "label": "Distance",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.15,
+   "desc": "offset as % of the image",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "shadowSpread",
+   "label": "Spread",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "desc": "grows the shadow shape before blurring",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "shadowBlur",
+   "label": "Blur",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.01,
+   "default": 0.3,
+   "desc": "softness as % of the image",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  },
+  {
+   "key": "shadowMode",
+   "label": "Draw per",
+   "kind": "select",
+   "type": "int",
+   "default": 0,
+   "options": [
+    {
+     "label": "Element",
+     "value": 0
+    },
+    {
+     "label": "Layer",
+     "value": 1
+    }
+   ],
+   "desc": "Per Sprite casts each shadow onto sprites below; Layer casts one shadow for the whole sprite layer",
+   "pass": "scatter.glsl",
+   "passes": [
+    "scatter.glsl"
+   ]
+  }
+ ]
+}

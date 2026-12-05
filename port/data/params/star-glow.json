@@ -1,0 +1,177 @@
+{
+ "effect": "star-glow",
+ "name": "Star glow",
+ "passes": [
+  "star-glow.glsl"
+ ],
+ "params": [
+  {
+   "key": "threshold",
+   "label": "threshold",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "star-glow.glsl",
+   "passes": [
+    "star-glow.glsl"
+   ]
+  },
+  {
+   "key": "knee",
+   "label": "knee",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0.05,
+   "pass": "star-glow.glsl",
+   "passes": [
+    "star-glow.glsl"
+   ]
+  },
+  {
+   "key": "intensity",
+   "label": "intensity",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 4,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "star-glow.glsl",
+   "passes": [
+    "star-glow.glsl"
+   ]
+  },
+  {
+   "key": "highlight_blend",
+   "label": "highlight boost",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0,
+   "pass": "star-glow.glsl",
+   "passes": [
+    "star-glow.glsl"
+   ]
+  },
+  {
+   "key": "streaks",
+   "label": "streaks",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 8,
+   "step": 1,
+   "default": 3,
+   "pass": "star-glow.glsl",
+   "passes": [
+    "star-glow.glsl"
+   ]
+  },
+  {
+   "key": "sample_count",
+   "label": "sample count",
+   "kind": "range",
+   "type": "float",
+   "min": 10,
+   "max": 60,
+   "step": 1,
+   "default": 30,
+   "pass": "star-glow.glsl",
+   "passes": [
+    "star-glow.glsl"
+   ]
+  },
+  {
+   "key": "step_px",
+   "label": "length",
+   "kind": "range",
+   "type": "float",
+   "min": 0.5,
+   "max": 200,
+   "step": 0.1,
+   "default": 80,
+   "pass": "star-glow.glsl",
+   "passes": [
+    "star-glow.glsl"
+   ]
+  },
+  {
+   "key": "alternate_length",
+   "label": "alternate",
+   "kind": "range",
+   "type": "float",
+   "min": 0.1,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "pass": "star-glow.glsl",
+   "passes": [
+    "star-glow.glsl"
+   ]
+  },
+  {
+   "key": "falloff",
+   "label": "falloff",
+   "kind": "range",
+   "type": "float",
+   "min": 0.1,
+   "max": 1.5,
+   "step": 0.01,
+   "default": 0.45,
+   "pass": "star-glow.glsl",
+   "passes": [
+    "star-glow.glsl"
+   ]
+  },
+  {
+   "key": "angle_deg",
+   "label": "angle deg",
+   "kind": "range",
+   "type": "float",
+   "min": -180,
+   "max": 180,
+   "step": 1,
+   "default": 0,
+   "pass": "star-glow.glsl",
+   "passes": [
+    "star-glow.glsl"
+   ]
+  },
+  {
+   "key": "gradient_amount",
+   "label": "Colorize",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 1,
+   "pass": "star-glow.glsl",
+   "passes": [
+    "star-glow.glsl"
+   ]
+  },
+  {
+   "key": "gradientShift",
+   "label": "Gradient shift",
+   "kind": "range",
+   "type": "float",
+   "min": -1,
+   "max": 1,
+   "default": 0,
+   "random": 0,
+   "pass": "star-glow.glsl",
+   "passes": [
+    "star-glow.glsl"
+   ]
+  }
+ ]
+}

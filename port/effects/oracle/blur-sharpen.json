@@ -1,0 +1,44 @@
+{
+ "id": "blur-sharpen",
+ "name": "Blur/sharp",
+ "category": "Blur",
+ "file": "blur-sharpen.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 1.603,
+ "p99": 27,
+ "max": 59,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "blurriness",
+   "value": -0.5,
+   "min": -5,
+   "max": 1
+  },
+  {
+   "label": "threshold",
+   "value": 0.75,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "ringing",
+   "value": 0.75,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": {
+  "label": "ringing",
+  "from": 0.2,
+  "to": 0.75
+ },
+ "identity": true,
+ "sha256": "bd4d4e0096a4e21c"
+}

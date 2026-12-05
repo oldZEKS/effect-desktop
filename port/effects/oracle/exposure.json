@@ -1,0 +1,44 @@
+{
+ "id": "exposure",
+ "name": "Exposure",
+ "category": "Adjust",
+ "file": "exposure.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 67.7645,
+ "p99": 137,
+ "max": 139,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "exposure",
+   "value": 2.5,
+   "min": -5,
+   "max": 5
+  },
+  {
+   "label": "gamma",
+   "value": 2.2,
+   "min": 0.5,
+   "max": 10
+  },
+  {
+   "label": "gamut mapping",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": {
+  "label": "exposure",
+  "from": 0,
+  "to": 2.5
+ },
+ "identity": false,
+ "sha256": "d167449f3deb744e"
+}

@@ -1,0 +1,26 @@
+{
+ "effect": "film-vintage",
+ "name": "Vintage Film",
+ "passes": [
+  "film-vintage.glsl"
+ ],
+ "params": [
+  {
+   "key": "amounts",
+   "label": "Amount",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": [
+    1,
+    1
+   ],
+   "pass": "film-vintage.glsl",
+   "passes": [
+    "film-vintage.glsl"
+   ]
+  }
+ ]
+}

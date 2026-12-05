@@ -1,0 +1,111 @@
+{
+ "effect": "transform",
+ "name": "Transform",
+ "passes": [
+  "transform-v2.glsl"
+ ],
+ "params": [
+  {
+   "key": "centerI",
+   "label": "input center",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1,
+   "max": 1,
+   "desc": "input center",
+   "pass": "transform-v2.glsl",
+   "passes": [
+    "transform-v2.glsl"
+   ]
+  },
+  {
+   "key": "centerO",
+   "label": "output center",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -1,
+   "max": 1,
+   "desc": "output center",
+   "pass": "transform-v2.glsl",
+   "passes": [
+    "transform-v2.glsl"
+   ]
+  },
+  {
+   "key": "scale",
+   "label": "scale amount",
+   "kind": "range",
+   "type": "float",
+   "min": -3,
+   "max": 3,
+   "default": 0.39,
+   "desc": "scale (logarithmic)",
+   "pass": "transform-v2.glsl",
+   "passes": [
+    "transform-v2.glsl"
+   ]
+  },
+  {
+   "key": "rot",
+   "label": "rotation",
+   "kind": "scalar",
+   "type": "float",
+   "max": 360,
+   "step": 1,
+   "desc": "output rotation",
+   "pass": "transform-v2.glsl",
+   "passes": [
+    "transform-v2.glsl"
+   ]
+  },
+  {
+   "key": "axes",
+   "label": "symmetry axes",
+   "kind": "scalar",
+   "type": "float",
+   "max": 16,
+   "step": 1,
+   "default": 5,
+   "desc": "mirror axes",
+   "pass": "transform-v2.glsl",
+   "passes": [
+    "transform-v2.glsl"
+   ]
+  },
+  {
+   "key": "angle",
+   "label": "axis angle",
+   "kind": "scalar",
+   "type": "float",
+   "max": 360,
+   "step": 1,
+   "desc": "axis angle",
+   "pass": "transform-v2.glsl",
+   "passes": [
+    "transform-v2.glsl"
+   ]
+  },
+  {
+   "key": "bg",
+   "label": "background color",
+   "kind": "color",
+   "type": "vec3",
+   "desc": "background color",
+   "pass": "transform-v2.glsl",
+   "passes": [
+    "transform-v2.glsl"
+   ]
+  },
+  {
+   "key": "bgOpacity",
+   "label": "background opacity",
+   "kind": "scalar",
+   "type": "float",
+   "desc": "background color opacity",
+   "pass": "transform-v2.glsl",
+   "passes": [
+    "transform-v2.glsl"
+   ]
+  }
+ ]
+}

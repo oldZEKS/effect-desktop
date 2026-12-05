@@ -1,0 +1,38 @@
+{
+ "effect": "gradient-map",
+ "name": "Gradient map",
+ "passes": [
+  "gradient-map.glsl"
+ ],
+ "params": [
+  {
+   "key": "gradientShift",
+   "label": "Gradient shift",
+   "kind": "range",
+   "type": "float",
+   "min": -1,
+   "max": 1,
+   "default": 0,
+   "random": 0,
+   "pass": "gradient-map.glsl",
+   "passes": [
+    "gradient-map.glsl"
+   ]
+  },
+  {
+   "key": "gradientRepeat",
+   "label": "Gradient repeat",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 8,
+   "step": 1,
+   "default": 1,
+   "random": 0,
+   "pass": "gradient-map.glsl",
+   "passes": [
+    "gradient-map.glsl"
+   ]
+  }
+ ]
+}

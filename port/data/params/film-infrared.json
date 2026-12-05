@@ -1,0 +1,26 @@
+{
+ "effect": "film-infrared",
+ "name": "Infrared Film",
+ "passes": [
+  "film-infrared.glsl"
+ ],
+ "params": [
+  {
+   "key": "amounts",
+   "label": "Amount",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": [
+    1,
+    1
+   ],
+   "pass": "film-infrared.glsl",
+   "passes": [
+    "film-infrared.glsl"
+   ]
+  }
+ ]
+}

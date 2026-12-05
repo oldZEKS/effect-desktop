@@ -1,0 +1,44 @@
+{
+ "id": "hue-curves",
+ "name": "Hue curves",
+ "category": "Adjust",
+ "file": "hue-curves.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 0.0002,
+ "p99": 0,
+ "max": 1,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "Hue softness",
+   "value": 0.19,
+   "min": 0,
+   "max": 0.25
+  },
+  {
+   "label": "Luma softness",
+   "value": 0.26,
+   "min": 0,
+   "max": 0.35
+  },
+  {
+   "label": "Amount",
+   "value": 0.75,
+   "min": 0,
+   "max": 1
+  }
+ ],
+ "adjusted": {
+  "label": "Amount",
+  "from": 1,
+  "to": 0.75
+ },
+ "identity": true,
+ "sha256": "d5c3ddf8a0f3cd1e"
+}

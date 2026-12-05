@@ -19,7 +19,7 @@
   },
   "bevel-4": {
    "0": "source",
-   "5": "texture:unknown",
+   "5": "texture:emboss-atlas.png",
    "7": "original"
   },
   "blob-tracker-1": {
@@ -211,7 +211,7 @@
    "0": "source",
    "2": "feedback",
    "3": "texture",
-   "5": "texture:paper"
+   "5": "texture:color-bleed-map.png"
   },
   "jpeg-glitch": {
    "0": "source",
@@ -275,8 +275,8 @@
   },
   "paper-scan": {
    "0": "source",
-   "5": "texture:paper",
-   "6": "texture:paper2"
+   "5": "texture:black-paper-texture.jpg",
+   "6": "texture:white-paper-texture.jpg"
   },
   "paper-texture-1": {},
   "paper-texture-2": {
@@ -368,7 +368,7 @@
   },
   "reeded-glass": {
    "0": "source",
-   "5": "texture:imperfections"
+   "5": "texture:imperfections-scratches.jpg"
   },
   "rgb-gain-gamma": {
    "0": "source"
@@ -387,7 +387,7 @@
   },
   "risograph": {
    "0": "source",
-   "2": "texture:unknown"
+   "2": "texture:riso-pattern.webp"
   },
   "scatter": {
    "0": "source",
@@ -472,13 +472,10 @@
   }
  },
  "needs": [
-  "texture:unknown - risograph, bevel-4: the filename is not in the annotation, read the body and pick from port/textures",
+  "atlas:msdf - ascii, blob-tracker-2: rasterize the glyph set into an MSDF atlas",
   "atlas:glyph-mask - text: rasterize the string parameter into an R8 mask atlas",
-  "atlas:msdf - ascii, blob-tracker-2: generated from the glyph set",
-  "atlas:emboss - emboss: generated height/shade atlas",
-  "lut:quant-table - jpeg-glitch: static JPEG quant table as a 1D RGBA texture",
+  "lut:quant-table - jpeg-glitch: the static JPEG quantisation table as a 1D RGBA texture",
   "gradient - gradient-map, star-glow: rasterize the gradient parameters into a 256x1 LUT",
-  "ramp - layer-mix-curve: rasterize the ramp parameters into 256x1 LUTs",
-  "filmcurve - film-*: the 31 .bin curves in port/data/film, uploaded as 1D LUTs"
+  "ramp - layer-mix-curve: rasterize the ramp parameters into 256x1 LUTs"
  ]
 }

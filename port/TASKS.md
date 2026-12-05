@@ -13,13 +13,12 @@ machine that holds the browser mirror; they land as commits and are then inputs.
 |---|---|---|---|
 | A01 | state capture harness + 28 goldens | — | oracle |
 | A02 | element spec tree per state | A01 | oracle |
-| A03 | parameter metadata for 956 uniforms | A01 | oracle |
-| A04 | effect oracle renders, 92 effects | A01 | oracle |
+| A03 | parameter metadata from uniform annotations | A01 | oracle |
+| A04 | effect oracle renders, 77 card effects | A01 | oracle |
 | A05 | synthetic test input | — | oracle |
 | A06 | fonts to TTF + licence note | — | oracle |
-| A07 | texture library (11 files, 22 MB) | — | oracle |
-| A08 | purge vendor shader bodies from git history | — | oracle |
-| T01 | `c/` scaffold, Raven pinned, builds | A08 | 1 |
+| A07 | texture library + channel bindings | — | oracle |
+| T01 | `c/` scaffold, Raven pinned, builds | A06 | 1 |
 | T02 | headless CLI (`--render`, `--shot`, `--selftest`) | T01 | 1 |
 | T03 | theme from tokens (303 roles, type stack) | T01, A06 | 1 |
 | T04 | chrome skeleton: rail, selector, layers, stage, controls | T03 | 1 |
@@ -47,7 +46,7 @@ machine that holds the browser mirror; they land as commits and are then inputs.
 | T26 | feedback channel | T23 | 4 |
 | T27 | texture library + `ui=texture` | T26 | 4 |
 | T28 | film curves + LUT effects | T27 | 4 |
-| T29 | effects gate: 92/92 at 1× and 4×, ≤ 1/255 | T21–T28 | 4 |
+| T29 | effects gate: 77 cards + 15 archived passes, ≤ 1/255 | T21–T28 | 4 |
 | T30 | preset feed: 134 apply, covers, tags, sections | T18, T06 | 5 |
 | T31 | preset save, rename, delete, favourites | T30 | 5 |
 | T32 | WebP + batch export | T14 | 6 |
@@ -64,12 +63,17 @@ machine that holds the browser mirror; they land as commits and are then inputs.
 
 ## oracles (author)
 
-**A01 — capture harness.** `mirror/capture-ui.js`, driven by Playwright against
-`http://127.0.0.1:8123`. A state list of `{id, setup, waitFor}`; setup scripts
-click real controls only. Determinism: fixed viewport 1920×855, dpr 1, a fixed
-input image loaded through the file input, `prefers-reduced-motion`,
-`document.fonts.ready`, animations finished, caret hidden, cursor moved off the
-window. Output `port/ui/golden/<id>.png`.
+**A01 — capture harness.** `mirror/capture-ui.js`, driven by a zero-dependency
+CDP client (`mirror/cdp.js`) against `http://127.0.0.1:8123`. Chrome 158
+headless, Node 22, no Playwright. A state list of `{id, setup, waitFor}`; setup
+scripts click real controls only. Determinism: viewport 1920×855, dpr 1,
+`--force-color-profile=srgb`, `--disable-lcd-text`,
+`--use-angle=swiftshader --enable-unsafe-swiftshader`, a fixed input image
+loaded through the file input, `prefers-reduced-motion`, `document.fonts.ready`,
+animations and transitions and caret off via injected CSS, every image
+`loading=eager` and `await img.decode()` before the frame is read. Output
+`port/ui/golden/<id>.png` and `port/ui/states.json`. Re-run a state twice with
+`node mirror/capture-ui.js --twice S03`; the frames must be byte-identical.
 
 States: `S01` empty editor · `S02` image loaded, explore · `S03` effects tab ·
 `S04` search "grain" · `S05` favourites empty · `S06` my presets · `S07` what's
@@ -92,9 +96,11 @@ preset applied, controls open.
 ```
 
 Only nodes with non-zero area. `p` is the parent index. `txt` only where the
-node has direct text. Colours as computed (may be `oklch()`/`lab()`), numbers
-rounded to 0.5 px. Self-check: every child box inside its parent, no negative
-sizes, node count stable across two runs.
+node has direct text. `ov` is the computed `overflow` pair, so the validator
+knows which boxes clip. Colours as computed (may be `oklch()`/`lab()`), numbers
+rounded to 0.5 px. `mirror/check-specs.js` enforces: every child box inside its
+parent unless the parent clips or scrolls, no negative sizes, node count stable
+across two runs.
 
 **A03 — parameter metadata.** Two sources that must agree. First, the uniform
 annotations on the decrypted shaders:
@@ -106,48 +112,90 @@ uniform int d_texture; // ui=texture, label=Texture, channel=2, default=paint-c
 ```
 
 `mirror/params.js` reads all 135 pass files, merges by effect, and writes
-`port/data/params/<effect>.json`:
+`port/data/params/<effect>.json`, one file per card plus `_archived/` for the
+15 archived effects:
 
 ```json
-{"effect":"monochrome","params":[
+{"effect":"monochrome","name":"Monochrome","passes":["monochrome.glsl"],"params":[
   {"key":"amount","label":"Amount","kind":"range","min":0,"max":1,"step":0.01,"default":1}]}
 ```
 
-Second, the check: for 10 effects, open the effect in the running mirror and
-compare label, range, step and current value against the file. Then classify
-every channel per effect into `port/data/channels.json`:
+The card id does not always name its pass. Vignette's card is `vignette` but it
+loads `vignette-v2.glsl`; Dither loads `dither-v3.glsl`. Resolution order:
+exact non-archived pass named after the card, else the highest `id-v<N>`, else
+the numeric chain `id-1 … id-N`, else the archived pass. Multi-pass effects
+carry every pass in `passes`, and a param that appears in two passes is listed
+once with `passes` naming both.
+
+Not rows: GIPS built-ins (`i[A-Z]…`), data uniforms (`d_curve`, `d_texture`
+without `ui=texture`), and anything annotated `hidden` — those are recorded with
+`hidden: true` because the render still has to set them. Options are
+pipe-separated in the annotation (`options=[Inner:0|Outer:1|Both:2]`), not
+comma-separated.
+
+Second, the check: `node mirror/params.js --check all` opens every card in the
+running mirror, expands the collapsed groups, and compares label, min, max,
+step and default against the file. Rows that share a label (`Size`, `Opacity`)
+are matched to the closest unused candidate by range. Result: 761 visible rows
+across 77 cards, all agreeing. Then classify every channel per effect into
+`port/data/channels.json`:
 
 ```json
 {"id":"ink-bleed","channels":{"0":"source","2":"feedback"}}
 ```
 
-Roles: `source`, `texture` (a `ui=texture` parameter picks one of the 11
-library files), `feedback` (previous frame), `curve` (LUT built from the curve
-params), `duplicate`. Assert: 92 files, ≥ 900 params, every uniform in
-`shaders.json` covered, every `ui=texture` param lists options that exist in the
-library.
+Roles: `source`, `texture` (a `ui=texture` parameter picks one of the library
+files), `feedback` (previous frame), `curve` (LUT built from the curve params),
+`duplicate`. Every pass in `port/shaders/` is reachable from a card or an
+archived effect; `mirror/params.js` fails the coverage line otherwise.
 
-**A04 — effect oracle.** With `A05` as input, render each effect at its
-defaults and at three fixed settings, 1024², into
-`port/effects/oracle/<id>-d.png`, `-a.png`, `-b.png`, `-c.png`, plus
-`port/effects/oracle/<id>.json` with the settings used. 92 × 4 images.
+**A04 — effect oracle.** `mirror/oracle-effects.js` renders each card through
+the app's own exporter: load `port/input/chart.png`, click the card, skip the
+save-preset prompt, click `#export-button`, capture the last decodable blob at
+source size (the exporter also emits a thumbnail and the source), decode it in
+the page, and diff against the input. Output `port/effects/oracle/<id>.png` and
+`<id>.json` with every slider state.
 
-**A05 — test input.** `port/effects/input.png` and `input-4k.png`: a colour
-chart (24 patches), luma ramp, chroma ramps, a zone plate, a fine checkerboard,
-and a fractal scene tinted to skin, sky and foliage. Deterministic.
+At defaults an effect may be a no-op (Curves' default is a straight line). The
+harness then moves one real parameter to 60% of its range and exports again,
+recording `adjusted: {label, from, to}`; if no move changes the picture it
+records `identity: true` with the reason. 77 cards, 76 rendered; `blob-tracker`
+exceeds the 60 s evaluate budget and is retried with
+`--only blob-tracker`. `mirror/check-oracle.js` verifies every manifest entry
+against its PNG by sha256 and re-diffs the recorded mean/p99.
 
-**A06 — fonts.** Convert `public/fonts/Baikal.woff2` and `CommitMono.woff2` to
-TTF in `assets/fonts/`, note the licence of each in `assets/fonts/README.md`.
+The 15 archived effects have no card and cannot go through the exporter. They
+need the direct runner: a WebGL2 page that loads `port/shaders/*.glsl` with the
+same prelude the port will use, binds the channels from `channels.json`, and
+renders at 1024². That runner is also the per-pass truth for all 135 passes,
+card or not.
 
-**A07 — textures.** Copy the library at
-`public/effects/users/effect-app/textures` (11 files, 22 MB) into
-`port/textures/`, write `port/textures/manifest.json` with path, size, hash and
-the option name each file answers to, and assert that every option named by a
-`ui=texture` parameter resolves to a file.
+**A05 — test input.** `port/input/` holds the fixed inputs. `chart.png` is
+1024² — a colour chart, luma and chroma ramps, a zone plate for aliasing, a fine
+checkerboard, and a fractal scene tinted to skin, sky and foliage. `chart.json`
+records the patch geometry. `portrait.png` is 768×1152 for fit/rotate states.
+`test.mp4` is 640×360, 30 fps, 2 s for the timeline. `mirror/make-chart.py`
+writes the chart with a pure-Python PNG encoder, so it is byte-reproducible with
+no image library.
 
-**A08 — history.** `git filter-branch` over `port/shaders`, expire reflog, gc,
-force push. Check: `git log --all --name-only | Select-String port/shaders`
-returns nothing.
+**A06 — fonts.** `tools/fonts.py` unwraps `public/fonts/Baikal.woff2` and
+`CommitMono.woff2` into `assets/fonts/*.ttf`, byte-stable, with a glyph check on
+the UI working set. Licence recorded in `assets/fonts/README.md`: Commit Mono is
+OFL 1.1; Baikal carries no embedded licence and is a newglyph commercial face,
+kept as an application asset.
+
+**A07 — textures.** `mirror/build-textures.js` copies the library, the 18 Film
+Grain stocks and the crawled uploads into `port/textures/`, resolves the
+placeholder channel roles in `port/data/channels.json` to real filenames, and
+writes `port/textures/index.json` with name, file, bytes, sha256 and pixel size.
+Missing files are a hard error. `port/textures/README.md` documents the naming,
+the five library files that were absent from the mirror and fetched from the
+live site, and the 13 upload textures the crawl never reached.
+
+**A08 — retired.** The earlier plan was to purge the vendor shader bodies from
+history. The decision changed: `port/shaders/` is committed and is the authority
+for the port. The generator that derives `c/shaders/ported/` from it, and the
+`--check` that fails on drift, are T21.
 
 ## phase 1 — shell
 

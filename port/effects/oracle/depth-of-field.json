@@ -1,0 +1,98 @@
+{
+ "id": "depth-of-field",
+ "name": "Depth of field",
+ "category": "Blur",
+ "file": "depth-of-field.png",
+ "w": 1024,
+ "h": 1024,
+ "mean": 2.0399,
+ "p99": 68,
+ "max": 162,
+ "params": [
+  {
+   "label": "Opacity",
+   "value": 100,
+   "min": 0,
+   "max": 100
+  },
+  {
+   "label": "radius",
+   "value": 3,
+   "min": 0.01,
+   "max": 4
+  },
+  {
+   "label": "aspect stretch",
+   "value": 3.75,
+   "min": 0,
+   "max": 5
+  },
+  {
+   "label": "mask rotation",
+   "value": 0,
+   "min": -180,
+   "max": 180
+  },
+  {
+   "label": "falloff",
+   "value": 2,
+   "min": 0.5,
+   "max": 6
+  },
+  {
+   "label": "blur strength",
+   "value": 0.01,
+   "min": 0,
+   "max": 0.1
+  },
+  {
+   "label": "samples",
+   "value": 150,
+   "min": 10,
+   "max": 1000
+  },
+  {
+   "label": "blades",
+   "value": 6,
+   "min": 3,
+   "max": 10
+  },
+  {
+   "label": "blade roundness",
+   "value": 0,
+   "min": 0,
+   "max": 1
+  },
+  {
+   "label": "aperture rotation",
+   "value": 0,
+   "min": -180,
+   "max": 180
+  },
+  {
+   "label": "aperture feather",
+   "value": 0,
+   "min": 0,
+   "max": 0.9
+  },
+  {
+   "label": "anamorphic stretch",
+   "value": 1,
+   "min": 1,
+   "max": 3
+  },
+  {
+   "label": "catadioptric",
+   "value": 0,
+   "min": 0,
+   "max": 0.7
+  }
+ ],
+ "adjusted": {
+  "label": "aspect stretch",
+  "from": 0,
+  "to": 3.75
+ },
+ "identity": false,
+ "sha256": "1e6fde94540851f4"
+}

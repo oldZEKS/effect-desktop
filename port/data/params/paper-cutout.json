@@ -1,0 +1,261 @@
+{
+ "effect": "paper-cutout",
+ "name": "Paper cutout",
+ "passes": [
+  "paper-cutout.glsl"
+ ],
+ "params": [
+  {
+   "key": "columns",
+   "label": "Columns",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 16,
+   "step": 1,
+   "default": 4,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "rows",
+   "label": "Rows",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 16,
+   "step": 1,
+   "default": 4,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "missing",
+   "label": "Missing pieces",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 0,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "global_seed",
+   "label": "Seed",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 100,
+   "step": 1,
+   "default": 0,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "rotation",
+   "label": "Rotation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 180,
+   "step": 0.1,
+   "default": 4,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "size_var",
+   "label": "Size variation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "width_var",
+   "label": "Width variation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "height_var",
+   "label": "Height variation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 2,
+   "step": 0.01,
+   "default": 0,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "uv_shift",
+   "label": "UV shift",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.15,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "color_var",
+   "label": "Color variation",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.3,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "tear_size",
+   "label": "Tear size",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.65,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "chunk_size",
+   "label": "Chunk size",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.7,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "roughness",
+   "label": "Roughness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 5,
+   "step": 0.01,
+   "default": 0.7,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "edge_width",
+   "label": "White edge",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.25,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "unevenness",
+   "label": "Unevenness",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "shadow",
+   "label": "Shadow",
+   "kind": "range",
+   "type": "float",
+   "min": 0,
+   "max": 1,
+   "step": 0.01,
+   "default": 0.5,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "bg_image",
+   "label": "Background image",
+   "kind": "scalar",
+   "type": "float",
+   "default": 1,
+   "random": 0,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  },
+  {
+   "key": "bg_color",
+   "label": "Background color",
+   "kind": "color",
+   "type": "vec3",
+   "default": [
+    0,
+    0,
+    0
+   ],
+   "random": 0,
+   "pass": "paper-cutout.glsl",
+   "passes": [
+    "paper-cutout.glsl"
+   ]
+  }
+ ]
+}

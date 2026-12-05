@@ -1,0 +1,73 @@
+{
+ "effect": "swirl",
+ "name": "Swirl",
+ "passes": [
+  "swirl-v2.glsl"
+ ],
+ "params": [
+  {
+   "key": "strength",
+   "label": "strength",
+   "kind": "range",
+   "type": "float",
+   "min": -5,
+   "max": 5,
+   "step": 0.01,
+   "default": 0.66,
+   "desc": "linear strength",
+   "pass": "swirl-v2.glsl",
+   "passes": [
+    "swirl-v2.glsl"
+   ]
+  },
+  {
+   "key": "frequency",
+   "label": "frequency",
+   "kind": "range",
+   "type": "float",
+   "min": 1,
+   "max": 100,
+   "step": 0.1,
+   "default": 41.4,
+   "pass": "swirl-v2.glsl",
+   "passes": [
+    "swirl-v2.glsl"
+   ]
+  },
+  {
+   "key": "amplitude",
+   "label": "amplitude",
+   "kind": "scalar",
+   "type": "float",
+   "max": 1.5,
+   "pass": "swirl-v2.glsl",
+   "passes": [
+    "swirl-v2.glsl"
+   ]
+  },
+  {
+   "key": "phase",
+   "label": "phase",
+   "kind": "scalar",
+   "type": "float",
+   "max": 360,
+   "step": 1,
+   "pass": "swirl-v2.glsl",
+   "passes": [
+    "swirl-v2.glsl"
+   ]
+  },
+  {
+   "key": "center",
+   "label": "center",
+   "kind": "scalar",
+   "type": "vec2",
+   "min": -2,
+   "max": 2,
+   "pass": "swirl-v2.glsl",
+   "passes": [
+    "swirl-v2.glsl"
+   ]
+  }
+ ]
+}
