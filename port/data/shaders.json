@@ -1,0 +1,8785 @@
+[
+ {
+  "filename": "color-balance",
+  "effects": [
+   "Color balance"
+  ],
+  "effectIds": [
+   "color-balance"
+  ],
+  "category": "Adjust",
+  "archived": false,
+  "shader": "shaders/color-balance.glsl",
+  "gipsVersion": 1,
+  "lines": 32,
+  "bytes": 900,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "red"
+   },
+   {
+    "type": "float",
+    "name": "green"
+   },
+   {
+    "type": "float",
+    "name": "blue"
+   },
+   {
+    "type": "float",
+    "name": "keep_luma"
+   },
+   {
+    "type": "float",
+    "name": "gamma"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "color-grading",
+  "effects": [
+   "Color grading"
+  ],
+  "effectIds": [
+   "color-grading"
+  ],
+  "category": "Adjust",
+  "archived": false,
+  "shader": "shaders/color-grading.glsl",
+  "gipsVersion": null,
+  "lines": 217,
+  "bytes": 7716,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "tint_global"
+   },
+   {
+    "type": "float",
+    "name": "exp_global"
+   },
+   {
+    "type": "float",
+    "name": "sat_global"
+   },
+   {
+    "type": "vec2",
+    "name": "tint_black"
+   },
+   {
+    "type": "float",
+    "name": "exp_black"
+   },
+   {
+    "type": "float",
+    "name": "sat_black"
+   },
+   {
+    "type": "vec2",
+    "name": "tint_shadow"
+   },
+   {
+    "type": "float",
+    "name": "exp_shadow"
+   },
+   {
+    "type": "float",
+    "name": "sat_shadow"
+   },
+   {
+    "type": "vec2",
+    "name": "tint_light"
+   },
+   {
+    "type": "float",
+    "name": "exp_light"
+   },
+   {
+    "type": "float",
+    "name": "sat_light"
+   },
+   {
+    "type": "vec2",
+    "name": "tint_highlight"
+   },
+   {
+    "type": "float",
+    "name": "exp_highlight"
+   },
+   {
+    "type": "float",
+    "name": "sat_highlight"
+   },
+   {
+    "type": "vec2",
+    "name": "tint_spec"
+   },
+   {
+    "type": "float",
+    "name": "exp_spec"
+   },
+   {
+    "type": "float",
+    "name": "sat_spec"
+   },
+   {
+    "type": "float",
+    "name": "pivot_black"
+   },
+   {
+    "type": "float",
+    "name": "pivot_mid"
+   },
+   {
+    "type": "float",
+    "name": "pivot_high"
+   },
+   {
+    "type": "float",
+    "name": "pivot_spec"
+   },
+   {
+    "type": "float",
+    "name": "falloff"
+   },
+   {
+    "type": "float",
+    "name": "tint_scale"
+   },
+   {
+    "type": "float",
+    "name": "show_zones"
+   },
+   {
+    "type": "float",
+    "name": "strength"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "color-matrix",
+  "effects": [
+   "Color matrix"
+  ],
+  "effectIds": [
+   "color-matrix"
+  ],
+  "category": "Adjust",
+  "archived": false,
+  "shader": "shaders/color-matrix.glsl",
+  "gipsVersion": 1,
+  "lines": 24,
+  "bytes": 900,
+  "uniforms": [
+   {
+    "type": "vec3",
+    "name": "mixR"
+   },
+   {
+    "type": "vec3",
+    "name": "mixG"
+   },
+   {
+    "type": "vec3",
+    "name": "mixB"
+   },
+   {
+    "type": "vec3",
+    "name": "offset"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "color-temperature",
+  "effects": [
+   "Color temperature"
+  ],
+  "effectIds": [
+   "color-temperature"
+  ],
+  "category": "Adjust",
+  "archived": false,
+  "shader": "shaders/color-temperature.glsl",
+  "gipsVersion": 1,
+  "lines": 65,
+  "bytes": 2180,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "shadow_temperature"
+   },
+   {
+    "type": "float",
+    "name": "highlight_temperature"
+   },
+   {
+    "type": "float",
+    "name": "gamma"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "contrast",
+  "effects": [
+   "Contrast"
+  ],
+  "effectIds": [
+   "contrast"
+  ],
+  "category": "Adjust",
+  "archived": false,
+  "shader": "shaders/contrast.glsl",
+  "gipsVersion": 1,
+  "lines": 43,
+  "bytes": 1359,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "contrast_strength"
+   },
+   {
+    "type": "float",
+    "name": "pivot_point"
+   },
+   {
+    "type": "float",
+    "name": "output_mapping"
+   },
+   {
+    "type": "float",
+    "name": "gamma"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "curves",
+  "effects": [
+   "Curves"
+  ],
+  "effectIds": [
+   "curves"
+  ],
+  "category": "Adjust",
+  "archived": false,
+  "shader": "shaders/curves.glsl",
+  "gipsVersion": null,
+  "lines": 92,
+  "bytes": 2479,
+  "uniforms": [
+   {
+    "type": "int",
+    "name": "curve_apply_mode"
+   },
+   {
+    "type": "float",
+    "name": "d_curve"
+   },
+   {
+    "type": "float",
+    "name": "d_curve_r"
+   },
+   {
+    "type": "float",
+    "name": "d_curve_g"
+   },
+   {
+    "type": "float",
+    "name": "d_curve_b"
+   }
+  ],
+  "channels": [
+   0,
+   5
+  ]
+ },
+ {
+  "filename": "exposure",
+  "effects": [
+   "Exposure"
+  ],
+  "effectIds": [
+   "exposure"
+  ],
+  "category": "Adjust",
+  "archived": false,
+  "shader": "shaders/exposure.glsl",
+  "gipsVersion": 1,
+  "lines": 54,
+  "bytes": 1400,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "exposure"
+   },
+   {
+    "type": "float",
+    "name": "gamma"
+   },
+   {
+    "type": "float",
+    "name": "gamut_mapping"
+   },
+   {
+    "type": "float",
+    "name": "reinhard"
+   },
+   {
+    "type": "float",
+    "name": "show_clipping"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "hue-curves",
+  "effects": [
+   "Hue curves"
+  ],
+  "effectIds": [
+   "hue-curves"
+  ],
+  "category": "Adjust",
+  "archived": false,
+  "shader": "shaders/hue-curves.glsl",
+  "gipsVersion": null,
+  "lines": 227,
+  "bytes": 7090,
+  "uniforms": [
+   {
+    "type": "int",
+    "name": "curve_model"
+   },
+   {
+    "type": "float",
+    "name": "d_hue_hue"
+   },
+   {
+    "type": "float",
+    "name": "d_hue_sat"
+   },
+   {
+    "type": "float",
+    "name": "d_hue_lum"
+   },
+   {
+    "type": "float",
+    "name": "hue_softness"
+   },
+   {
+    "type": "float",
+    "name": "luma_softness"
+   },
+   {
+    "type": "float",
+    "name": "amount"
+   }
+  ],
+  "channels": [
+   0,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "filename": "hue-saturation",
+  "effects": [
+   "Hue/saturation"
+  ],
+  "effectIds": [
+   "hue-saturation"
+  ],
+  "category": "Adjust",
+  "archived": false,
+  "shader": "shaders/hue-saturation.glsl",
+  "gipsVersion": 1,
+  "lines": 34,
+  "bytes": 992,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "hue_rotation"
+   },
+   {
+    "type": "float",
+    "name": "saturation"
+   },
+   {
+    "type": "float",
+    "name": "invert_colors"
+   },
+   {
+    "type": "float",
+    "name": "preserve_lightness"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "levels",
+  "effects": [
+   "Levels"
+  ],
+  "effectIds": [
+   "levels"
+  ],
+  "category": "Adjust",
+  "archived": false,
+  "shader": "shaders/levels.glsl",
+  "gipsVersion": 1,
+  "lines": 36,
+  "bytes": 1160,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "input_levels"
+   },
+   {
+    "type": "float",
+    "name": "midpoint"
+   },
+   {
+    "type": "vec2",
+    "name": "output_levels"
+   },
+   {
+    "type": "float",
+    "name": "affect_luma_only"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "rgb-gain-gamma",
+  "effects": [
+   "RGB Gain"
+  ],
+  "effectIds": [
+   "rgb-gain-gamma"
+  ],
+  "category": "Adjust",
+  "archived": false,
+  "shader": "shaders/rgb-gain-gamma.glsl",
+  "gipsVersion": 1,
+  "lines": 25,
+  "bytes": 747,
+  "uniforms": [
+   {
+    "type": "vec3",
+    "name": "midpoint"
+   },
+   {
+    "type": "vec3",
+    "name": "gain"
+   },
+   {
+    "type": "vec3",
+    "name": "gamma"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "blur-sharpen",
+  "effects": [
+   "Blur/sharp"
+  ],
+  "effectIds": [
+   "blur-sharpen"
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/blur-sharpen.glsl",
+  "gipsVersion": 1,
+  "lines": 137,
+  "bytes": 2926,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "blurriness"
+   },
+   {
+    "type": "float",
+    "name": "threshold"
+   },
+   {
+    "type": "float",
+    "name": "ringing"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "camera-shake",
+  "effects": [
+   "Camera shake"
+  ],
+  "effectIds": [
+   "camera-shake"
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/camera-shake.glsl",
+  "gipsVersion": null,
+  "lines": 322,
+  "bytes": 8114,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "motion_scale"
+   },
+   {
+    "type": "float",
+    "name": "speed_scale"
+   },
+   {
+    "type": "float",
+    "name": "motion_blur"
+   },
+   {
+    "type": "float",
+    "name": "pan_amplitude"
+   },
+   {
+    "type": "float",
+    "name": "tilt_amplitude"
+   },
+   {
+    "type": "float",
+    "name": "rotation_amplitude"
+   },
+   {
+    "type": "float",
+    "name": "ptr_speed"
+   },
+   {
+    "type": "float",
+    "name": "zoom_amplitude"
+   },
+   {
+    "type": "float",
+    "name": "zoom_speed"
+   },
+   {
+    "type": "float",
+    "name": "phase"
+   },
+   {
+    "type": "float",
+    "name": "randomness_scale"
+   },
+   {
+    "type": "float",
+    "name": "randomness_speed"
+   },
+   {
+    "type": "float",
+    "name": "pause_length"
+   },
+   {
+    "type": "float",
+    "name": "pause_interval"
+   },
+   {
+    "type": "float",
+    "name": "pause_randomness"
+   },
+   {
+    "type": "float",
+    "name": "random_seed"
+   },
+   {
+    "type": "float",
+    "name": "iTimelineTime"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "circular-blur-1",
+  "effects": [
+   "Circular blur"
+  ],
+  "effectIds": [
+   [
+    "circular-blur-1",
+    "circular-blur-2",
+    "circular-blur-3",
+    "circular-blur-4"
+   ]
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/circular-blur-1.glsl",
+  "gipsVersion": 1,
+  "lines": 134,
+  "bytes": 2302,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "float",
+    "name": "N"
+   },
+   {
+    "type": "float",
+    "name": "passes"
+   },
+   {
+    "type": "float",
+    "name": "decay"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "circular-blur-2",
+  "effects": [
+   "Circular blur"
+  ],
+  "effectIds": [
+   [
+    "circular-blur-1",
+    "circular-blur-2",
+    "circular-blur-3",
+    "circular-blur-4"
+   ]
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/circular-blur-2.glsl",
+  "gipsVersion": 1,
+  "lines": 134,
+  "bytes": 2342,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "float",
+    "name": "N"
+   },
+   {
+    "type": "float",
+    "name": "passes"
+   },
+   {
+    "type": "float",
+    "name": "decay"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "circular-blur-3",
+  "effects": [
+   "Circular blur"
+  ],
+  "effectIds": [
+   [
+    "circular-blur-1",
+    "circular-blur-2",
+    "circular-blur-3",
+    "circular-blur-4"
+   ]
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/circular-blur-3.glsl",
+  "gipsVersion": 1,
+  "lines": 134,
+  "bytes": 2350,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "float",
+    "name": "N"
+   },
+   {
+    "type": "float",
+    "name": "passes"
+   },
+   {
+    "type": "float",
+    "name": "decay"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "circular-blur-4",
+  "effects": [
+   "Circular blur"
+  ],
+  "effectIds": [
+   [
+    "circular-blur-1",
+    "circular-blur-2",
+    "circular-blur-3",
+    "circular-blur-4"
+   ]
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/circular-blur-4.glsl",
+  "gipsVersion": 1,
+  "lines": 134,
+  "bytes": 2358,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "float",
+    "name": "N"
+   },
+   {
+    "type": "float",
+    "name": "passes"
+   },
+   {
+    "type": "float",
+    "name": "decay"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "depth-of-field",
+  "effects": [
+   "Depth of field"
+  ],
+  "effectIds": [
+   "depth-of-field"
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/depth-of-field.glsl",
+  "gipsVersion": null,
+  "lines": 350,
+  "bytes": 7592,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "float",
+    "name": "aspect"
+   },
+   {
+    "type": "float",
+    "name": "maskRotation"
+   },
+   {
+    "type": "float",
+    "name": "falloff"
+   },
+   {
+    "type": "float",
+    "name": "maxRadius"
+   },
+   {
+    "type": "float",
+    "name": "samples"
+   },
+   {
+    "type": "float",
+    "name": "blades"
+   },
+   {
+    "type": "float",
+    "name": "roundness"
+   },
+   {
+    "type": "float",
+    "name": "apertureRot"
+   },
+   {
+    "type": "float",
+    "name": "feather"
+   },
+   {
+    "type": "float",
+    "name": "anamorphic"
+   },
+   {
+    "type": "float",
+    "name": "catadioptric"
+   },
+   {
+    "type": "float",
+    "name": "invertMask"
+   },
+   {
+    "type": "float",
+    "name": "debugMask"
+   },
+   {
+    "type": "float",
+    "name": "debugAperture"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "gaussian-blur-1",
+  "effects": [
+   "Gaussian blur"
+  ],
+  "effectIds": [
+   [
+    "gaussian-blur-1",
+    "gaussian-blur-2",
+    "gaussian-blur-3"
+   ]
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/gaussian-blur-1.glsl",
+  "gipsVersion": 1,
+  "lines": 134,
+  "bytes": 2230,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "strength"
+   },
+   {
+    "type": "float",
+    "name": "aspect"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "gaussian-blur-2",
+  "effects": [
+   "Gaussian blur"
+  ],
+  "effectIds": [
+   [
+    "gaussian-blur-1",
+    "gaussian-blur-2",
+    "gaussian-blur-3"
+   ]
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/gaussian-blur-2.glsl",
+  "gipsVersion": 1,
+  "lines": 134,
+  "bytes": 2231,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "strength"
+   },
+   {
+    "type": "float",
+    "name": "aspect"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "gaussian-blur-3",
+  "effects": [
+   "Gaussian blur"
+  ],
+  "effectIds": [
+   [
+    "gaussian-blur-1",
+    "gaussian-blur-2",
+    "gaussian-blur-3"
+   ]
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/gaussian-blur-3.glsl",
+  "gipsVersion": 1,
+  "lines": 298,
+  "bytes": 8620,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "opacity"
+   },
+   {
+    "type": "int",
+    "name": "blendMode"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "motion-blur",
+  "effects": [
+   "Motion blur"
+  ],
+  "effectIds": [
+   "motion-blur"
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/motion-blur.glsl",
+  "gipsVersion": 1,
+  "lines": 375,
+  "bytes": 11609,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "strength"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "float",
+    "name": "box"
+   },
+   {
+    "type": "float",
+    "name": "bothDirections"
+   },
+   {
+    "type": "int",
+    "name": "blendMode"
+   },
+   {
+    "type": "float",
+    "name": "opacity"
+   },
+   {
+    "type": "float",
+    "name": "maskEnabled"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "float",
+    "name": "falloff"
+   },
+   {
+    "type": "float",
+    "name": "maskAspect"
+   },
+   {
+    "type": "float",
+    "name": "maskRotation"
+   },
+   {
+    "type": "float",
+    "name": "invertMask"
+   },
+   {
+    "type": "float",
+    "name": "debugMask"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "motion-trails-1",
+  "effects": [
+   "Motion trails"
+  ],
+  "effectIds": [
+   [
+    "motion-trails-1",
+    "motion-trails-2"
+   ]
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/motion-trails-1.glsl",
+  "gipsVersion": null,
+  "lines": 170,
+  "bytes": 3881,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "threshold"
+   },
+   {
+    "type": "float",
+    "name": "knee"
+   },
+   {
+    "type": "float",
+    "name": "dimming"
+   },
+   {
+    "type": "vec2",
+    "name": "direction_shift"
+   },
+   {
+    "type": "float",
+    "name": "shake_amount"
+   },
+   {
+    "type": "float",
+    "name": "shake_speed"
+   }
+  ],
+  "channels": [
+   0,
+   2
+  ]
+ },
+ {
+  "filename": "motion-trails-2",
+  "effects": [
+   "Motion trails"
+  ],
+  "effectIds": [
+   [
+    "motion-trails-1",
+    "motion-trails-2"
+   ]
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/motion-trails-2.glsl",
+  "gipsVersion": null,
+  "lines": 201,
+  "bytes": 7907,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "trace_intensity"
+   },
+   {
+    "type": "float",
+    "name": "source_dim"
+   },
+   {
+    "type": "int",
+    "name": "blend_mode"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "radial-blur",
+  "effects": [
+   "Radial blur (archived)"
+  ],
+  "effectIds": [
+   "radial-blur"
+  ],
+  "category": "Blur",
+  "archived": true,
+  "shader": "shaders/radial-blur.glsl",
+  "gipsVersion": 1,
+  "lines": 153,
+  "bytes": 2895,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "float",
+    "name": "samples"
+   },
+   {
+    "type": "float",
+    "name": "box"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "radial-blur-v2",
+  "effects": [
+   "Radial blur"
+  ],
+  "effectIds": [
+   "radial-blur-v2"
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/radial-blur-v2.glsl",
+  "gipsVersion": 1,
+  "lines": 147,
+  "bytes": 2536,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "float",
+    "name": "samples"
+   },
+   {
+    "type": "float",
+    "name": "box"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "texture-blur",
+  "effects": [
+   "Texture Blur"
+  ],
+  "effectIds": [
+   "texture-blur"
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/texture-blur.glsl",
+  "gipsVersion": null,
+  "lines": 283,
+  "bytes": 6360,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "int",
+    "name": "d_texture"
+   },
+   {
+    "type": "int",
+    "name": "fit"
+   },
+   {
+    "type": "float",
+    "name": "textureScale"
+   },
+   {
+    "type": "float",
+    "name": "maxRadius"
+   },
+   {
+    "type": "float",
+    "name": "highlightBlend"
+   },
+   {
+    "type": "float",
+    "name": "depthInfluence"
+   },
+   {
+    "type": "float",
+    "name": "d_depth_curve"
+   },
+   {
+    "type": "float",
+    "name": "debugMask"
+   }
+  ],
+  "channels": [
+   0,
+   2,
+   5
+  ]
+ },
+ {
+  "filename": "zoom-blur",
+  "effects": [
+   "Zoom blur (archived)"
+  ],
+  "effectIds": [
+   "zoom-blur"
+  ],
+  "category": "Blur",
+  "archived": true,
+  "shader": "shaders/zoom-blur.glsl",
+  "gipsVersion": 1,
+  "lines": 157,
+  "bytes": 2930,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "strength"
+   },
+   {
+    "type": "float",
+    "name": "samples"
+   },
+   {
+    "type": "float",
+    "name": "box"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "zoom-blur-v2",
+  "effects": [
+   "Zoom blur"
+  ],
+  "effectIds": [
+   "zoom-blur-v2"
+  ],
+  "category": "Blur",
+  "archived": false,
+  "shader": "shaders/zoom-blur-v2.glsl",
+  "gipsVersion": 1,
+  "lines": 151,
+  "bytes": 2588,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "strength"
+   },
+   {
+    "type": "float",
+    "name": "samples"
+   },
+   {
+    "type": "float",
+    "name": "box"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "duotone",
+  "effects": [
+   "Duotone"
+  ],
+  "effectIds": [
+   "duotone"
+  ],
+  "category": "Color",
+  "archived": false,
+  "shader": "shaders/duotone.glsl",
+  "gipsVersion": 1,
+  "lines": 22,
+  "bytes": 618,
+  "uniforms": [
+   {
+    "type": "vec3",
+    "name": "start_color"
+   },
+   {
+    "type": "vec3",
+    "name": "end_color"
+   },
+   {
+    "type": "vec3",
+    "name": "gamma"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "gradient-map",
+  "effects": [
+   "Gradient map"
+  ],
+  "effectIds": [
+   "gradient-map"
+  ],
+  "category": "Color",
+  "archived": false,
+  "shader": "shaders/gradient-map.glsl",
+  "gipsVersion": null,
+  "lines": 26,
+  "bytes": 785,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "d_debugGradient"
+   },
+   {
+    "type": "float",
+    "name": "gradientShift"
+   },
+   {
+    "type": "float",
+    "name": "gradientRepeat"
+   }
+  ],
+  "channels": [
+   0,
+   5
+  ]
+ },
+ {
+  "filename": "monochrome",
+  "effects": [
+   "Monochrome"
+  ],
+  "effectIds": [
+   "monochrome"
+  ],
+  "category": "Color",
+  "archived": false,
+  "shader": "shaders/monochrome.glsl",
+  "gipsVersion": 1,
+  "lines": 24,
+  "bytes": 741,
+  "uniforms": [
+   {
+    "type": "vec3",
+    "name": "downmix"
+   },
+   {
+    "type": "float",
+    "name": "normalize_weights"
+   },
+   {
+    "type": "vec3",
+    "name": "tint_color"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "thermal-1",
+  "effects": [
+   "Thermal"
+  ],
+  "effectIds": [
+   [
+    "thermal-1",
+    "thermal-2",
+    "thermal-3"
+   ]
+  ],
+  "category": "Color",
+  "archived": false,
+  "shader": "shaders/thermal-1.glsl",
+  "gipsVersion": 1,
+  "lines": 60,
+  "bytes": 1668,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "invert"
+   },
+   {
+    "type": "float",
+    "name": "shadows"
+   },
+   {
+    "type": "float",
+    "name": "midtones"
+   },
+   {
+    "type": "float",
+    "name": "highlights"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "thermal-2",
+  "effects": [
+   "Thermal"
+  ],
+  "effectIds": [
+   [
+    "thermal-1",
+    "thermal-2",
+    "thermal-3"
+   ]
+  ],
+  "category": "Color",
+  "archived": false,
+  "shader": "shaders/thermal-2.glsl",
+  "gipsVersion": 1,
+  "lines": 123,
+  "bytes": 5332,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "gradient_type"
+   },
+   {
+    "type": "float",
+    "name": "gradient_shift"
+   },
+   {
+    "type": "float",
+    "name": "gradient_repeat"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "thermal-3",
+  "effects": [
+   "Thermal"
+  ],
+  "effectIds": [
+   [
+    "thermal-1",
+    "thermal-2",
+    "thermal-3"
+   ]
+  ],
+  "category": "Color",
+  "archived": false,
+  "shader": "shaders/thermal-3.glsl",
+  "gipsVersion": 1,
+  "lines": 155,
+  "bytes": 3035,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "show_edges"
+   },
+   {
+    "type": "float",
+    "name": "edge_range"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "threshold-1",
+  "effects": [
+   "Threshold"
+  ],
+  "effectIds": [
+   [
+    "threshold-1",
+    "threshold-2",
+    "threshold-3"
+   ]
+  ],
+  "category": "Color",
+  "archived": false,
+  "shader": "shaders/threshold-1.glsl",
+  "gipsVersion": 1,
+  "lines": 224,
+  "bytes": 5507,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "threshold"
+   },
+   {
+    "type": "float",
+    "name": "edgeMode"
+   },
+   {
+    "type": "float",
+    "name": "offsetAmount"
+   },
+   {
+    "type": "float",
+    "name": "offsetDistance"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "threshold-2",
+  "effects": [
+   "Threshold"
+  ],
+  "effectIds": [
+   [
+    "threshold-1",
+    "threshold-2",
+    "threshold-3"
+   ]
+  ],
+  "category": "Color",
+  "archived": false,
+  "shader": "shaders/threshold-2.glsl",
+  "gipsVersion": 1,
+  "lines": 200,
+  "bytes": 4246,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "dilationSize"
+   },
+   {
+    "type": "float",
+    "name": "dilationStrength"
+   },
+   {
+    "type": "float",
+    "name": "kernelType"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "threshold-3",
+  "effects": [
+   "Threshold"
+  ],
+  "effectIds": [
+   [
+    "threshold-1",
+    "threshold-2",
+    "threshold-3"
+   ]
+  ],
+  "category": "Color",
+  "archived": false,
+  "shader": "shaders/threshold-3.glsl",
+  "gipsVersion": 1,
+  "lines": 223,
+  "bytes": 5470,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "mixAmount"
+   },
+   {
+    "type": "int",
+    "name": "blendMode"
+   },
+   {
+    "type": "vec3",
+    "name": "thresholdColor"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "crystal-prism-1",
+  "effects": [
+   "Crystal prism"
+  ],
+  "effectIds": [
+   [
+    "crystal-prism-1",
+    "crystal-prism-2",
+    "crystal-prism-3",
+    "crystal-prism-4"
+   ]
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/crystal-prism-1.glsl",
+  "gipsVersion": null,
+  "lines": 124,
+  "bytes": 2001,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "crystal-prism-2",
+  "effects": [
+   "Crystal prism"
+  ],
+  "effectIds": [
+   [
+    "crystal-prism-1",
+    "crystal-prism-2",
+    "crystal-prism-3",
+    "crystal-prism-4"
+   ]
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/crystal-prism-2.glsl",
+  "gipsVersion": null,
+  "lines": 124,
+  "bytes": 2001,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "crystal-prism-3",
+  "effects": [
+   "Crystal prism"
+  ],
+  "effectIds": [
+   [
+    "crystal-prism-1",
+    "crystal-prism-2",
+    "crystal-prism-3",
+    "crystal-prism-4"
+   ]
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/crystal-prism-3.glsl",
+  "gipsVersion": null,
+  "lines": 614,
+  "bytes": 17095,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "int",
+    "name": "shape"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "size"
+   },
+   {
+    "type": "float",
+    "name": "facets"
+   },
+   {
+    "type": "float",
+    "name": "irregularity"
+   },
+   {
+    "type": "float",
+    "name": "seed"
+   },
+   {
+    "type": "float",
+    "name": "roundness"
+   },
+   {
+    "type": "float",
+    "name": "tiltX"
+   },
+   {
+    "type": "float",
+    "name": "tiltY"
+   },
+   {
+    "type": "float",
+    "name": "spin"
+   },
+   {
+    "type": "float",
+    "name": "ior"
+   },
+   {
+    "type": "float",
+    "name": "clarity"
+   },
+   {
+    "type": "float",
+    "name": "chroma"
+   },
+   {
+    "type": "float",
+    "name": "reflection"
+   },
+   {
+    "type": "float",
+    "name": "proximity"
+   },
+   {
+    "type": "float",
+    "name": "samples"
+   },
+   {
+    "type": "float",
+    "name": "spinSpeed"
+   },
+   {
+    "type": "float",
+    "name": "shake"
+   },
+   {
+    "type": "float",
+    "name": "shakeSpeed"
+   },
+   {
+    "type": "float",
+    "name": "iTimelineTime"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "crystal-prism-4",
+  "effects": [
+   "Crystal prism"
+  ],
+  "effectIds": [
+   [
+    "crystal-prism-1",
+    "crystal-prism-2",
+    "crystal-prism-3",
+    "crystal-prism-4"
+   ]
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/crystal-prism-4.glsl",
+  "gipsVersion": null,
+  "lines": 129,
+  "bytes": 2128,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "clarity"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "cubify",
+  "effects": [
+   "Cubify"
+  ],
+  "effectIds": [
+   "cubify"
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/cubify.glsl",
+  "gipsVersion": 1,
+  "lines": 192,
+  "bytes": 4083,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "scale"
+   },
+   {
+    "type": "float",
+    "name": "aspect"
+   },
+   {
+    "type": "float",
+    "name": "strength"
+   },
+   {
+    "type": "float",
+    "name": "hard"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "vec2",
+    "name": "phase"
+   },
+   {
+    "type": "vec2",
+    "name": "animateSpeed"
+   },
+   {
+    "type": "float",
+    "name": "iTimelineTime"
+   },
+   {
+    "type": "float",
+    "name": "dispersion"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "elastic-grid",
+  "effects": [
+   "Elastic grid"
+  ],
+  "effectIds": [
+   "elastic-grid"
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/elastic-grid.glsl",
+  "gipsVersion": null,
+  "lines": 285,
+  "bytes": 5810,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "gridX"
+   },
+   {
+    "type": "float",
+    "name": "gridY"
+   },
+   {
+    "type": "vec2",
+    "name": "dotPos"
+   },
+   {
+    "type": "float",
+    "name": "amp"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "float",
+    "name": "noiseScale"
+   },
+   {
+    "type": "float",
+    "name": "noiseSpeed"
+   },
+   {
+    "type": "float",
+    "name": "pointNoiseMix"
+   },
+   {
+    "type": "float",
+    "name": "noiseLoop"
+   },
+   {
+    "type": "float",
+    "name": "iTimelineTime"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "perspective",
+  "effects": [
+   "Perspective"
+  ],
+  "effectIds": [
+   "perspective"
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/perspective.glsl",
+  "gipsVersion": 1,
+  "lines": 190,
+  "bytes": 4590,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "zoom"
+   },
+   {
+    "type": "float",
+    "name": "fov"
+   },
+   {
+    "type": "vec2",
+    "name": "camPos"
+   },
+   {
+    "type": "vec3",
+    "name": "rotation"
+   },
+   {
+    "type": "vec3",
+    "name": "background"
+   },
+   {
+    "type": "float",
+    "name": "backgroundOpacity"
+   },
+   {
+    "type": "float",
+    "name": "zAlpha"
+   },
+   {
+    "type": "float",
+    "name": "zKey"
+   },
+   {
+    "type": "float",
+    "name": "zRange"
+   },
+   {
+    "type": "float",
+    "name": "zInvert"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "pinch",
+  "effects": [
+   "Pinch (archived)"
+  ],
+  "effectIds": [
+   "pinch"
+  ],
+  "category": "Distort",
+  "archived": true,
+  "shader": "shaders/pinch.glsl",
+  "gipsVersion": 1,
+  "lines": 144,
+  "bytes": 2534,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "strength"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "pinch-v2",
+  "effects": [
+   "Pinch"
+  ],
+  "effectIds": [
+   "pinch-v2"
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/pinch-v2.glsl",
+  "gipsVersion": 1,
+  "lines": 139,
+  "bytes": 2229,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "strength"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "polar-to-rectangular",
+  "effects": [
+   "Polar to rectangular (archived)"
+  ],
+  "effectIds": [
+   "polar-to-rectangular"
+  ],
+  "category": "Distort",
+  "archived": true,
+  "shader": "shaders/polar-to-rectangular.glsl",
+  "gipsVersion": 1,
+  "lines": 140,
+  "bytes": 2678,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "float",
+    "name": "distortion"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "polar-to-rectangular-v2",
+  "effects": [
+   "Polar to rectangular"
+  ],
+  "effectIds": [
+   "polar-to-rectangular-v2"
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/polar-to-rectangular-v2.glsl",
+  "gipsVersion": 1,
+  "lines": 133,
+  "bytes": 2328,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "float",
+    "name": "distortion"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "rectangular-to-polar",
+  "effects": [
+   "Rectangular to polar (archived)"
+  ],
+  "effectIds": [
+   "rectangular-to-polar"
+  ],
+  "category": "Distort",
+  "archived": true,
+  "shader": "shaders/rectangular-to-polar.glsl",
+  "gipsVersion": 1,
+  "lines": 150,
+  "bytes": 3255,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "float",
+    "name": "distortion"
+   },
+   {
+    "type": "float",
+    "name": "overlap"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "rectangular-to-polar-v2",
+  "effects": [
+   "Rectangular to polar"
+  ],
+  "effectIds": [
+   "rectangular-to-polar-v2"
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/rectangular-to-polar-v2.glsl",
+  "gipsVersion": 1,
+  "lines": 143,
+  "bytes": 2905,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "float",
+    "name": "distortion"
+   },
+   {
+    "type": "float",
+    "name": "overlap"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "reeded-glass",
+  "effects": [
+   "Reeded glass"
+  ],
+  "effectIds": [
+   "reeded-glass"
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/reeded-glass.glsl",
+  "gipsVersion": null,
+  "lines": 453,
+  "bytes": 9189,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "amount"
+   },
+   {
+    "type": "float",
+    "name": "dispersion"
+   },
+   {
+    "type": "float",
+    "name": "fresnelStrength"
+   },
+   {
+    "type": "float",
+    "name": "reflectionScale"
+   },
+   {
+    "type": "float",
+    "name": "patternMode"
+   },
+   {
+    "type": "float",
+    "name": "gridRepeats"
+   },
+   {
+    "type": "float",
+    "name": "gridAngle"
+   },
+   {
+    "type": "float",
+    "name": "gridContrast"
+   },
+   {
+    "type": "float",
+    "name": "shiftSpeed"
+   },
+   {
+    "type": "float",
+    "name": "shiftLoop"
+   },
+   {
+    "type": "float",
+    "name": "imperfectionsBlend"
+   },
+   {
+    "type": "float",
+    "name": "imperfectionsScale"
+   },
+   {
+    "type": "float",
+    "name": "iTimelineTime"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0,
+   5
+  ]
+ },
+ {
+  "filename": "ripple",
+  "effects": [
+   "Ripple (archived)"
+  ],
+  "effectIds": [
+   "ripple"
+  ],
+  "category": "Distort",
+  "archived": true,
+  "shader": "shaders/ripple.glsl",
+  "gipsVersion": 1,
+  "lines": 166,
+  "bytes": 3322,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "amplitude"
+   },
+   {
+    "type": "float",
+    "name": "frequency"
+   },
+   {
+    "type": "float",
+    "name": "phase"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "animateSpeed"
+   },
+   {
+    "type": "float",
+    "name": "dispersion"
+   },
+   {
+    "type": "float",
+    "name": "iTimelineTime"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "ripple-v2",
+  "effects": [
+   "Ripple"
+  ],
+  "effectIds": [
+   "ripple-v2"
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/ripple-v2.glsl",
+  "gipsVersion": 1,
+  "lines": 161,
+  "bytes": 2989,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "amplitude"
+   },
+   {
+    "type": "float",
+    "name": "frequency"
+   },
+   {
+    "type": "float",
+    "name": "phase"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "animateSpeed"
+   },
+   {
+    "type": "float",
+    "name": "dispersion"
+   },
+   {
+    "type": "float",
+    "name": "iTimelineTime"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "scatter",
+  "effects": [
+   "Scatter"
+  ],
+  "effectIds": [
+   "scatter"
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/scatter.glsl",
+  "gipsVersion": null,
+  "lines": 875,
+  "bytes": 29257,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "int",
+    "name": "shape"
+   },
+   {
+    "type": "int",
+    "name": "d_spriteTex"
+   },
+   {
+    "type": "float",
+    "name": "spriteSize"
+   },
+   {
+    "type": "float",
+    "name": "minSize"
+   },
+   {
+    "type": "float",
+    "name": "maxSize"
+   },
+   {
+    "type": "float",
+    "name": "widthVariance"
+   },
+   {
+    "type": "float",
+    "name": "rotVariance"
+   },
+   {
+    "type": "int",
+    "name": "colorMode"
+   },
+   {
+    "type": "vec3",
+    "name": "spriteColor"
+   },
+   {
+    "type": "float",
+    "name": "shift"
+   },
+   {
+    "type": "int",
+    "name": "blendMode"
+   },
+   {
+    "type": "vec3",
+    "name": "bgColor"
+   },
+   {
+    "type": "float",
+    "name": "coverage"
+   },
+   {
+    "type": "vec3",
+    "name": "keyColor"
+   },
+   {
+    "type": "float",
+    "name": "density"
+   },
+   {
+    "type": "float",
+    "name": "gridAngle"
+   },
+   {
+    "type": "float",
+    "name": "spread"
+   },
+   {
+    "type": "float",
+    "name": "seed"
+   },
+   {
+    "type": "float",
+    "name": "maskEnabled"
+   },
+   {
+    "type": "float",
+    "name": "invertMask"
+   },
+   {
+    "type": "vec2",
+    "name": "maskXY"
+   },
+   {
+    "type": "float",
+    "name": "maskSize"
+   },
+   {
+    "type": "float",
+    "name": "maskSoftness"
+   },
+   {
+    "type": "float",
+    "name": "shadowOpacity"
+   },
+   {
+    "type": "vec3",
+    "name": "shadowColor"
+   },
+   {
+    "type": "float",
+    "name": "shadowAngle"
+   },
+   {
+    "type": "float",
+    "name": "shadowDistance"
+   },
+   {
+    "type": "float",
+    "name": "shadowSpread"
+   },
+   {
+    "type": "float",
+    "name": "shadowBlur"
+   },
+   {
+    "type": "int",
+    "name": "shadowMode"
+   }
+  ],
+  "channels": [
+   0,
+   2
+  ]
+ },
+ {
+  "filename": "swirl",
+  "effects": [
+   "Swirl (archived)"
+  ],
+  "effectIds": [
+   "swirl"
+  ],
+  "category": "Distort",
+  "archived": true,
+  "shader": "shaders/swirl.glsl",
+  "gipsVersion": 1,
+  "lines": 140,
+  "bytes": 2582,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "strength"
+   },
+   {
+    "type": "float",
+    "name": "frequency"
+   },
+   {
+    "type": "float",
+    "name": "amplitude"
+   },
+   {
+    "type": "float",
+    "name": "phase"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "swirl-v2",
+  "effects": [
+   "Swirl"
+  ],
+  "effectIds": [
+   "swirl-v2"
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/swirl-v2.glsl",
+  "gipsVersion": 1,
+  "lines": 134,
+  "bytes": 2223,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "strength"
+   },
+   {
+    "type": "float",
+    "name": "frequency"
+   },
+   {
+    "type": "float",
+    "name": "amplitude"
+   },
+   {
+    "type": "float",
+    "name": "phase"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "texture-displacement-1",
+  "effects": [
+   "Displacement"
+  ],
+  "effectIds": [
+   [
+    "texture-displacement-1",
+    "texture-displacement-2",
+    "texture-displacement-3",
+    "texture-displacement-4"
+   ]
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/texture-displacement-1.glsl",
+  "gipsVersion": null,
+  "lines": 168,
+  "bytes": 3591,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "int",
+    "name": "d_texture"
+   },
+   {
+    "type": "int",
+    "name": "fit"
+   },
+   {
+    "type": "float",
+    "name": "textureScale"
+   },
+   {
+    "type": "float",
+    "name": "d_curve"
+   },
+   {
+    "type": "int",
+    "name": "direction"
+   }
+  ],
+  "channels": [
+   2,
+   5
+  ]
+ },
+ {
+  "filename": "texture-displacement-2",
+  "effects": [
+   "Displacement"
+  ],
+  "effectIds": [
+   [
+    "texture-displacement-1",
+    "texture-displacement-2",
+    "texture-displacement-3",
+    "texture-displacement-4"
+   ]
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/texture-displacement-2.glsl",
+  "gipsVersion": null,
+  "lines": 126,
+  "bytes": 2128,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "mapBlur"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "texture-displacement-3",
+  "effects": [
+   "Displacement"
+  ],
+  "effectIds": [
+   [
+    "texture-displacement-1",
+    "texture-displacement-2",
+    "texture-displacement-3",
+    "texture-displacement-4"
+   ]
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/texture-displacement-3.glsl",
+  "gipsVersion": null,
+  "lines": 126,
+  "bytes": 2128,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "mapBlur"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "texture-displacement-4",
+  "effects": [
+   "Displacement"
+  ],
+  "effectIds": [
+   [
+    "texture-displacement-1",
+    "texture-displacement-2",
+    "texture-displacement-3",
+    "texture-displacement-4"
+   ]
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/texture-displacement-4.glsl",
+  "gipsVersion": null,
+  "lines": 201,
+  "bytes": 4720,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "amount"
+   },
+   {
+    "type": "int",
+    "name": "direction"
+   },
+   {
+    "type": "float",
+    "name": "debugMap"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "transform",
+  "effects": [
+   "Transform (archived)"
+  ],
+  "effectIds": [
+   "transform"
+  ],
+  "category": "Distort",
+  "archived": true,
+  "shader": "shaders/transform.glsl",
+  "gipsVersion": 1,
+  "lines": 169,
+  "bytes": 3718,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec2",
+    "name": "centerI"
+   },
+   {
+    "type": "vec2",
+    "name": "centerO"
+   },
+   {
+    "type": "float",
+    "name": "scale"
+   },
+   {
+    "type": "float",
+    "name": "rot"
+   },
+   {
+    "type": "float",
+    "name": "axes"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "vec3",
+    "name": "bg"
+   },
+   {
+    "type": "float",
+    "name": "bgOpacity"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "transform-v2",
+  "effects": [
+   "Transform"
+  ],
+  "effectIds": [
+   "transform-v2"
+  ],
+  "category": "Distort",
+  "archived": false,
+  "shader": "shaders/transform-v2.glsl",
+  "gipsVersion": 1,
+  "lines": 165,
+  "bytes": 3401,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec2",
+    "name": "centerI"
+   },
+   {
+    "type": "vec2",
+    "name": "centerO"
+   },
+   {
+    "type": "float",
+    "name": "scale"
+   },
+   {
+    "type": "float",
+    "name": "rot"
+   },
+   {
+    "type": "float",
+    "name": "axes"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "vec3",
+    "name": "bg"
+   },
+   {
+    "type": "float",
+    "name": "bgOpacity"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "bloom-1",
+  "effects": [
+   "Bloom"
+  ],
+  "effectIds": [
+   [
+    "bloom-1",
+    "bloom-2",
+    "bloom-3"
+   ]
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/bloom-1.glsl",
+  "gipsVersion": null,
+  "lines": 213,
+  "bytes": 4777,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "threshold"
+   },
+   {
+    "type": "float",
+    "name": "intensity"
+   },
+   {
+    "type": "float",
+    "name": "knee"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "bloom-2",
+  "effects": [
+   "Bloom"
+  ],
+  "effectIds": [
+   [
+    "bloom-1",
+    "bloom-2",
+    "bloom-3"
+   ]
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/bloom-2.glsl",
+  "gipsVersion": null,
+  "lines": 243,
+  "bytes": 5166,
+  "uniforms": [],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "bloom-3",
+  "effects": [
+   "Bloom"
+  ],
+  "effectIds": [
+   [
+    "bloom-1",
+    "bloom-2",
+    "bloom-3"
+   ]
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/bloom-3.glsl",
+  "gipsVersion": null,
+  "lines": 299,
+  "bytes": 7315,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "bloom_factor"
+   },
+   {
+    "type": "float",
+    "name": "blend_mode"
+   },
+   {
+    "type": "float",
+    "name": "tonemapper"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "film-bw",
+  "effects": [
+   "Black & White"
+  ],
+  "effectIds": [
+   "film-bw"
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/film-bw.glsl",
+  "gipsVersion": null,
+  "lines": 95,
+  "bytes": 3347,
+  "uniforms": [
+   {
+    "type": "int",
+    "name": "d_lut"
+   },
+   {
+    "type": "float",
+    "name": "d_lut_size"
+   },
+   {
+    "type": "vec2",
+    "name": "amounts"
+   }
+  ],
+  "channels": [
+   0,
+   2
+  ]
+ },
+ {
+  "filename": "film-classic",
+  "effects": [
+   "Classic Film"
+  ],
+  "effectIds": [
+   "film-classic"
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/film-classic.glsl",
+  "gipsVersion": null,
+  "lines": 96,
+  "bytes": 3827,
+  "uniforms": [
+   {
+    "type": "int",
+    "name": "d_lut"
+   },
+   {
+    "type": "float",
+    "name": "d_lut_size"
+   },
+   {
+    "type": "vec2",
+    "name": "amounts"
+   }
+  ],
+  "channels": [
+   0,
+   2
+  ]
+ },
+ {
+  "filename": "film-grain",
+  "effects": [
+   "Film Grain"
+  ],
+  "effectIds": [
+   "film-grain"
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/film-grain.glsl",
+  "gipsVersion": null,
+  "lines": 235,
+  "bytes": 6567,
+  "uniforms": [
+   {
+    "type": "int",
+    "name": "d_texture"
+   },
+   {
+    "type": "float",
+    "name": "grainAmount"
+   },
+   {
+    "type": "float",
+    "name": "highlightWeight"
+   },
+   {
+    "type": "float",
+    "name": "midtoneWeight"
+   },
+   {
+    "type": "float",
+    "name": "shadowWeight"
+   },
+   {
+    "type": "float",
+    "name": "frameInterval"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0,
+   2
+  ]
+ },
+ {
+  "filename": "film-infrared",
+  "effects": [
+   "Infrared Film"
+  ],
+  "effectIds": [
+   "film-infrared"
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/film-infrared.glsl",
+  "gipsVersion": null,
+  "lines": 96,
+  "bytes": 3276,
+  "uniforms": [
+   {
+    "type": "int",
+    "name": "d_lut"
+   },
+   {
+    "type": "float",
+    "name": "d_lut_size"
+   },
+   {
+    "type": "vec2",
+    "name": "amounts"
+   }
+  ],
+  "channels": [
+   0,
+   2
+  ]
+ },
+ {
+  "filename": "film-instant",
+  "effects": [
+   "Instant Film"
+  ],
+  "effectIds": [
+   "film-instant"
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/film-instant.glsl",
+  "gipsVersion": null,
+  "lines": 96,
+  "bytes": 3737,
+  "uniforms": [
+   {
+    "type": "int",
+    "name": "d_lut"
+   },
+   {
+    "type": "float",
+    "name": "d_lut_size"
+   },
+   {
+    "type": "vec2",
+    "name": "amounts"
+   }
+  ],
+  "channels": [
+   0,
+   2
+  ]
+ },
+ {
+  "filename": "film-vintage",
+  "effects": [
+   "Vintage Film"
+  ],
+  "effectIds": [
+   "film-vintage"
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/film-vintage.glsl",
+  "gipsVersion": null,
+  "lines": 96,
+  "bytes": 3475,
+  "uniforms": [
+   {
+    "type": "int",
+    "name": "d_lut"
+   },
+   {
+    "type": "float",
+    "name": "d_lut_size"
+   },
+   {
+    "type": "vec2",
+    "name": "amounts"
+   }
+  ],
+  "channels": [
+   0,
+   2
+  ]
+ },
+ {
+  "filename": "halation-1",
+  "effects": [
+   "Halation"
+  ],
+  "effectIds": [
+   [
+    "halation-1",
+    "halation-2",
+    "halation-3",
+    "halation-4"
+   ]
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/halation-1.glsl",
+  "gipsVersion": null,
+  "lines": 69,
+  "bytes": 2312,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "threshold"
+   },
+   {
+    "type": "float",
+    "name": "smoothness"
+   },
+   {
+    "type": "float",
+    "name": "amplify"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "halation-2",
+  "effects": [
+   "Halation"
+  ],
+  "effectIds": [
+   [
+    "halation-1",
+    "halation-2",
+    "halation-3",
+    "halation-4"
+   ]
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/halation-2.glsl",
+  "gipsVersion": null,
+  "lines": 143,
+  "bytes": 2925,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "localDiffusion"
+   },
+   {
+    "type": "float",
+    "name": "globalDiffusion"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "halation-3",
+  "effects": [
+   "Halation"
+  ],
+  "effectIds": [
+   [
+    "halation-1",
+    "halation-2",
+    "halation-3",
+    "halation-4"
+   ]
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/halation-3.glsl",
+  "gipsVersion": null,
+  "lines": 143,
+  "bytes": 2826,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "localDiffusion"
+   },
+   {
+    "type": "float",
+    "name": "globalDiffusion"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "halation-4",
+  "effects": [
+   "Halation"
+  ],
+  "effectIds": [
+   [
+    "halation-1",
+    "halation-2",
+    "halation-3",
+    "halation-4"
+   ]
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/halation-4.glsl",
+  "gipsVersion": null,
+  "lines": 83,
+  "bytes": 2934,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "intensity"
+   },
+   {
+    "type": "float",
+    "name": "hue"
+   },
+   {
+    "type": "float",
+    "name": "backgroundGain"
+   },
+   {
+    "type": "float",
+    "name": "blueComp"
+   },
+   {
+    "type": "float",
+    "name": "amplify"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "star-glow",
+  "effects": [
+   "Star glow"
+  ],
+  "effectIds": [
+   "star-glow"
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/star-glow.glsl",
+  "gipsVersion": null,
+  "lines": 210,
+  "bytes": 5876,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "threshold"
+   },
+   {
+    "type": "float",
+    "name": "knee"
+   },
+   {
+    "type": "float",
+    "name": "intensity"
+   },
+   {
+    "type": "float",
+    "name": "highlight_blend"
+   },
+   {
+    "type": "float",
+    "name": "streaks"
+   },
+   {
+    "type": "float",
+    "name": "sample_count"
+   },
+   {
+    "type": "float",
+    "name": "step_px"
+   },
+   {
+    "type": "float",
+    "name": "alternate_length"
+   },
+   {
+    "type": "float",
+    "name": "falloff"
+   },
+   {
+    "type": "float",
+    "name": "angle_deg"
+   },
+   {
+    "type": "float",
+    "name": "gradient_amount"
+   },
+   {
+    "type": "float",
+    "name": "d_debugGradient"
+   },
+   {
+    "type": "float",
+    "name": "gradientShift"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0,
+   5
+  ]
+ },
+ {
+  "filename": "vignette",
+  "effects": [
+   "Vignette (archived)"
+  ],
+  "effectIds": [
+   "vignette"
+  ],
+  "category": "Film",
+  "archived": true,
+  "shader": "shaders/vignette.glsl",
+  "gipsVersion": 1,
+  "lines": 44,
+  "bytes": 1296,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "strength"
+   },
+   {
+    "type": "float",
+    "name": "size"
+   },
+   {
+    "type": "float",
+    "name": "falloff"
+   },
+   {
+    "type": "float",
+    "name": "invert"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "vignette-v2",
+  "effects": [
+   "Vignette"
+  ],
+  "effectIds": [
+   "vignette-v2"
+  ],
+  "category": "Film",
+  "archived": false,
+  "shader": "shaders/vignette-v2.glsl",
+  "gipsVersion": 1,
+  "lines": 294,
+  "bytes": 8319,
+  "uniforms": [
+   {
+    "type": "int",
+    "name": "border_shape"
+   },
+   {
+    "type": "float",
+    "name": "size"
+   },
+   {
+    "type": "float",
+    "name": "anamorphism"
+   },
+   {
+    "type": "float",
+    "name": "rotation"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   },
+   {
+    "type": "float",
+    "name": "softness"
+   },
+   {
+    "type": "float",
+    "name": "transparency"
+   },
+   {
+    "type": "vec3",
+    "name": "vignette_color"
+   },
+   {
+    "type": "int",
+    "name": "composite_type"
+   },
+   {
+    "type": "float",
+    "name": "global_blend"
+   },
+   {
+    "type": "float",
+    "name": "dithering"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "frame-drop",
+  "effects": [
+   "Frame drop"
+  ],
+  "effectIds": [
+   "frame-drop"
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/frame-drop.glsl",
+  "gipsVersion": null,
+  "lines": 171,
+  "bytes": 2623,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "rate"
+   },
+   {
+    "type": "float",
+    "name": "irregularity"
+   },
+   {
+    "type": "float",
+    "name": "liveMix"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0,
+   3
+  ]
+ },
+ {
+  "filename": "glitch",
+  "effects": [
+   "Glitch"
+  ],
+  "effectIds": [
+   "glitch"
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/glitch.glsl",
+  "gipsVersion": 1,
+  "lines": 183,
+  "bytes": 4214,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "gscale"
+   },
+   {
+    "type": "float",
+    "name": "oscale"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "vec3",
+    "name": "strength"
+   },
+   {
+    "type": "vec3",
+    "name": "threshold"
+   },
+   {
+    "type": "float",
+    "name": "seed"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "grid-split-1",
+  "effects": [
+   "Grid split"
+  ],
+  "effectIds": [
+   [
+    "grid-split-1",
+    "grid-split-2"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/grid-split-1.glsl",
+  "gipsVersion": null,
+  "lines": 192,
+  "bytes": 4580,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "gridDensity"
+   },
+   {
+    "type": "float",
+    "name": "gridAspect"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "grid-split-2",
+  "effects": [
+   "Grid split"
+  ],
+  "effectIds": [
+   [
+    "grid-split-1",
+    "grid-split-2"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/grid-split-2.glsl",
+  "gipsVersion": null,
+  "lines": 829,
+  "bytes": 34661,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "gridDensity"
+   },
+   {
+    "type": "float",
+    "name": "gridAspect"
+   },
+   {
+    "type": "float",
+    "name": "seed"
+   },
+   {
+    "type": "float",
+    "name": "iTimelineTime"
+   },
+   {
+    "type": "vec2",
+    "name": "irregularity"
+   },
+   {
+    "type": "int",
+    "name": "driver"
+   },
+   {
+    "type": "int",
+    "name": "irregularityInvert"
+   },
+   {
+    "type": "float",
+    "name": "threshold"
+   },
+   {
+    "type": "float",
+    "name": "softness"
+   },
+   {
+    "type": "float",
+    "name": "irregularityNoise"
+   },
+   {
+    "type": "float",
+    "name": "irregularityNoiseSize"
+   },
+   {
+    "type": "float",
+    "name": "irregularityNoiseSpeed"
+   },
+   {
+    "type": "float",
+    "name": "gridLayout"
+   },
+   {
+    "type": "int",
+    "name": "adaptivityDriver"
+   },
+   {
+    "type": "int",
+    "name": "mergeDirection"
+   },
+   {
+    "type": "int",
+    "name": "mergePasses"
+   },
+   {
+    "type": "vec2",
+    "name": "uvShift"
+   },
+   {
+    "type": "vec2",
+    "name": "uvStretch"
+   },
+   {
+    "type": "float",
+    "name": "tileRotation"
+   },
+   {
+    "type": "float",
+    "name": "variation"
+   },
+   {
+    "type": "int",
+    "name": "variationDriver"
+   },
+   {
+    "type": "float",
+    "name": "variationNoise"
+   },
+   {
+    "type": "float",
+    "name": "variationNoiseSize"
+   },
+   {
+    "type": "float",
+    "name": "variationNoiseSpeed"
+   },
+   {
+    "type": "float",
+    "name": "strokeWidth"
+   },
+   {
+    "type": "int",
+    "name": "strokeMode"
+   },
+   {
+    "type": "float",
+    "name": "strokeGap"
+   },
+   {
+    "type": "vec3",
+    "name": "strokeColor"
+   },
+   {
+    "type": "float",
+    "name": "centerMarker"
+   },
+   {
+    "type": "int",
+    "name": "markerShape"
+   },
+   {
+    "type": "float",
+    "name": "markerStroke"
+   },
+   {
+    "type": "vec3",
+    "name": "markerColor"
+   },
+   {
+    "type": "int",
+    "name": "guideHidden"
+   },
+   {
+    "type": "int",
+    "name": "guideRevealed"
+   },
+   {
+    "type": "float",
+    "name": "hideTiles"
+   },
+   {
+    "type": "int",
+    "name": "hideDriver"
+   },
+   {
+    "type": "int",
+    "name": "hideInvert"
+   },
+   {
+    "type": "float",
+    "name": "hideNoise"
+   },
+   {
+    "type": "float",
+    "name": "hideNoiseSize"
+   },
+   {
+    "type": "float",
+    "name": "hideNoiseSpeed"
+   },
+   {
+    "type": "vec3",
+    "name": "bgColor"
+   },
+   {
+    "type": "float",
+    "name": "backgroundCutoff"
+   },
+   {
+    "type": "int",
+    "name": "backgroundDriver"
+   },
+   {
+    "type": "int",
+    "name": "backgroundInvert"
+   },
+   {
+    "type": "int",
+    "name": "backgroundBlendMode"
+   },
+   {
+    "type": "float",
+    "name": "backgroundNoise"
+   },
+   {
+    "type": "float",
+    "name": "backgroundNoiseSize"
+   },
+   {
+    "type": "float",
+    "name": "backgroundNoiseSpeed"
+   },
+   {
+    "type": "vec3",
+    "name": "backgroundKey"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "jpeg-glitch",
+  "effects": [
+   "JPEG glitch"
+  ],
+  "effectIds": [
+   "jpeg-glitch"
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/jpeg-glitch.glsl",
+  "gipsVersion": null,
+  "lines": 430,
+  "bytes": 9699,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "compression"
+   },
+   {
+    "type": "float",
+    "name": "block_size"
+   },
+   {
+    "type": "float",
+    "name": "ac_gain"
+   },
+   {
+    "type": "float",
+    "name": "corruption"
+   },
+   {
+    "type": "float",
+    "name": "ac_collapse"
+   },
+   {
+    "type": "float",
+    "name": "damage_start"
+   },
+   {
+    "type": "float",
+    "name": "damage_end"
+   },
+   {
+    "type": "float",
+    "name": "seed"
+   },
+   {
+    "type": "float",
+    "name": "breaking_bytes"
+   },
+   {
+    "type": "float",
+    "name": "max_random"
+   },
+   {
+    "type": "float",
+    "name": "table_bias"
+   },
+   {
+    "type": "float",
+    "name": "table_mismatch"
+   },
+   {
+    "type": "float",
+    "name": "qtc_position"
+   },
+   {
+    "type": "float",
+    "name": "qtc_value"
+   },
+   {
+    "type": "int",
+    "name": "qtc_target"
+   },
+   {
+    "type": "float",
+    "name": "inverse_dct"
+   },
+   {
+    "type": "float",
+    "name": "ycbcr_to_rgb"
+   },
+   {
+    "type": "float",
+    "name": "dequantize"
+   },
+   {
+    "type": "float",
+    "name": "js_ready"
+   }
+  ],
+  "channels": [
+   0,
+   2
+  ]
+ },
+ {
+  "filename": "modulation-1",
+  "effects": [
+   "Modulation"
+  ],
+  "effectIds": [
+   [
+    "modulation-1",
+    "modulation-2"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/modulation-1.glsl",
+  "gipsVersion": null,
+  "lines": 236,
+  "bytes": 4616,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "resolution"
+   },
+   {
+    "type": "float",
+    "name": "TC"
+   },
+   {
+    "type": "float",
+    "name": "KF"
+   },
+   {
+    "type": "float",
+    "name": "AM"
+   },
+   {
+    "type": "float",
+    "name": "waveDirection"
+   },
+   {
+    "type": "float",
+    "name": "wavePhase"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "modulation-2",
+  "effects": [
+   "Modulation"
+  ],
+  "effectIds": [
+   [
+    "modulation-1",
+    "modulation-2"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/modulation-2.glsl",
+  "gipsVersion": null,
+  "lines": 241,
+  "bytes": 4895,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "resolution"
+   },
+   {
+    "type": "float",
+    "name": "lineWidth"
+   },
+   {
+    "type": "float",
+    "name": "waveDirection"
+   },
+   {
+    "type": "float",
+    "name": "modulateRed"
+   },
+   {
+    "type": "float",
+    "name": "modulateGreen"
+   },
+   {
+    "type": "float",
+    "name": "modulateBlue"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "pixel-sort-0",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-0.glsl",
+  "gipsVersion": null,
+  "lines": 649,
+  "bytes": 15606,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "pixel-sort-1",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-1.glsl",
+  "gipsVersion": null,
+  "lines": 651,
+  "bytes": 15677,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "pixel-sort-10",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-10.glsl",
+  "gipsVersion": null,
+  "lines": 649,
+  "bytes": 15605,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "pixel-sort-11",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-11.glsl",
+  "gipsVersion": null,
+  "lines": 649,
+  "bytes": 15605,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "pixel-sort-12",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-12.glsl",
+  "gipsVersion": null,
+  "lines": 649,
+  "bytes": 15605,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "pixel-sort-13",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-13.glsl",
+  "gipsVersion": null,
+  "lines": 649,
+  "bytes": 15605,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "pixel-sort-2",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-2.glsl",
+  "gipsVersion": null,
+  "lines": 649,
+  "bytes": 15603,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "pixel-sort-3",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-3.glsl",
+  "gipsVersion": null,
+  "lines": 649,
+  "bytes": 15603,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "pixel-sort-4",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-4.glsl",
+  "gipsVersion": null,
+  "lines": 649,
+  "bytes": 15603,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "pixel-sort-5",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-5.glsl",
+  "gipsVersion": null,
+  "lines": 649,
+  "bytes": 15604,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "pixel-sort-6",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-6.glsl",
+  "gipsVersion": null,
+  "lines": 649,
+  "bytes": 15604,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "pixel-sort-7",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-7.glsl",
+  "gipsVersion": null,
+  "lines": 649,
+  "bytes": 15604,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "pixel-sort-8",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-8.glsl",
+  "gipsVersion": null,
+  "lines": 649,
+  "bytes": 15605,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "pixel-sort-9",
+  "effects": [
+   "Pixel sort"
+  ],
+  "effectIds": [
+   [
+    "pixel-sort-0",
+    "pixel-sort-1",
+    "pixel-sort-2",
+    "pixel-sort-3",
+    "pixel-sort-4",
+    "pixel-sort-5",
+    "pixel-sort-6",
+    "pixel-sort-7",
+    "pixel-sort-8",
+    "pixel-sort-9",
+    "pixel-sort-10",
+    "pixel-sort-11",
+    "pixel-sort-12",
+    "pixel-sort-13"
+   ]
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/pixel-sort-9.glsl",
+  "gipsVersion": null,
+  "lines": 649,
+  "bytes": 15605,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "angle"
+   },
+   {
+    "type": "int",
+    "name": "sort_by"
+   },
+   {
+    "type": "int",
+    "name": "mask_by"
+   },
+   {
+    "type": "vec3",
+    "name": "key_color"
+   },
+   {
+    "type": "float",
+    "name": "threshold_low"
+   },
+   {
+    "type": "float",
+    "name": "threshold_high"
+   },
+   {
+    "type": "float",
+    "name": "invert_mask"
+   },
+   {
+    "type": "vec2",
+    "name": "cell_size"
+   },
+   {
+    "type": "float",
+    "name": "random_color"
+   },
+   {
+    "type": "int",
+    "name": "color_stage"
+   },
+   {
+    "type": "int",
+    "name": "color_mode"
+   },
+   {
+    "type": "float",
+    "name": "color_size"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "rgb-shift",
+  "effects": [
+   "RGB Shift (archived)"
+  ],
+  "effectIds": [
+   "rgb-shift"
+  ],
+  "category": "Glitch",
+  "archived": true,
+  "shader": "shaders/rgb-shift.glsl",
+  "gipsVersion": 1,
+  "lines": 143,
+  "bytes": 2836,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "red"
+   },
+   {
+    "type": "float",
+    "name": "blue"
+   },
+   {
+    "type": "float",
+    "name": "aspect"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "rgb-shift-v2",
+  "effects": [
+   "RGB Shift"
+  ],
+  "effectIds": [
+   "rgb-shift-v2"
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/rgb-shift-v2.glsl",
+  "gipsVersion": 1,
+  "lines": 137,
+  "bytes": 2500,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "red"
+   },
+   {
+    "type": "float",
+    "name": "blue"
+   },
+   {
+    "type": "float",
+    "name": "aspect"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec2",
+    "name": "center"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "stripe",
+  "effects": [
+   "Stripe"
+  ],
+  "effectIds": [
+   "stripe"
+  ],
+  "category": "Glitch",
+  "archived": false,
+  "shader": "shaders/stripe.glsl",
+  "gipsVersion": 1,
+  "lines": 243,
+  "bytes": 5213,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "uFreq"
+   },
+   {
+    "type": "float",
+    "name": "uWMin"
+   },
+   {
+    "type": "float",
+    "name": "uWMax"
+   },
+   {
+    "type": "float",
+    "name": "uAngle"
+   },
+   {
+    "type": "float",
+    "name": "uEdge"
+   },
+   {
+    "type": "int",
+    "name": "uPattern"
+   },
+   {
+    "type": "float",
+    "name": "uScrollSpeed"
+   },
+   {
+    "type": "float",
+    "name": "ledMode"
+   },
+   {
+    "type": "vec3",
+    "name": "uPhaseRGB"
+   },
+   {
+    "type": "float",
+    "name": "bendayMode"
+   },
+   {
+    "type": "float",
+    "name": "uShiftFreq"
+   },
+   {
+    "type": "float",
+    "name": "iTimelineTime"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "blob-tracker-1",
+  "effects": [
+   "Blob Tracker"
+  ],
+  "effectIds": [
+   [
+    "blob-tracker-1",
+    "blob-tracker-2"
+   ]
+  ],
+  "category": "Overlay",
+  "archived": false,
+  "shader": "shaders/blob-tracker-1.glsl",
+  "gipsVersion": null,
+  "lines": 69,
+  "bytes": 2860,
+  "uniforms": [
+   {
+    "type": "vec3",
+    "name": "keyColor"
+   },
+   {
+    "type": "float",
+    "name": "threshold"
+   },
+   {
+    "type": "float",
+    "name": "persistence"
+   }
+  ],
+  "channels": [
+   0,
+   2
+  ]
+ },
+ {
+  "filename": "blob-tracker-2",
+  "effects": [
+   "Blob Tracker"
+  ],
+  "effectIds": [
+   [
+    "blob-tracker-1",
+    "blob-tracker-2"
+   ]
+  ],
+  "category": "Overlay",
+  "archived": false,
+  "shader": "shaders/blob-tracker-2.glsl",
+  "gipsVersion": null,
+  "lines": 959,
+  "bytes": 31763,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "int",
+    "name": "debugMask"
+   },
+   {
+    "type": "int",
+    "name": "boxColorMode"
+   },
+   {
+    "type": "vec3",
+    "name": "boxColor"
+   },
+   {
+    "type": "float",
+    "name": "boxPalette"
+   },
+   {
+    "type": "float",
+    "name": "boxType"
+   },
+   {
+    "type": "int",
+    "name": "boxBlendMode"
+   },
+   {
+    "type": "float",
+    "name": "boxThickness"
+   },
+   {
+    "type": "float",
+    "name": "boxOpacity"
+   },
+   {
+    "type": "float",
+    "name": "boxFillOpacity"
+   },
+   {
+    "type": "float",
+    "name": "centerType"
+   },
+   {
+    "type": "float",
+    "name": "centerSize"
+   },
+   {
+    "type": "float",
+    "name": "captionType"
+   },
+   {
+    "type": "float",
+    "name": "captionSize"
+   },
+   {
+    "type": "float",
+    "name": "captionBgOpacity"
+   },
+   {
+    "type": "float",
+    "name": "lineType"
+   },
+   {
+    "type": "float",
+    "name": "lineStyle"
+   }
+  ],
+  "channels": [
+   0,
+   2,
+   5,
+   7
+  ]
+ },
+ {
+  "filename": "layer-mix",
+  "effects": [
+   "Layer Mix (archived)"
+  ],
+  "effectIds": [
+   "layer-mix"
+  ],
+  "category": "Overlay",
+  "archived": true,
+  "shader": "shaders/layer-mix.glsl",
+  "gipsVersion": null,
+  "lines": 324,
+  "bytes": 12307,
+  "uniforms": [
+   {
+    "type": "int",
+    "name": "d_texture"
+   },
+   {
+    "type": "int",
+    "name": "fit"
+   },
+   {
+    "type": "float",
+    "name": "textureScale"
+   },
+   {
+    "type": "int",
+    "name": "blendChannel"
+   },
+   {
+    "type": "float",
+    "name": "currentLayerMin"
+   },
+   {
+    "type": "float",
+    "name": "currentLayerMax"
+   },
+   {
+    "type": "float",
+    "name": "currentMinShoulder"
+   },
+   {
+    "type": "float",
+    "name": "currentMaxShoulder"
+   },
+   {
+    "type": "float",
+    "name": "underlyingMin"
+   },
+   {
+    "type": "float",
+    "name": "underlyingMax"
+   },
+   {
+    "type": "float",
+    "name": "underlyingMinShoulder"
+   },
+   {
+    "type": "float",
+    "name": "underlyingMaxShoulder"
+   },
+   {
+    "type": "float",
+    "name": "opacity"
+   },
+   {
+    "type": "int",
+    "name": "blendMode"
+   }
+  ],
+  "channels": [
+   0,
+   2
+  ]
+ },
+ {
+  "filename": "layer-mix-curve",
+  "effects": [
+   "Layer Mix"
+  ],
+  "effectIds": [
+   "layer-mix-curve"
+  ],
+  "category": "Overlay",
+  "archived": false,
+  "shader": "shaders/layer-mix-curve.glsl",
+  "gipsVersion": null,
+  "lines": 501,
+  "bytes": 16028,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "int",
+    "name": "d_texture"
+   },
+   {
+    "type": "int",
+    "name": "fit"
+   },
+   {
+    "type": "int",
+    "name": "blendMode"
+   },
+   {
+    "type": "float",
+    "name": "opacity"
+   },
+   {
+    "type": "float",
+    "name": "textureScale"
+   },
+   {
+    "type": "float",
+    "name": "textureRotation"
+   },
+   {
+    "type": "float",
+    "name": "d_texture_curve"
+   },
+   {
+    "type": "int",
+    "name": "blendChannel"
+   },
+   {
+    "type": "float",
+    "name": "d_current_curve"
+   },
+   {
+    "type": "float",
+    "name": "d_underlying_curve"
+   },
+   {
+    "type": "int",
+    "name": "keyEnabled"
+   },
+   {
+    "type": "vec3",
+    "name": "keyColor"
+   },
+   {
+    "type": "float",
+    "name": "keyTolerance"
+   },
+   {
+    "type": "float",
+    "name": "keySoftness"
+   },
+   {
+    "type": "float",
+    "name": "keyDespill"
+   },
+   {
+    "type": "int",
+    "name": "matteSource"
+   },
+   {
+    "type": "int",
+    "name": "invertMatte"
+   }
+  ],
+  "channels": [
+   0,
+   2,
+   3,
+   5,
+   6
+  ]
+ },
+ {
+  "filename": "noise",
+  "effects": [
+   "Noise"
+  ],
+  "effectIds": [
+   "noise"
+  ],
+  "category": "Overlay",
+  "archived": false,
+  "shader": "shaders/noise.glsl",
+  "gipsVersion": 1,
+  "lines": 224,
+  "bytes": 5381,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "strength"
+   },
+   {
+    "type": "float",
+    "name": "grainSize"
+   },
+   {
+    "type": "float",
+    "name": "minGrain"
+   },
+   {
+    "type": "float",
+    "name": "chroma"
+   },
+   {
+    "type": "float",
+    "name": "shadowWeight"
+   },
+   {
+    "type": "float",
+    "name": "midWeight"
+   },
+   {
+    "type": "float",
+    "name": "highlightWeight"
+   },
+   {
+    "type": "float",
+    "name": "grainSpeed"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "text",
+  "effects": [
+   "Text"
+  ],
+  "effectIds": [
+   "text"
+  ],
+  "category": "Overlay",
+  "archived": false,
+  "shader": "shaders/text.glsl",
+  "gipsVersion": null,
+  "lines": 337,
+  "bytes": 11364,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "text_content"
+   },
+   {
+    "type": "float",
+    "name": "font_family"
+   },
+   {
+    "type": "float",
+    "name": "italic"
+   },
+   {
+    "type": "int",
+    "name": "align"
+   },
+   {
+    "type": "vec2",
+    "name": "position"
+   },
+   {
+    "type": "vec2",
+    "name": "js_boxSize"
+   },
+   {
+    "type": "vec2",
+    "name": "js_texSize"
+   },
+   {
+    "type": "float",
+    "name": "fontSize"
+   },
+   {
+    "type": "float",
+    "name": "rotation"
+   },
+   {
+    "type": "float",
+    "name": "lineHeight"
+   },
+   {
+    "type": "float",
+    "name": "letterSpacing"
+   },
+   {
+    "type": "vec3",
+    "name": "textColor"
+   },
+   {
+    "type": "float",
+    "name": "opacity"
+   },
+   {
+    "type": "float",
+    "name": "strokeWidth"
+   },
+   {
+    "type": "vec3",
+    "name": "strokeColor"
+   },
+   {
+    "type": "int",
+    "name": "blendMode"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0,
+   2
+  ]
+ },
+ {
+  "filename": "bevel-1",
+  "effects": [
+   "Bevel"
+  ],
+  "effectIds": [
+   [
+    "bevel-1",
+    "bevel-2",
+    "bevel-3",
+    "bevel-4"
+   ]
+  ],
+  "category": "Print",
+  "archived": false,
+  "shader": "shaders/bevel-1.glsl",
+  "gipsVersion": null,
+  "lines": 124,
+  "bytes": 2936,
+  "uniforms": [
+   {
+    "type": "int",
+    "name": "maskSource"
+   },
+   {
+    "type": "float",
+    "name": "threshold"
+   },
+   {
+    "type": "int",
+    "name": "maskInvert"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "bevel-2",
+  "effects": [
+   "Bevel"
+  ],
+  "effectIds": [
+   [
+    "bevel-1",
+    "bevel-2",
+    "bevel-3",
+    "bevel-4"
+   ]
+  ],
+  "category": "Print",
+  "archived": false,
+  "shader": "shaders/bevel-2.glsl",
+  "gipsVersion": null,
+  "lines": 118,
+  "bytes": 2538,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "bevelWidth"
+   },
+   {
+    "type": "float",
+    "name": "processRes"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "bevel-3",
+  "effects": [
+   "Bevel"
+  ],
+  "effectIds": [
+   [
+    "bevel-1",
+    "bevel-2",
+    "bevel-3",
+    "bevel-4"
+   ]
+  ],
+  "category": "Print",
+  "archived": false,
+  "shader": "shaders/bevel-3.glsl",
+  "gipsVersion": null,
+  "lines": 80,
+  "bytes": 1780,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "bevelWidth"
+   },
+   {
+    "type": "float",
+    "name": "processRes"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "bevel-4",
+  "effects": [
+   "Bevel"
+  ],
+  "effectIds": [
+   [
+    "bevel-1",
+    "bevel-2",
+    "bevel-3",
+    "bevel-4"
+   ]
+  ],
+  "category": "Print",
+  "archived": false,
+  "shader": "shaders/bevel-4.glsl",
+  "gipsVersion": null,
+  "lines": 681,
+  "bytes": 19165,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "bevelWidth"
+   },
+   {
+    "type": "float",
+    "name": "bevelHeight"
+   },
+   {
+    "type": "int",
+    "name": "direction"
+   },
+   {
+    "type": "float",
+    "name": "profilePreset"
+   },
+   {
+    "type": "float",
+    "name": "processRes"
+   },
+   {
+    "type": "int",
+    "name": "matcapIndex"
+   },
+   {
+    "type": "vec2",
+    "name": "lightDirection"
+   },
+   {
+    "type": "int",
+    "name": "mode"
+   },
+   {
+    "type": "float",
+    "name": "amount"
+   },
+   {
+    "type": "float",
+    "name": "interiorMix"
+   },
+   {
+    "type": "float",
+    "name": "exteriorMix"
+   }
+  ],
+  "channels": [
+   0,
+   5,
+   7
+  ]
+ },
+ {
+  "filename": "emboss",
+  "effects": [
+   "Emboss"
+  ],
+  "effectIds": [
+   "emboss"
+  ],
+  "category": "Print",
+  "archived": false,
+  "shader": "shaders/emboss.glsl",
+  "gipsVersion": null,
+  "lines": 661,
+  "bytes": 16282,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "scale"
+   },
+   {
+    "type": "int",
+    "name": "matcapIndex"
+   },
+   {
+    "type": "vec2",
+    "name": "uPose"
+   },
+   {
+    "type": "vec2",
+    "name": "uSpin"
+   },
+   {
+    "type": "vec2",
+    "name": "shadowVector"
+   },
+   {
+    "type": "float",
+    "name": "lockShadowToRotation"
+   },
+   {
+    "type": "float",
+    "name": "shadowStrength"
+   },
+   {
+    "type": "float",
+    "name": "shadowBlur"
+   },
+   {
+    "type": "float",
+    "name": "highlightStrength"
+   },
+   {
+    "type": "float",
+    "name": "highlightDistance"
+   },
+   {
+    "type": "float",
+    "name": "gradientStrength"
+   },
+   {
+    "type": "float",
+    "name": "depthDarkening"
+   },
+   {
+    "type": "float",
+    "name": "iTimelineTime"
+   }
+  ],
+  "channels": [
+   0,
+   5
+  ]
+ },
+ {
+  "filename": "halftone-screen",
+  "effects": [
+   "Halftone screen (archived)"
+  ],
+  "effectIds": [
+   "halftone-screen"
+  ],
+  "category": "Print",
+  "archived": true,
+  "shader": "shaders/halftone-screen.glsl",
+  "gipsVersion": 1,
+  "lines": 76,
+  "bytes": 2489,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "dot_scale"
+   },
+   {
+    "type": "float",
+    "name": "smoothness"
+   },
+   {
+    "type": "vec4",
+    "name": "angles"
+   },
+   {
+    "type": "float",
+    "name": "cmykEnabled"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "halftone-screen-v2",
+  "effects": [
+   "Halftone screen (archived)"
+  ],
+  "effectIds": [
+   "halftone-screen-v2"
+  ],
+  "category": "Print",
+  "archived": true,
+  "shader": "shaders/halftone-screen-v2.glsl",
+  "gipsVersion": null,
+  "lines": 380,
+  "bytes": 12964,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "uPatternType"
+   },
+   {
+    "type": "float",
+    "name": "uHalftoneFreq"
+   },
+   {
+    "type": "float",
+    "name": "uRoughness"
+   },
+   {
+    "type": "float",
+    "name": "uFuzziness"
+   },
+   {
+    "type": "float",
+    "name": "uPaperNoise"
+   },
+   {
+    "type": "float",
+    "name": "uInkNoise"
+   },
+   {
+    "type": "float",
+    "name": "uInkAmount"
+   },
+   {
+    "type": "float",
+    "name": "uCyanAngle"
+   },
+   {
+    "type": "float",
+    "name": "uMagentaAngle"
+   },
+   {
+    "type": "float",
+    "name": "uYellowAngle"
+   },
+   {
+    "type": "float",
+    "name": "uBlackAngle"
+   },
+   {
+    "type": "float",
+    "name": "uCyanEnabled"
+   },
+   {
+    "type": "float",
+    "name": "uMagentaEnabled"
+   },
+   {
+    "type": "float",
+    "name": "uYellowEnabled"
+   },
+   {
+    "type": "float",
+    "name": "uBlackEnabled"
+   },
+   {
+    "type": "vec2",
+    "name": "uCyanDisplace"
+   },
+   {
+    "type": "vec2",
+    "name": "uMagentaDisplace"
+   },
+   {
+    "type": "vec2",
+    "name": "uYellowDisplace"
+   },
+   {
+    "type": "vec2",
+    "name": "uBlackDisplace"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "halftone-screen-v3",
+  "effects": [
+   "Halftone screen"
+  ],
+  "effectIds": [
+   "halftone-screen-v3"
+  ],
+  "category": "Print",
+  "archived": false,
+  "shader": "shaders/halftone-screen-v3.glsl",
+  "gipsVersion": null,
+  "lines": 617,
+  "bytes": 19188,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "int",
+    "name": "uPattern"
+   },
+   {
+    "type": "float",
+    "name": "uFrequency"
+   },
+   {
+    "type": "vec3",
+    "name": "uPaperColor"
+   },
+   {
+    "type": "float",
+    "name": "uBlackGen"
+   },
+   {
+    "type": "float",
+    "name": "uInkLimit"
+   },
+   {
+    "type": "float",
+    "name": "uDotGain"
+   },
+   {
+    "type": "float",
+    "name": "uInkDensity"
+   },
+   {
+    "type": "float",
+    "name": "uRoughness"
+   },
+   {
+    "type": "float",
+    "name": "uSeed"
+   },
+   {
+    "type": "float",
+    "name": "uInk1On"
+   },
+   {
+    "type": "int",
+    "name": "uInk1Color"
+   },
+   {
+    "type": "float",
+    "name": "uInk1Angle"
+   },
+   {
+    "type": "vec2",
+    "name": "uInk1Shift"
+   },
+   {
+    "type": "float",
+    "name": "uInk2On"
+   },
+   {
+    "type": "int",
+    "name": "uInk2Color"
+   },
+   {
+    "type": "float",
+    "name": "uInk2Angle"
+   },
+   {
+    "type": "vec2",
+    "name": "uInk2Shift"
+   },
+   {
+    "type": "float",
+    "name": "uInk3On"
+   },
+   {
+    "type": "int",
+    "name": "uInk3Color"
+   },
+   {
+    "type": "float",
+    "name": "uInk3Angle"
+   },
+   {
+    "type": "vec2",
+    "name": "uInk3Shift"
+   },
+   {
+    "type": "float",
+    "name": "uInk4On"
+   },
+   {
+    "type": "int",
+    "name": "uInk4Color"
+   },
+   {
+    "type": "float",
+    "name": "uInk4Angle"
+   },
+   {
+    "type": "vec2",
+    "name": "uInk4Shift"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "ink-bleed",
+  "effects": [
+   "Ink bleed"
+  ],
+  "effectIds": [
+   "ink-bleed"
+  ],
+  "category": "Print",
+  "archived": false,
+  "shader": "shaders/ink-bleed.glsl",
+  "gipsVersion": null,
+  "lines": 305,
+  "bytes": 7626,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "amount"
+   },
+   {
+    "type": "float",
+    "name": "decay"
+   },
+   {
+    "type": "float",
+    "name": "intensity"
+   },
+   {
+    "type": "vec2",
+    "name": "spreadDir"
+   },
+   {
+    "type": "float",
+    "name": "noiseSize"
+   },
+   {
+    "type": "float",
+    "name": "grainAmount"
+   },
+   {
+    "type": "float",
+    "name": "grainSize"
+   },
+   {
+    "type": "int",
+    "name": "d_maskTexture"
+   },
+   {
+    "type": "float",
+    "name": "d_curve"
+   },
+   {
+    "type": "float",
+    "name": "maskStrength"
+   },
+   {
+    "type": "int",
+    "name": "showMask"
+   },
+   {
+    "type": "float",
+    "name": "flushTimerSec"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0,
+   2,
+   3,
+   5
+  ]
+ },
+ {
+  "filename": "paper-cutout",
+  "effects": [
+   "Paper cutout"
+  ],
+  "effectIds": [
+   "paper-cutout"
+  ],
+  "category": "Print",
+  "archived": false,
+  "shader": "shaders/paper-cutout.glsl",
+  "gipsVersion": null,
+  "lines": 460,
+  "bytes": 12567,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "columns"
+   },
+   {
+    "type": "float",
+    "name": "rows"
+   },
+   {
+    "type": "float",
+    "name": "missing"
+   },
+   {
+    "type": "float",
+    "name": "global_seed"
+   },
+   {
+    "type": "float",
+    "name": "rotation"
+   },
+   {
+    "type": "float",
+    "name": "size_var"
+   },
+   {
+    "type": "float",
+    "name": "width_var"
+   },
+   {
+    "type": "float",
+    "name": "height_var"
+   },
+   {
+    "type": "float",
+    "name": "uv_shift"
+   },
+   {
+    "type": "float",
+    "name": "color_var"
+   },
+   {
+    "type": "float",
+    "name": "tear_size"
+   },
+   {
+    "type": "float",
+    "name": "chunk_size"
+   },
+   {
+    "type": "float",
+    "name": "roughness"
+   },
+   {
+    "type": "float",
+    "name": "edge_width"
+   },
+   {
+    "type": "float",
+    "name": "unevenness"
+   },
+   {
+    "type": "float",
+    "name": "shadow"
+   },
+   {
+    "type": "float",
+    "name": "bg_image"
+   },
+   {
+    "type": "vec3",
+    "name": "bg_color"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "paper-scan",
+  "effects": [
+   "Paper scan"
+  ],
+  "effectIds": [
+   "paper-scan"
+  ],
+  "category": "Print",
+  "archived": false,
+  "shader": "shaders/paper-scan.glsl",
+  "gipsVersion": null,
+  "lines": 243,
+  "bytes": 4994,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "int",
+    "name": "textureMode"
+   },
+   {
+    "type": "float",
+    "name": "opacity"
+   },
+   {
+    "type": "float",
+    "name": "texScale"
+   },
+   {
+    "type": "float",
+    "name": "brightness"
+   },
+   {
+    "type": "float",
+    "name": "contrast"
+   },
+   {
+    "type": "float",
+    "name": "noiseIntensity"
+   },
+   {
+    "type": "float",
+    "name": "noiseScale"
+   }
+  ],
+  "channels": [
+   0,
+   5,
+   6
+  ]
+ },
+ {
+  "filename": "paper-texture-1",
+  "effects": [
+   "Paper texture"
+  ],
+  "effectIds": [
+   [
+    "paper-texture-1",
+    "paper-texture-2"
+   ]
+  ],
+  "category": "Print",
+  "archived": false,
+  "shader": "shaders/paper-texture-1.glsl",
+  "gipsVersion": null,
+  "lines": 825,
+  "bytes": 26006,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec3",
+    "name": "paper_color"
+   },
+   {
+    "type": "float",
+    "name": "ink_amount"
+   },
+   {
+    "type": "float",
+    "name": "paper_size"
+   },
+   {
+    "type": "float",
+    "name": "grain_angle"
+   },
+   {
+    "type": "float",
+    "name": "paper_seed"
+   },
+   {
+    "type": "float",
+    "name": "fiber_length"
+   },
+   {
+    "type": "float",
+    "name": "fiber_width"
+   },
+   {
+    "type": "float",
+    "name": "width_range"
+   },
+   {
+    "type": "float",
+    "name": "thin_share"
+   },
+   {
+    "type": "float",
+    "name": "fiber_curl"
+   },
+   {
+    "type": "float",
+    "name": "fine_count"
+   },
+   {
+    "type": "float",
+    "name": "fiber_tone"
+   },
+   {
+    "type": "float",
+    "name": "fiber_cover"
+   },
+   {
+    "type": "float",
+    "name": "fiber_spread"
+   },
+   {
+    "type": "float",
+    "name": "clouds"
+   },
+   {
+    "type": "float",
+    "name": "cloud_size"
+   },
+   {
+    "type": "float",
+    "name": "mottle"
+   },
+   {
+    "type": "float",
+    "name": "fiber_height"
+   },
+   {
+    "type": "float",
+    "name": "softness"
+   },
+   {
+    "type": "float",
+    "name": "colored_fibers"
+   },
+   {
+    "type": "float",
+    "name": "colored_length"
+   },
+   {
+    "type": "vec3",
+    "name": "fiber_color"
+   },
+   {
+    "type": "float",
+    "name": "color_variety"
+   },
+   {
+    "type": "int",
+    "name": "pattern"
+   },
+   {
+    "type": "float",
+    "name": "pattern_size"
+   },
+   {
+    "type": "float",
+    "name": "pattern_depth"
+   },
+   {
+    "type": "float",
+    "name": "felt_height"
+   },
+   {
+    "type": "float",
+    "name": "felt_size"
+   },
+   {
+    "type": "float",
+    "name": "cockle"
+   },
+   {
+    "type": "float",
+    "name": "coating"
+   },
+   {
+    "type": "float",
+    "name": "calender"
+   },
+   {
+    "type": "float",
+    "name": "ink_texture"
+   },
+   {
+    "type": "float",
+    "name": "feathering"
+   },
+   {
+    "type": "float",
+    "name": "grain_deform"
+   },
+   {
+    "type": "float",
+    "name": "absorbency"
+   },
+   {
+    "type": "float",
+    "name": "light_angle"
+   },
+   {
+    "type": "float",
+    "name": "light_height"
+   },
+   {
+    "type": "float",
+    "name": "shading"
+   },
+   {
+    "type": "float",
+    "name": "sheen"
+   },
+   {
+    "type": "float",
+    "name": "ink_sheen"
+   },
+   {
+    "type": "float",
+    "name": "fiber_taper"
+   },
+   {
+    "type": "float",
+    "name": "fiber_drape"
+   },
+   {
+    "type": "float",
+    "name": "fine_size"
+   },
+   {
+    "type": "float",
+    "name": "fine_relief"
+   },
+   {
+    "type": "float",
+    "name": "fine_width"
+   }
+  ],
+  "channels": []
+ },
+ {
+  "filename": "paper-texture-2",
+  "effects": [
+   "Paper texture"
+  ],
+  "effectIds": [
+   [
+    "paper-texture-1",
+    "paper-texture-2"
+   ]
+  ],
+  "category": "Print",
+  "archived": false,
+  "shader": "shaders/paper-texture-2.glsl",
+  "gipsVersion": null,
+  "lines": 565,
+  "bytes": 15093,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec3",
+    "name": "paper_color"
+   },
+   {
+    "type": "float",
+    "name": "ink_amount"
+   },
+   {
+    "type": "float",
+    "name": "paper_size"
+   },
+   {
+    "type": "float",
+    "name": "grain_angle"
+   },
+   {
+    "type": "float",
+    "name": "paper_seed"
+   },
+   {
+    "type": "float",
+    "name": "fiber_tone"
+   },
+   {
+    "type": "float",
+    "name": "cloud_size"
+   },
+   {
+    "type": "float",
+    "name": "mottle"
+   },
+   {
+    "type": "float",
+    "name": "fiber_height"
+   },
+   {
+    "type": "vec3",
+    "name": "fiber_color"
+   },
+   {
+    "type": "float",
+    "name": "color_variety"
+   },
+   {
+    "type": "int",
+    "name": "pattern"
+   },
+   {
+    "type": "float",
+    "name": "pattern_size"
+   },
+   {
+    "type": "float",
+    "name": "pattern_depth"
+   },
+   {
+    "type": "float",
+    "name": "felt_height"
+   },
+   {
+    "type": "float",
+    "name": "felt_size"
+   },
+   {
+    "type": "float",
+    "name": "coating"
+   },
+   {
+    "type": "float",
+    "name": "calender"
+   },
+   {
+    "type": "float",
+    "name": "ink_texture"
+   },
+   {
+    "type": "float",
+    "name": "feathering"
+   },
+   {
+    "type": "float",
+    "name": "grain_deform"
+   },
+   {
+    "type": "float",
+    "name": "absorbency"
+   },
+   {
+    "type": "float",
+    "name": "light_angle"
+   },
+   {
+    "type": "float",
+    "name": "light_height"
+   },
+   {
+    "type": "float",
+    "name": "shading"
+   },
+   {
+    "type": "float",
+    "name": "sheen"
+   },
+   {
+    "type": "float",
+    "name": "ink_sheen"
+   }
+  ],
+  "channels": [
+   0,
+   7
+  ]
+ },
+ {
+  "filename": "risograph",
+  "effects": [
+   "Risograph"
+  ],
+  "effectIds": [
+   "risograph"
+  ],
+  "category": "Print",
+  "archived": false,
+  "shader": "shaders/risograph.glsl",
+  "gipsVersion": null,
+  "lines": 312,
+  "bytes": 11302,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "vec3",
+    "name": "u_paperColor"
+   },
+   {
+    "type": "float",
+    "name": "u_grainScale"
+   },
+   {
+    "type": "float",
+    "name": "u_grainOpacity"
+   },
+   {
+    "type": "float",
+    "name": "u_grainSoftness"
+   },
+   {
+    "type": "float",
+    "name": "u_grainContrast"
+   },
+   {
+    "type": "float",
+    "name": "u_ch1_on"
+   },
+   {
+    "type": "int",
+    "name": "u_ch1_ink"
+   },
+   {
+    "type": "vec3",
+    "name": "u_ch1_bwA"
+   },
+   {
+    "type": "vec3",
+    "name": "u_ch1_bwB"
+   },
+   {
+    "type": "vec2",
+    "name": "u_ch1_reg"
+   },
+   {
+    "type": "float",
+    "name": "u_ch2_on"
+   },
+   {
+    "type": "int",
+    "name": "u_ch2_ink"
+   },
+   {
+    "type": "vec3",
+    "name": "u_ch2_bwA"
+   },
+   {
+    "type": "vec3",
+    "name": "u_ch2_bwB"
+   },
+   {
+    "type": "vec2",
+    "name": "u_ch2_reg"
+   },
+   {
+    "type": "float",
+    "name": "u_ch3_on"
+   },
+   {
+    "type": "int",
+    "name": "u_ch3_ink"
+   },
+   {
+    "type": "vec3",
+    "name": "u_ch3_bwA"
+   },
+   {
+    "type": "vec3",
+    "name": "u_ch3_bwB"
+   },
+   {
+    "type": "vec2",
+    "name": "u_ch3_reg"
+   },
+   {
+    "type": "float",
+    "name": "u_ch4_on"
+   },
+   {
+    "type": "int",
+    "name": "u_ch4_ink"
+   },
+   {
+    "type": "vec3",
+    "name": "u_ch4_bwA"
+   },
+   {
+    "type": "vec3",
+    "name": "u_ch4_bwB"
+   },
+   {
+    "type": "vec2",
+    "name": "u_ch4_reg"
+   }
+  ],
+  "channels": [
+   0,
+   2
+  ]
+ },
+ {
+  "filename": "apple-ii",
+  "effects": [
+   "Apple II"
+  ],
+  "effectIds": [
+   "apple-ii"
+  ],
+  "category": "Retro",
+  "archived": false,
+  "shader": "shaders/apple-ii.glsl",
+  "gipsVersion": 1,
+  "lines": 336,
+  "bytes": 8514,
+  "uniforms": [
+   {
+    "type": "int",
+    "name": "mode"
+   },
+   {
+    "type": "int",
+    "name": "screen_43"
+   },
+   {
+    "type": "float",
+    "name": "exposure"
+   },
+   {
+    "type": "float",
+    "name": "color_drive"
+   },
+   {
+    "type": "float",
+    "name": "dither"
+   },
+   {
+    "type": "int",
+    "name": "dither_mode"
+   },
+   {
+    "type": "float",
+    "name": "luma_bw"
+   },
+   {
+    "type": "float",
+    "name": "chroma_bw"
+   },
+   {
+    "type": "float",
+    "name": "tint"
+   },
+   {
+    "type": "float",
+    "name": "saturation"
+   },
+   {
+    "type": "float",
+    "name": "crt_gamma"
+   },
+   {
+    "type": "vec3",
+    "name": "phosphor"
+   },
+   {
+    "type": "float",
+    "name": "scanline"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "ascii",
+  "effects": [
+   "ASCII"
+  ],
+  "effectIds": [
+   "ascii"
+  ],
+  "category": "Retro",
+  "archived": false,
+  "shader": "shaders/ascii.glsl",
+  "gipsVersion": null,
+  "lines": 387,
+  "bytes": 8438,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "int",
+    "name": "charSet"
+   },
+   {
+    "type": "float",
+    "name": "gridDensity"
+   },
+   {
+    "type": "float",
+    "name": "tileAspectRatio"
+   },
+   {
+    "type": "vec3",
+    "name": "charColor"
+   },
+   {
+    "type": "vec3",
+    "name": "bgColor"
+   },
+   {
+    "type": "float",
+    "name": "invert"
+   },
+   {
+    "type": "float",
+    "name": "contrast"
+   },
+   {
+    "type": "float",
+    "name": "cutDarks"
+   },
+   {
+    "type": "float",
+    "name": "cutLights"
+   },
+   {
+    "type": "float",
+    "name": "overlayOnImage"
+   }
+  ],
+  "channels": [
+   0,
+   5
+  ]
+ },
+ {
+  "filename": "crt-screen",
+  "effects": [
+   "CRT screen"
+  ],
+  "effectIds": [
+   "crt-screen"
+  ],
+  "category": "Retro",
+  "archived": false,
+  "shader": "shaders/crt-screen.glsl",
+  "gipsVersion": 1,
+  "lines": 191,
+  "bytes": 4422,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "distance"
+   },
+   {
+    "type": "float",
+    "name": "curvature"
+   },
+   {
+    "type": "float",
+    "name": "bezel"
+   },
+   {
+    "type": "float",
+    "name": "vignette"
+   },
+   {
+    "type": "vec3",
+    "name": "bg"
+   },
+   {
+    "type": "float",
+    "name": "bgOpacity"
+   },
+   {
+    "type": "float",
+    "name": "gridEn"
+   },
+   {
+    "type": "float",
+    "name": "density"
+   },
+   {
+    "type": "float",
+    "name": "dotSize"
+   },
+   {
+    "type": "float",
+    "name": "dotSmooth"
+   },
+   {
+    "type": "float",
+    "name": "gamma"
+   },
+   {
+    "type": "float",
+    "name": "gain"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "dither",
+  "effects": [
+   "Dither (archived)"
+  ],
+  "effectIds": [
+   "dither"
+  ],
+  "category": "Retro",
+  "archived": true,
+  "shader": "shaders/dither.glsl",
+  "gipsVersion": 1,
+  "lines": 75,
+  "bytes": 2721,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "color_levels"
+   },
+   {
+    "type": "float",
+    "name": "dithering"
+   },
+   {
+    "type": "float",
+    "name": "randomness"
+   },
+   {
+    "type": "float",
+    "name": "gamma_correction"
+   },
+   {
+    "type": "float",
+    "name": "gamma"
+   },
+   {
+    "type": "float",
+    "name": "pixelStep"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "dither-pro",
+  "effects": [
+   "Dither (archived v2)"
+  ],
+  "effectIds": [
+   "dither-pro"
+  ],
+  "category": "Retro",
+  "archived": true,
+  "shader": "shaders/dither-pro.glsl",
+  "gipsVersion": null,
+  "lines": 697,
+  "bytes": 26948,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "pattern_type"
+   },
+   {
+    "type": "float",
+    "name": "palette_type"
+   },
+   {
+    "type": "float",
+    "name": "color_count"
+   },
+   {
+    "type": "float",
+    "name": "distance_mode"
+   },
+   {
+    "type": "float",
+    "name": "dither_strength"
+   },
+   {
+    "type": "float",
+    "name": "gamma"
+   },
+   {
+    "type": "float",
+    "name": "pixelStep"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "dither-v3",
+  "effects": [
+   "Dither"
+  ],
+  "effectIds": [
+   "dither-v3"
+  ],
+  "category": "Retro",
+  "archived": false,
+  "shader": "shaders/dither-v3.glsl",
+  "gipsVersion": null,
+  "lines": 871,
+  "bytes": 30448,
+  "uniforms": [
+   {
+    "type": "float",
+    "name": "pattern_type"
+   },
+   {
+    "type": "float",
+    "name": "palette_type"
+   },
+   {
+    "type": "float",
+    "name": "palette_editor"
+   },
+   {
+    "type": "vec3",
+    "name": "js_palette"
+   },
+   {
+    "type": "float",
+    "name": "color_count"
+   },
+   {
+    "type": "float",
+    "name": "distance_mode"
+   },
+   {
+    "type": "float",
+    "name": "dither_strength"
+   },
+   {
+    "type": "float",
+    "name": "gamma"
+   },
+   {
+    "type": "float",
+    "name": "pixelStep"
+   },
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "led-screen",
+  "effects": [
+   "LED screen"
+  ],
+  "effectIds": [
+   "led-screen"
+  ],
+  "category": "Retro",
+  "archived": false,
+  "shader": "shaders/led-screen.glsl",
+  "gipsVersion": 1,
+  "lines": 162,
+  "bytes": 3373,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "logScale"
+   },
+   {
+    "type": "float",
+    "name": "gap"
+   },
+   {
+    "type": "float",
+    "name": "blur"
+   },
+   {
+    "type": "float",
+    "name": "ledMode"
+   },
+   {
+    "type": "float",
+    "name": "transparent"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "macpaint",
+  "effects": [
+   "MacPaint"
+  ],
+  "effectIds": [
+   "macpaint"
+  ],
+  "category": "Retro",
+  "archived": false,
+  "shader": "shaders/macpaint.glsl",
+  "gipsVersion": null,
+  "lines": 472,
+  "bytes": 12330,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "int",
+    "name": "slots"
+   },
+   {
+    "type": "int",
+    "name": "slots_hi"
+   },
+   {
+    "type": "float",
+    "name": "bitmap_width"
+   },
+   {
+    "type": "float",
+    "name": "threshold"
+   },
+   {
+    "type": "float",
+    "name": "contrast"
+   },
+   {
+    "type": "float",
+    "name": "grain"
+   },
+   {
+    "type": "float",
+    "name": "smoothing"
+   },
+   {
+    "type": "float",
+    "name": "sharpen"
+   },
+   {
+    "type": "float",
+    "name": "radius"
+   },
+   {
+    "type": "int",
+    "name": "edge_mode"
+   },
+   {
+    "type": "float",
+    "name": "edge_threshold"
+   },
+   {
+    "type": "float",
+    "name": "edge_width"
+   },
+   {
+    "type": "vec3",
+    "name": "ink_color"
+   },
+   {
+    "type": "vec3",
+    "name": "paper_color"
+   },
+   {
+    "type": "float",
+    "name": "blend"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "ntsc-1",
+  "effects": [
+   "NTSC"
+  ],
+  "effectIds": [
+   [
+    "ntsc-1",
+    "ntsc-2",
+    "ntsc-3"
+   ]
+  ],
+  "category": "Retro",
+  "archived": false,
+  "shader": "shaders/ntsc-1.glsl",
+  "gipsVersion": null,
+  "lines": 366,
+  "bytes": 9338,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "int",
+    "name": "WINDOW_RADIUS"
+   },
+   {
+    "type": "float",
+    "name": "NTSC_SCALE"
+   },
+   {
+    "type": "float",
+    "name": "NOISE_STRENGTH"
+   },
+   {
+    "type": "float",
+    "name": "SATURATION"
+   },
+   {
+    "type": "float",
+    "name": "WINDOW_BIAS"
+   },
+   {
+    "type": "float",
+    "name": "YLOWPASS_WAVELENGTH"
+   },
+   {
+    "type": "float",
+    "name": "ILOWPASS_WAVELENGTH"
+   },
+   {
+    "type": "float",
+    "name": "QLOWPASS_WAVELENGTH"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "ntsc-2",
+  "effects": [
+   "NTSC"
+  ],
+  "effectIds": [
+   [
+    "ntsc-1",
+    "ntsc-2",
+    "ntsc-3"
+   ]
+  ],
+  "category": "Retro",
+  "archived": false,
+  "shader": "shaders/ntsc-2.glsl",
+  "gipsVersion": null,
+  "lines": 191,
+  "bytes": 3326,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "int",
+    "name": "WINDOW_RADIUS"
+   },
+   {
+    "type": "float",
+    "name": "WINDOW_BIAS"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "ntsc-3",
+  "effects": [
+   "NTSC"
+  ],
+  "effectIds": [
+   [
+    "ntsc-1",
+    "ntsc-2",
+    "ntsc-3"
+   ]
+  ],
+  "category": "Retro",
+  "archived": false,
+  "shader": "shaders/ntsc-3.glsl",
+  "gipsVersion": null,
+  "lines": 276,
+  "bytes": 5711,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "int",
+    "name": "WINDOW_RADIUS"
+   },
+   {
+    "type": "float",
+    "name": "NTSC_SCALE"
+   },
+   {
+    "type": "float",
+    "name": "NOISE_STRENGTH"
+   },
+   {
+    "type": "float",
+    "name": "SATURATION"
+   },
+   {
+    "type": "float",
+    "name": "WINDOW_BIAS"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ },
+ {
+  "filename": "vhs",
+  "effects": [
+   "VHS"
+  ],
+  "effectIds": [
+   "vhs"
+  ],
+  "category": "Retro",
+  "archived": false,
+  "shader": "shaders/vhs.glsl",
+  "gipsVersion": null,
+  "lines": 371,
+  "bytes": 11139,
+  "uniforms": [
+   {
+    "type": "vec2",
+    "name": "iSrcResolution"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowOffset"
+   },
+   {
+    "type": "vec2",
+    "name": "iWindowSize"
+   },
+   {
+    "type": "float",
+    "name": "internalWidth"
+   },
+   {
+    "type": "float",
+    "name": "distortion"
+   },
+   {
+    "type": "float",
+    "name": "colorBleed"
+   },
+   {
+    "type": "float",
+    "name": "tapeWave"
+   },
+   {
+    "type": "float",
+    "name": "tapeCrease"
+   },
+   {
+    "type": "float",
+    "name": "tracking"
+   },
+   {
+    "type": "float",
+    "name": "verticalJump"
+   },
+   {
+    "type": "float",
+    "name": "creaseSparkle"
+   },
+   {
+    "type": "float",
+    "name": "acBeat"
+   },
+   {
+    "type": "float",
+    "name": "chromaNoise"
+   },
+   {
+    "type": "float",
+    "name": "saturation"
+   },
+   {
+    "type": "float",
+    "name": "yiqShift"
+   },
+   {
+    "type": "float",
+    "name": "colorUnderMix"
+   },
+   {
+    "type": "float",
+    "name": "lumaBandwidth"
+   },
+   {
+    "type": "float",
+    "name": "chromaDelay"
+   },
+   {
+    "type": "float",
+    "name": "sharpening"
+   }
+  ],
+  "channels": [
+   0
+  ]
+ }
+]

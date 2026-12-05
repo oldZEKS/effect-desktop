@@ -13,7 +13,9 @@ to PNG/JPEG/WebP/MP4/WebM.
 - 9 categories: Adjust 11, Color 5, Film 11, Retro 10, Glitch 9, Print 10,
   Blur 12, Distort 19, Overlay 5
 - 134 community presets, each an effect graph snapshot serialized as JSON
-- 87 GLSL sources, 477 KB total, in `public/effects/<Group>/<name>.glsl`
+- 135 shader files for those 92 effects (multi-pass effects are comma lists in
+  `effects.json`, e.g. `"filename": "thermal-1,thermal-2,thermal-3"`)
+- 960 KB of plaintext GLSL, in `port/shaders/`
 
 ## Runtime pieces
 
@@ -75,11 +77,50 @@ The unit of work. An ordered array of these is the whole edit state.
 twice. Tags come from `public/api-presets-tags.json`:
 Print & Paper 15, Drawing & Painting 11, Y2K 11, Film & Tv 6.
 
-### Shaders — `public/effects/<Group>/<name>.glsl`
+### Shaders — `port/shaders/<filename>.glsl`
 
-GLSL ES 3.00 (WebGL2). Uniform naming is `u`-prefixed camelCase. Every shader
-takes `uTexture` (sampler2D), `uResolution`/`uSize`, `uTime`, and its own params.
-Some sample extra textures from `public/effects/users/effect-app/textures/`.
+Plaintext GLSL, committed, 960 KB across 135 files. Each starts with a GIPS
+header:
+
+```glsl
+// @gips_version=1 @coord=none @filter=off
+uniform vec2  iSrcResolution;  // full source size, px
+uniform vec2  iWindowOffset;   // visible region origin, source px
+uniform vec2  iWindowSize;     // visible region size, source px
+```
+
+Conventions to port:
+
+- `iResolution` / `iSrcResolution` / `iWindowOffset` / `iWindowSize` for geometry
+- `iChannel0..N` samplers for per-effect textures, resolved to files under
+  `port/textures/` (see `port/data/shaders.json` → `channels`)
+- `iTime`, `iFrame`, plus per-effect uniforms; the full uniform list per shader
+  is in `port/data/shaders.json`
+- fragment-only; no vertex work beyond a fullscreen triangle
+
+The build ships them encrypted (AES-GCM, key = SHA-256 of `effects.json`, payload
+gzipped, laid out `iv(12) | salt(16) | ciphertext+tag`), which is why a clone of
+`public/` looks opaque. `mirror/shaders.js` does that decryption at build time
+and writes the plaintext here, plus refreshes the ciphertext in `public/` so the
+browser build stays in sync with the live key.
+
+## Port tree
+
+```
+port/
+  shaders/<filename>.glsl        135 plaintext shaders, committed
+  data/effects.json              effect manifest, verbatim
+  data/shaders.json              per-shader index: effects, uniforms, channels, lines
+  data/presets.json              134 presets
+  data/presets-tags.json         4 tag groups
+  data/luts/*.lutg               5 LUTs
+  data/film/*.bin                31 film response curves, 13 MB
+  textures/                      shader channel textures, 88 MB, not in git
+                                 (node mirror/port-assets.js --textures)
+```
+
+`port/` is the whole input to the C renderer. Nothing in it needs the JS
+bundles, and nothing in it is minified.
 
 ## Port targets
 
@@ -87,7 +128,7 @@ Three viable shapes, in order of effort:
 
 1. **C + GLFW + OpenGL 3.3 core.** Direct mapping of the GLSL to desktop GL
    (mostly free, `#version 300 es` → `#version 330 core`, `precision` lines and
-   `texture()` stay). Keeps the 87 shaders as-is. Export via libavcodec instead
+   `texture()` stay). Keeps the 135 shaders as-is. Export via libavcodec instead
    of ffmpeg-wasm. Recommended: closest to the original pipeline, no browser.
 2. **C + wgpu-style abstraction / SDL3 GPU.** More work, portable to Metal/Vulkan.
    Shaders need translation to WGSL.
@@ -101,8 +142,8 @@ Three viable shapes, in order of effort:
 2. Graph layer: parse a preset snapshot into an ordered node list, resolve each
    `id` to a shader and each `values` key to a uniform. Test: load all 134
    presets, zero unresolved ids.
-3. Shader compile pass: compile all 87 `.glsl` at startup, report link errors.
-   Test: 87 compiled, 0 errors (some need the `#version` rewrite).
+3. Shader compile pass: compile all 135 `.glsl` at startup, report link errors.
+   Test: 135 compiled, 0 errors (some need the `#version` rewrite).
 4. Renderer: one FBO ping-pong chain, apply N nodes in order, sRGB in/out.
    Test: load a PPM, apply `paper-texture`, export, compare to the JS output
    within a tolerance.
@@ -115,7 +156,7 @@ Three viable shapes, in order of effort:
 
 - [ ] all 92 effect records parse, 77 renderable
 - [ ] all 134 presets resolve to a full node chain
-- [ ] all 87 shaders compile and link
+- [ ] all 135 shaders compile and link
 - [ ] pixel output of 5 representative effects matches the browser build
       (halftone, film grain, RGB shift, paper texture, duotone)
 - [ ] export produces a valid PNG and a playable MP4
@@ -124,14 +165,18 @@ Three viable shapes, in order of effort:
 ## What is not in git
 
 `public/shared/` 112 MB, `public/effects/` 102 MB, `public/ffmpeg/` 31 MB,
-`public/start/` 8 MB. All crawl-fetched. Rebuild before porting:
+`public/start/` 8 MB, `port/textures/` 88 MB. All crawl-fetched or extracted.
+Rebuild:
 
 ```powershell
 node mirror/update-live.js      # effects/, ffmpeg/, start/, bundles
 node mirror/presets.js          # shared/ covers, preset json
+node mirror/shaders.js          # decrypt 135 shaders -> port/shaders + public ciphertext
+node mirror/port-assets.js      # port/data (manifest, presets, luts, film curves)
+node mirror/port-assets.js --textures   # optional, 88 MB into port/textures
 node mirror/patch-desktop.js    # seams (not needed for a pure C port)
 ```
 
-Shader sources and `effects.json` are inside `public/effects/` and
-`public/effects.json`, both restored by step 1. Port the shaders out first,
-they are the part that carries the value.
+`port/shaders/` and `port/data/` are committed, so a fresh clone already has
+every shader, the manifest, the presets, the LUTs and the film curves. The only
+thing a clone needs to fetch for a faithful render is `port/textures/`.

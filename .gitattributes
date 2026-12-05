@@ -1,0 +1,7 @@
+*.glsl text eol=lf
+*.lutg binary
+*.bin binary
+*.wasm binary
+*.mp4 binary
+*.jpg binary
+*.png binary
