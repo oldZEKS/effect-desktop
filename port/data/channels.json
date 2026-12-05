@@ -1,0 +1,484 @@
+{
+ "$comment": "Channel binding per shader pass. source = previous pass (or image on pass 0); original = the untouched image before the chain; feedback = this pass's previous frame, cleared at frame 0; texture:<name> = a file from port/textures; curve:<param> = 256x1 LUT rasterized from that parameter; filmcurve = one of port/data/film .bin curves; gradient/ramp = generated LUT; atlas:* = generated sprite/atlas asset; resolve = read the body, the generator cannot tell.",
+ "shaders": {
+  "apple-ii": {
+   "0": "source"
+  },
+  "ascii": {
+   "0": "source",
+   "5": "atlas:msdf"
+  },
+  "bevel-1": {
+   "0": "source"
+  },
+  "bevel-2": {
+   "0": "source"
+  },
+  "bevel-3": {
+   "0": "source"
+  },
+  "bevel-4": {
+   "0": "source",
+   "5": "texture:unknown",
+   "7": "original"
+  },
+  "blob-tracker-1": {
+   "0": "source",
+   "2": "feedback"
+  },
+  "blob-tracker-2": {
+   "0": "source",
+   "2": "passdata:blob-tracker-1",
+   "5": "atlas:msdf",
+   "7": "original"
+  },
+  "bloom-1": {
+   "0": "source"
+  },
+  "bloom-2": {
+   "0": "source"
+  },
+  "bloom-3": {
+   "0": "source",
+   "7": "original"
+  },
+  "blur-sharpen": {
+   "0": "source"
+  },
+  "camera-shake": {
+   "0": "source"
+  },
+  "circular-blur-1": {
+   "0": "source"
+  },
+  "circular-blur-2": {
+   "0": "source"
+  },
+  "circular-blur-3": {
+   "0": "source"
+  },
+  "circular-blur-4": {
+   "0": "source"
+  },
+  "color-balance": {
+   "0": "source"
+  },
+  "color-grading": {
+   "0": "source"
+  },
+  "color-matrix": {
+   "0": "source"
+  },
+  "color-temperature": {
+   "0": "source"
+  },
+  "contrast": {
+   "0": "source"
+  },
+  "crt-screen": {
+   "0": "source"
+  },
+  "crystal-prism-1": {
+   "0": "source"
+  },
+  "crystal-prism-2": {
+   "0": "source"
+  },
+  "crystal-prism-3": {
+   "0": "source",
+   "7": "original"
+  },
+  "crystal-prism-4": {
+   "0": "source",
+   "7": "original"
+  },
+  "cubify": {
+   "0": "source"
+  },
+  "curves": {
+   "0": "source",
+   "5": "curve:rgba"
+  },
+  "depth-of-field": {
+   "0": "source"
+  },
+  "dither-pro": {
+   "0": "source"
+  },
+  "dither-v3": {
+   "0": "source"
+  },
+  "dither": {
+   "0": "source"
+  },
+  "duotone": {
+   "0": "source"
+  },
+  "elastic-grid": {
+   "0": "source"
+  },
+  "emboss": {
+   "0": "source",
+   "5": "atlas:emboss"
+  },
+  "exposure": {
+   "0": "source"
+  },
+  "film-bw": {
+   "0": "source",
+   "2": "filmcurve"
+  },
+  "film-classic": {
+   "0": "source",
+   "2": "filmcurve"
+  },
+  "film-grain": {
+   "0": "source",
+   "2": "texture"
+  },
+  "film-infrared": {
+   "0": "source",
+   "2": "filmcurve"
+  },
+  "film-instant": {
+   "0": "source",
+   "2": "filmcurve"
+  },
+  "film-vintage": {
+   "0": "source",
+   "2": "filmcurve"
+  },
+  "frame-drop": {
+   "0": "source",
+   "3": "feedback"
+  },
+  "gaussian-blur-1": {
+   "0": "source"
+  },
+  "gaussian-blur-2": {
+   "0": "source"
+  },
+  "gaussian-blur-3": {
+   "0": "source",
+   "7": "original"
+  },
+  "glitch": {
+   "0": "source"
+  },
+  "gradient-map": {
+   "0": "source",
+   "5": "gradient"
+  },
+  "grid-split-1": {
+   "0": "source"
+  },
+  "grid-split-2": {
+   "0": "source",
+   "7": "original"
+  },
+  "halation-1": {
+   "0": "source"
+  },
+  "halation-2": {
+   "0": "source"
+  },
+  "halation-3": {
+   "0": "source"
+  },
+  "halation-4": {
+   "0": "source",
+   "7": "original"
+  },
+  "halftone-screen-v2": {
+   "0": "source"
+  },
+  "halftone-screen-v3": {
+   "0": "source"
+  },
+  "halftone-screen": {
+   "0": "source"
+  },
+  "hue-curves": {
+   "0": "source",
+   "4": "curve:hue",
+   "5": "curve:sat",
+   "6": "curve:lum"
+  },
+  "hue-saturation": {
+   "0": "source"
+  },
+  "ink-bleed": {
+   "0": "source",
+   "2": "feedback",
+   "3": "texture",
+   "5": "texture:paper"
+  },
+  "jpeg-glitch": {
+   "0": "source",
+   "2": "lut:quant-table"
+  },
+  "layer-mix-curve": {
+   "0": "source",
+   "2": "texture:paint-chips-texture-tile.jpg",
+   "3": "curve:d_texture_curve",
+   "5": "ramp",
+   "6": "ramp"
+  },
+  "layer-mix": {
+   "0": "source",
+   "2": "texture:paint-chips-texture.jpg"
+  },
+  "led-screen": {
+   "0": "source"
+  },
+  "levels": {
+   "0": "source"
+  },
+  "macpaint": {
+   "0": "source"
+  },
+  "modulation-1": {
+   "0": "source"
+  },
+  "modulation-2": {
+   "0": "source"
+  },
+  "monochrome": {
+   "0": "source"
+  },
+  "motion-blur": {
+   "0": "source",
+   "7": "original"
+  },
+  "motion-trails-1": {
+   "0": "source",
+   "2": "feedback"
+  },
+  "motion-trails-2": {
+   "0": "source",
+   "7": "original"
+  },
+  "noise": {
+   "0": "source"
+  },
+  "ntsc-1": {
+   "0": "source"
+  },
+  "ntsc-2": {
+   "0": "source"
+  },
+  "ntsc-3": {
+   "0": "source"
+  },
+  "paper-cutout": {
+   "0": "source"
+  },
+  "paper-scan": {
+   "0": "source",
+   "5": "texture:paper",
+   "6": "texture:paper2"
+  },
+  "paper-texture-1": {},
+  "paper-texture-2": {
+   "0": "source",
+   "7": "original"
+  },
+  "perspective": {
+   "0": "source"
+  },
+  "pinch-v2": {
+   "0": "source"
+  },
+  "pinch": {
+   "0": "source"
+  },
+  "pixel-sort-0": {
+   "0": "source",
+   "7": "original"
+  },
+  "pixel-sort-1": {
+   "0": "source",
+   "7": "original"
+  },
+  "pixel-sort-10": {
+   "0": "source",
+   "7": "original"
+  },
+  "pixel-sort-11": {
+   "0": "source",
+   "7": "original"
+  },
+  "pixel-sort-12": {
+   "0": "source",
+   "7": "original"
+  },
+  "pixel-sort-13": {
+   "0": "source",
+   "7": "original"
+  },
+  "pixel-sort-2": {
+   "0": "source",
+   "7": "original"
+  },
+  "pixel-sort-3": {
+   "0": "source",
+   "7": "original"
+  },
+  "pixel-sort-4": {
+   "0": "source",
+   "7": "original"
+  },
+  "pixel-sort-5": {
+   "0": "source",
+   "7": "original"
+  },
+  "pixel-sort-6": {
+   "0": "source",
+   "7": "original"
+  },
+  "pixel-sort-7": {
+   "0": "source",
+   "7": "original"
+  },
+  "pixel-sort-8": {
+   "0": "source",
+   "7": "original"
+  },
+  "pixel-sort-9": {
+   "0": "source",
+   "7": "original"
+  },
+  "polar-to-rectangular-v2": {
+   "0": "source"
+  },
+  "polar-to-rectangular": {
+   "0": "source"
+  },
+  "radial-blur-v2": {
+   "0": "source"
+  },
+  "radial-blur": {
+   "0": "source"
+  },
+  "rectangular-to-polar-v2": {
+   "0": "source"
+  },
+  "rectangular-to-polar": {
+   "0": "source"
+  },
+  "reeded-glass": {
+   "0": "source",
+   "5": "texture:imperfections"
+  },
+  "rgb-gain-gamma": {
+   "0": "source"
+  },
+  "rgb-shift-v2": {
+   "0": "source"
+  },
+  "rgb-shift": {
+   "0": "source"
+  },
+  "ripple-v2": {
+   "0": "source"
+  },
+  "ripple": {
+   "0": "source"
+  },
+  "risograph": {
+   "0": "source",
+   "2": "texture:unknown"
+  },
+  "scatter": {
+   "0": "source",
+   "2": "texture:folder-icon-macos.png"
+  },
+  "star-glow": {
+   "0": "source",
+   "5": "gradient"
+  },
+  "stripe": {
+   "0": "source"
+  },
+  "swirl-v2": {
+   "0": "source"
+  },
+  "swirl": {
+   "0": "source"
+  },
+  "text": {
+   "0": "source",
+   "2": "atlas:glyph-mask"
+  },
+  "texture-blur": {
+   "0": "source",
+   "2": "texture:blur-texture.jpg",
+   "5": "curve"
+  },
+  "texture-displacement-1": {
+   "2": "texture:atmosphere.jpg",
+   "5": "curve"
+  },
+  "texture-displacement-2": {
+   "0": "source"
+  },
+  "texture-displacement-3": {
+   "0": "source"
+  },
+  "texture-displacement-4": {
+   "0": "source",
+   "7": "original"
+  },
+  "thermal-1": {
+   "0": "source"
+  },
+  "thermal-2": {
+   "0": "source"
+  },
+  "thermal-3": {
+   "0": "source",
+   "7": "original"
+  },
+  "threshold-1": {
+   "0": "source"
+  },
+  "threshold-2": {
+   "0": "source"
+  },
+  "threshold-3": {
+   "0": "source",
+   "7": "original"
+  },
+  "transform-v2": {
+   "0": "source"
+  },
+  "transform": {
+   "0": "source"
+  },
+  "vhs": {
+   "0": "source"
+  },
+  "vignette-v2": {
+   "0": "source"
+  },
+  "vignette": {
+   "0": "source"
+  },
+  "zoom-blur-v2": {
+   "0": "source"
+  },
+  "zoom-blur": {
+   "0": "source"
+  }
+ },
+ "needs": [
+  "texture:unknown - risograph, bevel-4: the filename is not in the annotation, read the body and pick from port/textures",
+  "atlas:glyph-mask - text: rasterize the string parameter into an R8 mask atlas",
+  "atlas:msdf - ascii, blob-tracker-2: generated from the glyph set",
+  "atlas:emboss - emboss: generated height/shade atlas",
+  "lut:quant-table - jpeg-glitch: static JPEG quant table as a 1D RGBA texture",
+  "gradient - gradient-map, star-glow: rasterize the gradient parameters into a 256x1 LUT",
+  "ramp - layer-mix-curve: rasterize the ramp parameters into 256x1 LUTs",
+  "filmcurve - film-*: the 31 .bin curves in port/data/film, uploaded as 1D LUTs"
+ ]
+}
