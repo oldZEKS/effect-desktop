@@ -110,10 +110,17 @@ What a clone does not have, and each is a task:
   This is the interface the sliders and the presets both read, so it must be exact.
 - **state goldens** — 28 screenshots + a per-state element tree (A01, A02).
 - **effect oracle renders** — 77 card effects at fixed parameters on a fixed
-  input (A04), one PNG each plus the settings that produced it. The 15 archived
-  effects have no card; they are covered by the direct shader runner. Produced
-  once on the machine that has the mirror, committed, then used by every parity
-  test. Gemini never needs the browser to verify output.
+  input (A04), one PNG each plus the settings that produced it. Produced once on
+  the machine that has the mirror, committed, then used by every parity test.
+  Gemini never needs the browser to verify output.
+- **per-pass renders and the archived set** — `mirror/runner/` compiles
+  `port/shaders/*.glsl` directly in WebGL2 with the port's prelude, binds the
+  channels by role, and renders every pass at 1024² into
+  `port/effects/passes/`, plus the 15 archived effects' pass chains into
+  `port/effects/oracle-archived/`. That is the only oracle for effects the app
+  no longer shows, and it lets a single ported pass be diffed on its own. LUT
+  and atlas channels (`curve:`, `ramp`, `atlas:`) are reported as stubs because
+  they are generated data, not files.
 - **textures** — the files the `ui=texture` parameters choose from and the
   paper/atlas/pattern channels bind: 11 library files in `port/textures/library`,
   18 Film Grain stocks in `port/textures/film-grain`, hashed crawl uploads beside
@@ -143,7 +150,10 @@ That is the whole interface: label, kind, range, step, default, options, and the
 channel a texture picker binds to. It is data, and it is exact. `mirror/params.js`
 turns it into `port/data/params/<effect>.json` and `port/data/channels.json`.
 
-The port itself is mechanical. A prelude supplies what GIPS supplied:
+The port itself is mechanical. A prelude supplies what GIPS supplied.
+`port/prelude.glsl` is that prelude, as text: the same declarations the direct
+runner compiles against, so a pass and its oracle render agree on everything
+except the version and the uniform block.
 
 | GIPS | our prelude |
 |---|---|

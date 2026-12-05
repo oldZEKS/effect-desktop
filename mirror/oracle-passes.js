@@ -28,6 +28,7 @@ const onlyArg = args.indexOf('--only');
 const only = onlyArg >= 0 ? new Set(args[onlyArg + 1].split(',')) : null;
 const wantPasses = !args.includes('--effects');
 const wantEffects = !args.includes('--passes');
+const BASE = process.env.RUNNER_BASE || 'http://127.0.0.1:8123';
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const passFiles = fs
@@ -46,7 +47,7 @@ const archived = fs.existsSync(PARAMS)
 async function main() {
   const c = await launch({ port: 9470 });
   try {
-    await c.goto('http://127.0.0.1:8123/runner/');
+    await c.goto(`${BASE}/runner/`);
     await c.waitFor('window.READY === true', 90000);
     const info = await c.eval('RE.info()');
     console.log(`runner: ${info.renderer}`);
@@ -63,7 +64,7 @@ async function main() {
           if (!r.ok) return { ok: false, errors: r.errors };
           const saved = await RE.save('passes', ${JSON.stringify(file + '.png')}, r.png);
           return { ok: true, bytes: saved.bytes, stubs: r.stubs, uniforms: r.uniforms };
-        })()`);
+        })()`, 600000);
         if (!r || !r.ok) {
           bad++;
           entries.push({ pass: file, ok: false, errors: (r && r.errors) || ['no result'] });
@@ -89,7 +90,7 @@ async function main() {
           if (!r.ok) return { ok: false, errors: r.errors };
           const saved = await RE.save('oracle-archived', ${JSON.stringify(e.id + '.png')}, r.png);
           return { ok: true, bytes: saved.bytes, stubs: r.stubs };
-        })()`);
+        })()`, 600000);
         if (!r || !r.ok) {
           bad++;
           entries.push({ id: e.id, passes: e.passes, ok: false, errors: (r && r.errors) || ['no result'] });

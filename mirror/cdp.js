@@ -78,7 +78,7 @@ class Session {
     });
   }
 
-  send(method, params = {}) {
+  send(method, params = {}, timeout = 60000) {
     const id = this.nextId++;
     return new Promise((resolve, reject) => {
       this.pending.set(id, { resolve, reject });
@@ -88,7 +88,7 @@ class Session {
           this.pending.delete(id);
           reject(new Error('timeout ' + method));
         }
-      }, 60000);
+      }, timeout);
     });
   }
 
@@ -99,14 +99,14 @@ class Session {
     });
   }
 
-  async eval(expression) {
+  async eval(expression, timeout = 60000) {
     const r = await this.send('Runtime.evaluate', {
       expression,
       awaitPromise: true,
       returnByValue: true,
       userGesture: true,
       allowUnsafeEvalBlockedByCSP: true,
-    });
+    }, timeout);
     if (r.exceptionDetails) {
       const d = r.exceptionDetails;
       throw new Error('eval: ' + (d.exception?.description || d.text));

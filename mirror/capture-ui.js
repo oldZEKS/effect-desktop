@@ -66,15 +66,16 @@ window.__cap = (() => {
   const sleep = (ms) => new Promise(r => setTimeout(r, ms));
   const settle = async () => {
     try { await document.fonts.ready; } catch (e) {}
-    // every <img> decoded before the frame is read: lazy thumbnails decode at
-    // different times and would otherwise leak 1-12/255 noise into the golden
+    // every <img> complete and decoded before the frame is read. The grid has
+    // 400+ covers; whichever ones are mid-fetch at read time leak 1-35/255 of
+    // resampling noise into the golden, so wait for the whole set, not a race.
     for (const i of document.images) i.loading = 'eager';
-    const imgs = [...document.images];
-    if (imgs.length) {
-      await Promise.race([
-        Promise.all(imgs.map((i) => (i.decode ? i.decode().catch(() => {}) : Promise.resolve()))),
-        sleep(6000),
-      ]);
+    const imgs = () => [...document.images];
+    const deadline = performance.now() + 20000;
+    while (performance.now() < deadline && imgs().some((i) => !i.complete)) await sleep(100);
+    const all = imgs();
+    if (all.length) {
+      await Promise.all(all.map((i) => (i.decode ? i.decode().catch(() => {}) : Promise.resolve())));
     }
     await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
     await sleep(320);

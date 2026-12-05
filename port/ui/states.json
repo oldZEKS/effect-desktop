@@ -1,0 +1,289 @@
+{
+ "viewport": {
+  "w": 1920,
+  "h": 855,
+  "dpr": 1
+ },
+ "states": [
+  {
+   "id": "S01",
+   "note": "empty editor: no media, rail, selector, empty layers and controls",
+   "media": null,
+   "w": 1920,
+   "h": 855,
+   "nodes": 1042,
+   "sha256": "a456d7f334bb9dd7",
+   "file": "golden/S01.png"
+  },
+  {
+   "id": "S02",
+   "note": "chart loaded, selector at top (All): new presets + new effects",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1032,
+   "sha256": "558650b86541679b",
+   "file": "golden/S02.png"
+  },
+  {
+   "id": "S03",
+   "note": "category chip ADJUST: the effect catalogue filtered",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 135,
+   "sha256": "e1993a2022a2fae1",
+   "file": "golden/S03.png"
+  },
+  {
+   "id": "S04",
+   "note": "search \"grain\": filtered cards and the search field",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 79,
+   "sha256": "b19d7d6dc31374f9",
+   "file": "golden/S04.png"
+  },
+  {
+   "id": "S05",
+   "note": "favourites tab, empty state",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 72,
+   "sha256": "09df17b6ed3118f3",
+   "file": "golden/S05.png"
+  },
+  {
+   "id": "S06",
+   "note": "my presets tab, empty state",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 72,
+   "sha256": "7a7d0b4256957c1c",
+   "file": "golden/S06.png"
+  },
+  {
+   "id": "S07",
+   "note": "selector scrolled into the effect sections (PRINT & PAPER)",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1044,
+   "sha256": "825eaf704e60b409",
+   "file": "golden/S07.png"
+  },
+  {
+   "id": "S08",
+   "note": "account menu open: plan, view profile, appearance, layout, support",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1060,
+   "sha256": "f0b83e2403dcdf8e",
+   "file": "golden/S08.png"
+  },
+  {
+   "id": "S09",
+   "note": "zoom menu open from the toolbar",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1057,
+   "sha256": "977b02adb7628185",
+   "file": "golden/S09.png"
+  },
+  {
+   "id": "S10",
+   "note": "selector panel collapsed by dragging its handle to the minimum",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 57,
+   "sha256": "9e708a92d162ee8f",
+   "file": "golden/S10.png"
+  },
+  {
+   "id": "S11",
+   "note": "three layers, the middle one hidden",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1209,
+   "sha256": "14957707e93a4cd8",
+   "file": "golden/S11.png"
+  },
+  {
+   "id": "S12",
+   "note": "layer actions menu: rename, duplicate, masks, order, delete",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1146,
+   "sha256": "7064b3ce22b5cd6c",
+   "file": "golden/S12.png"
+  },
+  {
+   "id": "S13",
+   "note": "controls panel with three effects stacked, top layer selected",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1312,
+   "sha256": "b4386499840ed1f5",
+   "file": "golden/S13.png"
+  },
+  {
+   "id": "S14",
+   "note": "stage zoomed to 200 percent through the zoom menu",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1032,
+   "sha256": "174981a1b4008aab",
+   "file": "golden/S14.png"
+  },
+  {
+   "id": "S15",
+   "note": "portrait image loaded: fit, different stage aspect",
+   "media": "portrait.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1032,
+   "sha256": "35f74c71e677a927",
+   "file": "golden/S15.png"
+  },
+  {
+   "id": "S16",
+   "note": "export popover, image source: format PNG / JPEG",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1042,
+   "sha256": "d9ea2be5e2a6a46a",
+   "file": "golden/S16.png"
+  },
+  {
+   "id": "S17",
+   "note": "export popover, video source: output, length, format, frame rate, quality",
+   "media": "test.mp4",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1119,
+   "sha256": "ce136598d1115131",
+   "file": "golden/S17.png"
+  },
+  {
+   "id": "S18",
+   "note": "crop panel: size, aspect ratios, offset",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1111,
+   "sha256": "44e38c6e49f81d3a",
+   "file": "golden/S18.png"
+  },
+  {
+   "id": "S19",
+   "note": "save preset modal: name, cover capture, publish",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1115,
+   "sha256": "7c582121150d243b",
+   "file": "golden/S19.png"
+  },
+  {
+   "id": "S20",
+   "note": "profile modal from the account menu",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1061,
+   "sha256": "de03b1a1cdc2cebf",
+   "file": "golden/S20.png"
+  },
+  {
+   "id": "S21",
+   "note": "add from URL prompt modal",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 84,
+   "sha256": "07ed22d0c0679671",
+   "file": "golden/S21.png"
+  },
+  {
+   "id": "S22",
+   "note": "media panel with one item, import button",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 76,
+   "sha256": "9a10de37b09bdf84",
+   "file": "golden/S22.png"
+  },
+  {
+   "id": "S23",
+   "note": "video loaded: timeline with ruler, scrubber, transport, keyframe controls",
+   "media": "test.mp4",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1075,
+   "sha256": "ea439cb81f336f07",
+   "file": "golden/S23.png"
+  },
+  {
+   "id": "S24",
+   "note": "curve editor open in the controls panel",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1138,
+   "sha256": "3f39d1a375f4cd18",
+   "file": "golden/S24.png"
+  },
+  {
+   "id": "S25",
+   "note": "layer rename: inline name field in the layers list",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1099,
+   "sha256": "691f2052ebeb5ed4",
+   "file": "golden/S25.png"
+  },
+  {
+   "id": "S26",
+   "note": "error toast after a bad URL load",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 76,
+   "sha256": "ac1a34686c44ba81",
+   "file": "golden/S26.png"
+  },
+  {
+   "id": "S27",
+   "note": "a preset favourited: filled heart and the favourites list with one card",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 74,
+   "sha256": "b8801c6d18cb3ebe",
+   "file": "golden/S27.png"
+  },
+  {
+   "id": "S28",
+   "note": "preset applied, controls open on its top layer",
+   "media": "chart.png",
+   "w": 1920,
+   "h": 855,
+   "nodes": 1053,
+   "sha256": "47765ff1a44fbdbb",
+   "file": "golden/S28.png"
+  }
+ ]
+}

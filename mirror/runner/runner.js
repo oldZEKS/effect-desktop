@@ -14,25 +14,9 @@
 */
 
 const SIZE = 1024;
-const PRELUDE = `#version 300 es
-precision highp float;
-precision highp int;
-#define texture2D texture
-uniform vec2 iResolution;
-uniform float iTime;
-uniform int iFrame;
-uniform sampler2D iChannel0;
-uniform sampler2D iChannel1;
-uniform sampler2D iChannel2;
-uniform sampler2D iChannel3;
-uniform sampler2D iChannel4;
-uniform sampler2D iChannel5;
-uniform sampler2D iChannel6;
-uniform sampler2D iChannel7;
-out vec4 gips_FragColor;
-void mainImage(out vec4 fragColor, in vec2 fragCoord);
-void main() { mainImage(gips_FragColor, gl_FragCoord.xy); }
-`;
+// fetched from /p/prelude.glsl at init: the same text the port's generator
+// must emit, so a pass and its oracle see identical declarations
+let PRELUDE = '';
 
 const canvas = document.createElement('canvas');
 canvas.width = canvas.height = SIZE;
@@ -347,6 +331,7 @@ async function runPass(file, src, inputTex, report, feedbackTex) {
 
 async function init() {
   if (state.index) return info();
+  PRELUDE = `#version 300 es\n` + (await (await get('/p/prelude.glsl')).text());
   state.channels = await (await get('/p/data/channels.json')).json();
   state.index = await (await get('/p/textures/index.json')).json();
   state.textures = {};
