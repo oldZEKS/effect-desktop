@@ -1,0 +1,77 @@
+{
+ "count": 8,
+ "entries": [
+  {
+   "pass": "ascii",
+   "ok": true,
+   "file": "ascii.png",
+   "bytes": 24688,
+   "stubs": [
+    "iChannel5:atlas:msdf"
+   ],
+   "uniforms": 16
+  },
+  {
+   "pass": "bevel-4",
+   "ok": true,
+   "file": "bevel-4.png",
+   "bytes": 1263690,
+   "stubs": [],
+   "uniforms": 15
+  },
+  {
+   "pass": "curves",
+   "ok": true,
+   "file": "curves.png",
+   "bytes": 24688,
+   "stubs": [
+    "iChannel5:curve:rgba"
+   ],
+   "uniforms": 8
+  },
+  {
+   "pass": "layer-mix-curve",
+   "ok": true,
+   "file": "layer-mix-curve.png",
+   "bytes": 24688,
+   "stubs": [
+    "iChannel3:curve:d_texture_curve",
+    "iChannel5:ramp",
+    "iChannel6:ramp"
+   ],
+   "uniforms": 23
+  },
+  {
+   "pass": "ntsc-1",
+   "ok": true,
+   "file": "ntsc-1.png",
+   "bytes": 24688,
+   "stubs": [],
+   "uniforms": 14
+  },
+  {
+   "pass": "paper-texture-1",
+   "ok": true,
+   "file": "paper-texture-1.png",
+   "bytes": 24664,
+   "stubs": [],
+   "uniforms": 34
+  },
+  {
+   "pass": "pixel-sort-13",
+   "ok": true,
+   "file": "pixel-sort-13.png",
+   "bytes": 24664,
+   "stubs": [],
+   "uniforms": 17
+  },
+  {
+   "pass": "risograph",
+   "ok": true,
+   "file": "risograph.png",
+   "bytes": 24693,
+   "stubs": [],
+   "uniforms": 31
+  }
+ ]
+}
