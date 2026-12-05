@@ -39,15 +39,15 @@ machine that holds the browser mirror; they land as commits and are then inputs.
 | T18 | param model: label, range, step, default, curve | T17, A03 | 3 |
 | T19 | render graph: ping-pong targets, pass loop | T11, T17 | 3 |
 | T20 | monochrome end to end + slider wiring | T19, T18 | 3 |
-| T21 | shader primitives module | T19 | 4 |
-| T22 | batch 1 adjust + colour (16) | T21, T20 | 4 |
-| T23 | batch 2 film (11) | T22 | 4 |
-| T24 | batch 3 retro (10) | T22 | 4 |
-| T25 | batch 4 print (10) | T23, T24 | 4 |
-| T26 | batch 5 glitch (9) | T22 | 4 |
-| T27 | batch 6 blur (12) | T21 | 4 |
-| T28 | batch 7 distort + overlay (24) | T27 | 4 |
-| T29 | effects gate: 92/92 class tests at 1× and 4× | T22–T28 | 4 |
+| T21 | port tool: prelude + generator + `--check` | T01 | 4 |
+| T22 | Vulkan pipeline per pass, param block, bindings | T19 | 4 |
+| T23 | pass chains: ping-pong, comma lists, 14-pass | T22 | 4 |
+| T24 | window semantics (`iWindowOffset`/`Size`) | T23 | 4 |
+| T25 | curve LUT channel | T23 | 4 |
+| T26 | feedback channel | T23 | 4 |
+| T27 | texture library + `ui=texture` | T26 | 4 |
+| T28 | film curves + LUT effects | T27 | 4 |
+| T29 | effects gate: 92/92 at 1× and 4×, ≤ 1/255 | T21–T28 | 4 |
 | T30 | preset feed: 134 apply, covers, tags, sections | T18, T06 | 5 |
 | T31 | preset save, rename, delete, favourites | T30 | 5 |
 | T32 | WebP + batch export | T14 | 6 |
@@ -258,24 +258,53 @@ value text.
 bind channels, push constants, draw, swap, blit last to the stage. Done:
 monochrome renders and exports identically at 1024 and 4096.
 
-**T20 — monochrome.** Our program, `c/shaders/effects/monochrome.glsl` +
-`.json`, wired to sliders, verified against `oracle/monochrome-*`. Done class A.
+**T20 — monochrome end to end.** `port/shaders/monochrome.glsl` through the
+generator, one pipeline, sliders wired to the annotation ranges, verified against
+`oracle/monochrome-*`. Done: mean ≤ 1/255 and the slider moves it.
 
 ## phase 4 — effects
 
-**T21 — primitives.** `c/shaders/lib/common.glsl`: sRGB transfer, hash, value
-noise, fbm, separable gaussian (5 taps, precomputed weights), blue-noise
-texture, Bayer 2/4/8, LUT sample with tetrahedral interpolation, CMYK split,
-luma weights. Done: each has a test effect that renders a known pattern.
+**T21 — port tool.** `tools/port-shaders.py` reads `port/shaders/*.glsl`,
+applies the four rewrites in `port/effects/README.md`, and writes
+`c/shaders/ported/<file>.glsl` plus `c/shaders/ported/index.json` (passes,
+uniform offsets, channels, params with label/min/max/step/default/options/kind).
+`--check` re-ports to a temp tree and diffs; any drift fails. Done: 135 ported
+files, 135 compile with `glslangValidator -V`, `--check` clean, no body edited by
+hand.
 
-**T22–T28 — batches.** Per batch: one `.json` descriptor and one `.glsl` per
-pass under `c/shaders/effects/`, parameter names and ranges from `params/`,
-class test green for every effect in the batch. No file in `c/` may reference
-`reference/`; `tools/check-clean.ps1` enforces it (grep for the path and for
-any 40-line sequence shared with a reference file).
+**T22 — pipeline per pass.** One `VkPipeline` per ported program, cached by
+source hash; descriptor set with `iChannel0..7` and the param block; push
+constant with `base/size/srcSize/winOffset/winSize/time/frame`. Done: a single
+pass renders the chart and `--selftest` reports frames drawn.
 
-**T29 — effects gate.** 92/92 pass at 1× and 4×, `--selftest` reports
-`effects 92 ok`.
+**T23 — pass chains.** Expand each effect's comma list into an ordered pass
+sequence, each pass reading the previous target; two RGBA16F targets, swap per
+pass; 14 passes for pixel-sort must produce the same image as 14 separate runs.
+Done: pixel-sort, gaussian-blur, bevel, halation, texture-displacement byte-match
+the oracle.
+
+**T24 — window semantics.** Feed `iWindowOffset`/`iWindowSize` correctly, and
+keep the mapping when the stage is zoomed or the export is 4K. Done: a tiled
+multi-pass effect shows no seam and matches at 1× and 4×.
+
+**T25 — curve LUT.** Build a 256×1 RGBA LUT from each `ui=curve` parameter and
+bind it to the pass's `curve` channel, rebuilt when the curve changes. Done:
+hue-curves and curves match the oracle for three curve shapes.
+
+**T26 — feedback.** Bind the pass's own previous frame, clear on frame 0, keep
+history stable at any frame rate. Done: ink-bleed spreads and settles like the
+oracle at 10, 30 and 60 frames.
+
+**T27 — textures.** Upload the 11 library files as array slices, resolve
+`ui=texture` option names to indices, bind to `iChannel2`. Done: scatter,
+texture-blur, texture-displacement and layer-mix match.
+
+**T28 — film curves.** Upload the 31 `.bin` curves as 1D LUTs, bind to the
+`curve` channel of the film effects. Done: 5 film stocks match within 1/255.
+
+**T29 — effects gate.** All 92 render at ≤ 1/255 mean, p99 ≤ 2/255, at 1× and 4×,
+with `--check` clean and no warnings. Done: `--selftest` prints `effects 92/92
+frames=92 ok` and exits 0; a single stub body makes it exit 1.
 
 ## phase 5 — presets
 

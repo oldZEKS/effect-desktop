@@ -19,14 +19,16 @@ This file is the plan. The work orders that execute it are in
 2. **The chrome is measured, not reinterpreted.** Every box, pad, gap, radius,
    colour and type size comes from `port/ui/spec/*.json`, captured from the
    running mirror. Nothing is eyeballed.
-3. **Effects are ours.** Programs live in `c/shaders/effects/`. The vendor
-   shader bodies are not in this repo, not in its history, and never read by the
-   build. `reference/` exists only on the author's machine as a visual oracle
-   and is gitignored.
+3. **The effects are effect.app's effects, ported.** All 135 programs ship in
+   this repo under `port/shaders/`, committed, and the build derives every shader
+   from them mechanically. Nothing is re-invented and nothing is re-designed: the
+   same math, the same uniforms, the same look. The port changes the dialect
+   (GLSL ES 3.00 → Vulkan 450) and the plumbing (loose uniforms → one param
+   block, `iChannelN` → our bindings). It does not change a body.
 4. **Preset compatibility is an interface obligation.** Presets store
-   `{id, values}`; our descriptors must accept the same effect ids and the same
-   value keys, with the same ranges, or the 134 community presets stop working.
-   Keys and ranges are data. Bodies are ours.
+   `{id, values}`; the same effect ids and the same value keys must resolve, with
+   the ranges and defaults the shaders declare. Those annotations are exact data,
+   read from the sources, never guessed.
 5. **Offline, private, local.** No telemetry, no auth, no watermark, no paywall,
    no CDN. Everything the app needs is in the build directory or `port/`.
 
@@ -85,6 +87,7 @@ every role is set from `tokens.json`, every control is restyled.
 ## what a clone already has
 
 ```
+port/shaders/<filename>.glsl 135 programs, plaintext, committed - the port source
 port/data/effects.json        92 records, 9 categories, explore order, popular
 port/data/shaders.json        135 pass index: filename, uniforms, channels, lines
 port/data/presets.json        134 presets (data.snapshot is a JSON string)
@@ -119,9 +122,48 @@ runtime-built curve LUT; `iChannel7` is a second sample of the source.
 `port/data/channels.json` records the role per effect so the host binds the right
 thing instead of guessing from an index (A03).
 
+## the shader port
+
+The 135 sources are GLSL ES 3.00 written for a ShaderToy-style runtime (GIPS).
+Each begins with an annotation header, and each uniform carries its own metadata
+inline:
+
+```glsl
+uniform float amount;      // label=spread, value=5.0, min=0.0, max=30.0, step=0.5
+uniform int curve_apply_mode; // ui=switcher, label=apply mode, options=[N:0|C:1|L:2]
+uniform int d_texture;     // ui=texture, label=Texture, channel=2, default=paint-c
+```
+
+That is the whole interface: label, kind, range, step, default, options, and the
+channel a texture picker binds to. It is data, and it is exact. `mirror/params.js`
+turns it into `port/data/params/<effect>.json` and `port/data/channels.json`.
+
+The port itself is mechanical. A prelude supplies what GIPS supplied:
+
+| GIPS | our prelude |
+|---|---|
+| `uniform vec2 iResolution` | `c.size` |
+| `uniform vec2 iSrcResolution` | full source size, host-filled |
+| `uniform vec2 iWindowOffset`, `iWindowSize` | the sub-rectangle this pass processes |
+| `uniform float iTime`, `iFrame` | frame clock, deterministic |
+| `iChannel0..N` | source, texture library, feedback, curve LUT, per `channels.json` |
+| effect uniforms | one `float v[1024]` block, `c.base` offset |
+| `mediump`/`lowp` | dropped; desktop `float` only |
+| `#version 300 es` | `#version 450` |
+
+`tools/port-shaders.py` applies exactly those rewrites and nothing else: it
+strips `precision` lines, moves uniform declarations into a generated block,
+substitutes the version, and writes `c/shaders/ported/<file>.glsl` plus
+`c/shaders/ported/index.json`. A ported body is never hand-edited. If it fails to
+compile, the prelude is wrong.
+
+`port/shaders/<name>.glsl` is the authority. The ported file is a derivative, and
+`tools/port-shaders.py --check` proves every ported file is still a pure function
+of its source.
+
 ## parity method
 
-Three oracles, three tolerances.
+Three oracles, two tolerances.
 
 **Chrome.** For each state, a PNG and a tree: every element with a box, its
 class, text, and a fixed subset of computed style. The C build is diffed against
@@ -132,14 +174,13 @@ the PNG per region.
 - text: mean absolute error ≤ 8/255 inside the text box, ink coverage within 3%
 - stage content: ≤ 2/255 for a pass-through frame
 
-**Effects, class A (deterministic).** Curves, levels, exposure, contrast, colour
-matrix, LUT, film curves, blur, halftone, dither with a fixed matrix: mean
-absolute error ≤ 1.0/255 and p99 ≤ 6/255 at 1024², on the chart input.
-
-**Effects, class B (stochastic or animated).** Grain, noise, scatter, glitch,
-VHS, anything with a hash or a time term: pixel identity is not the target.
-Structurally: SSIM ≥ 0.97, histogram intersection ≥ 0.98, and monotonic response
-across five parameter settings.
+**Effects.** There are no tolerance classes any more. The programs are the
+original programs, so the output is the original output: **mean absolute error ≤
+1/255, p99 ≤ 2/255** at 1024², on the chart input, for all 92. Anything larger is
+a port bug — a precision downgrade, a mis-bound channel, a wrong window rect —
+not a tolerance to widen. The two known sources of drift are `mediump`
+(use `float` everywhere) and texture filtering (keep the original sampler
+settings), both of which are fixable, not acceptable.
 
 The input is synthetic on purpose: a colour chart, luma and chroma ramps, a zone
 plate for aliasing, and a fractal scene for perceptual checks. Deterministic,
@@ -153,30 +194,32 @@ license-free, and a harder test than a photo.
 | 1 shell | window, rail, three panels, exact backgrounds and radii; chrome diff passes with no content |
 | 2 stage | PNG/JPEG in, fit, zoom, pan, checkerboard, export unchanged; pass-through diff ≤ 2 |
 | 3 one effect | graph resolves, monochrome renders, sliders move it, preset applies |
-| 4 effects | 92 effects across 8 batches, each accepted by its class test |
+| 4 effects | all 135 programs ported and compiled, 92 effects render at ≤ 1/255 |
 | 5 presets | all 134 apply to the loaded image, thumbnails, tags, sections |
 | 6 export | PNG, JPEG, WebP, MP4, WebM, batch export, video length and quality |
 | 7 timeline | video load, playback, keyframes, scrub, mute, duration |
 | 8 polish | modals, menus, popovers, toasts, drag-drop, shortcuts, full-matrix 0-diff |
 
-## effect batches
+## port order
 
-Written in dependency order. `n p` = number of passes.
+The programs are already written; what arrives in stages is the renderer feature
+each group needs. Port and verify in this order, because later groups reuse the
+earlier plumbing. `n p` = number of passes.
 
-| batch | scope |
-|---|---|
-| P primitives | fullscreen triangle, separable blur (5 taps × 2), hash/noise, LUT sampler, Bayer + blue-noise, sRGB transfer, CMYK separation |
-| 1 adjust + colour | curves, levels, exposure, contrast, hue-saturation, hue-curves, color-balance, color-temperature, rgb-gain-gamma, color-matrix, color-grading, gradient-map, duotone, monochrome, thermal `3p`, threshold `3p` |
-| 2 film | film-classic, film-vintage, film-bw, film-infrared, film-instant, film-grain, halation `4p`, bloom `3p`, star-glow, vignette-v2, vignette |
-| 3 retro | vhs, ntsc `3p`, crt-screen, led-screen, apple-ii, macpaint, ascii, dither-v3, dither-pro, dither |
-| 4 print | halftone-screen-v3, halftone-screen, halftone-screen-v2, risograph, paper-scan, paper-cutout, paper-texture `2p`, ink-bleed, emboss, bevel `4p` |
-| 5 glitch | glitch, pixel-sort `14p`, jpeg-glitch, rgb-shift-v2, rgb-shift, frame-drop, modulation `2p`, stripe, grid-split `2p` |
-| 6 blur | gaussian-blur `3p`, circular-blur `4p`, motion-blur, radial-blur-v2, radial-blur, zoom-blur-v2, zoom-blur, blur-sharpen, depth-of-field, camera-shake, motion-trails `2p`, texture-blur |
-| 7 distort + overlay | elastic-grid, reeded-glass, crystal-prism `4p`, cubify, perspective, pinch-v2, pinch, polar-to-rectangular-v2, polar-to-rectangular, rectangular-to-polar-v2, rectangular-to-polar, ripple-v2, ripple, swirl-v2, swirl, scatter, texture-displacement `4p`, transform-v2, transform, text, noise, blob-tracker `2p`, layer-mix-curve, layer-mix |
+| stage | needs | programs |
+|---|---|---|
+| 1 single pass, source only | one pipeline, one param block | curves, levels, exposure, contrast, hue-saturation, color-balance, color-temperature, rgb-gain-gamma, color-matrix, color-grading, gradient-map, duotone, monochrome |
+| 2 multi-pass chains | ping-pong targets, pass ordering | thermal `3p`, threshold `3p`, halation `4p`, bloom `3p`, ntsc `3p`, pixel-sort `14p`, bevel `4p`, bevel-1..4, gaussian-blur `3p`, circular-blur `4p`, crystal-prism `4p`, texture-displacement `4p`, modulation `2p`, grid-split `2p`, paper-texture `2p`, motion-trails `2p`, blob-tracker `2p` |
+| 3 curve LUT | runtime curve → 256×1 texture, `iChannel5` | hue-curves, curves, layer-mix-curve |
+| 4 feedback | ping-pong history, reset per frame, `@feedback channel=N` | ink-bleed, motion-trails, blob-tracker, jpeg-glitch, film-grain |
+| 5 texture library | 11 files, `ui=texture` parameters, `iChannel2` | film-grain, layer-mix, layer-mix-curve, scatter, texture-blur, texture-displacement, risograph, paper-scan, emboss, paper-cutout |
+| 6 film curves | 31 `.bin` curves uploaded as LUTs | film-classic, film-vintage, film-bw, film-infrared, film-instant |
+| 7 everything else | — | vhs, crt-screen, led-screen, apple-ii, macpaint, ascii, dither, dither-pro, dither-v3, glitch, jpeg-glitch, rgb-shift, rgb-shift-v2, frame-drop, stripe, halftone-screen, -v2, -v3, risograph, paper-scan, paper-cutout, emboss, motion-blur, radial-blur, radial-blur-v2, zoom-blur, zoom-blur-v2, blur-sharpen, depth-of-field, camera-shake, texture-blur, elastic-grid, reeded-glass, cubify, perspective, pinch, pinch-v2, polar-to-rectangular, -v2, rectangular-to-polar, -v2, ripple, ripple-v2, swirl, swirl-v2, scatter, transform, transform-v2, text, noise, star-glow, vignette, vignette-v2 |
 
-An effect is done when it compiles to SPIR-V, its parameters move the picture
-the way the oracle does at the same values, and it passes its class test at 1×
-and 4×.
+An effect is done when its ported program is byte-identical to what
+`tools/port-shaders.py` produces, compiles to SPIR-V with no warnings, renders a
+frame that differs from pass-through, and lands at ≤ 1/255 against the oracle at
+1× and 4×.
 
 ## open decisions
 
