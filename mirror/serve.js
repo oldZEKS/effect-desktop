@@ -74,8 +74,27 @@ http
     const url = new URL(req.url, 'http://localhost');
     let p = decodeURIComponent(url.pathname);
 
-    if (p.startsWith('/api/')) {
-      if (p.startsWith('/api/presets/shared/')) {
+    if (p.startsWith('/__spec/')) {
+      // UI capture sink: POST JSON to /__spec/<name> -> port/ui/<name>.json
+      if (req.method !== 'POST') {
+        res.writeHead(405, { 'content-type': 'text/plain' });
+        res.end('POST only');
+        return;
+      }
+      const name = p.slice('/__spec/'.length).replace(/[^a-z0-9_-]/gi, '');
+      const chunks = [];
+      req.on('data', (c) => chunks.push(c));
+      req.on('end', () => {
+        const dir = path.join(path.dirname(PUBLIC), 'port', 'ui');
+        fs.mkdirSync(dir, { recursive: true });
+        fs.writeFileSync(path.join(dir, name + '.json'), Buffer.concat(chunks));
+        res.writeHead(200, { 'content-type': 'application/json' });
+        res.end(JSON.stringify({ saved: name + '.json', bytes: chunks.reduce((a, c) => a + c.length, 0) }));
+      });
+      return;
+    }
+
+    if (p.startsWith('/api/')) {      if (p.startsWith('/api/presets/shared/')) {
         return json(res, presetsShared(p.split('/api/presets/shared/')[1]));
       }
       const hit = api[p];

@@ -23,3 +23,13 @@ public/img/
 *.ilk
 *.lib
 *.pdb
+
+# vendor shader bodies: kept locally as behavioural reference only, never shipped
+reference/
+
+# C port build products and vendored sources
+third_party/
+c/build/
+c/out/
+*.spv
+*.exe

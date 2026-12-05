@@ -1,0 +1,54 @@
+{
+ "stage": [],
+ "canvas": [],
+ "controls": [
+  {
+   "x": 1656,
+   "y": 8,
+   "w": 256,
+   "h": 839,
+   "pad": "0px",
+   "gap": "normal",
+   "radius": "16px",
+   "fs": "14px",
+   "fw": "400",
+   "bg": "oklch(0.207474 0.00202819 none)",
+   "color": "oklch(0.970174 0.00202819 none)"
+  }
+ ],
+ "controlTitle": [
+  {
+   "x": 1672,
+   "y": 20,
+   "w": 141,
+   "h": 14,
+   "pad": "0px",
+   "gap": "normal",
+   "radius": "0px",
+   "fs": "14px",
+   "fw": "400",
+   "bg": "rgba(0, 0, 0, 0)",
+   "color": "oklch(0.970174 0.00202819 none)"
+  }
+ ],
+ "sliderRow": [],
+ "sliderLabel": [],
+ "sliderValue": [],
+ "timeline": [],
+ "timelineRow": [],
+ "layers": [
+  {
+   "x": 382,
+   "y": 8,
+   "w": 256,
+   "h": 839,
+   "pad": "0px",
+   "gap": "normal",
+   "radius": "16px",
+   "fs": "14px",
+   "fw": "400",
+   "bg": "oklch(0.207474 0.00202819 none)",
+   "color": "oklch(0.970174 0.00202819 none)"
+  }
+ ]
+}
