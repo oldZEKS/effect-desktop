@@ -1,0 +1,776 @@
+{
+  "popular": [
+    "paper-texture",
+    "duotone",
+    "texture-blur",
+    "color-grading",
+    "monochrome",
+    "apple-ii",
+    "thermal",
+    "jpeg-glitch",
+    "texture-displacement",
+    "depth-of-field",
+    "blob-tracker",
+    "film-vintage",
+    "scatter",
+    "film-classic",
+    "rgb-shift",
+    "bloom",
+    "led-screen",
+    "ink-bleed",
+    "pixel-sort",
+    "paper-scan",
+    "crt-screen",
+    "noise",
+    "halation",
+    "reeded-glass",
+    "macpaint",
+    "film-instant",
+    "grid-split",
+    "text",
+    "paper-cutout",
+    "frame-drop",
+    "camera-shake",
+    "elastic-grid",
+    "vhs",
+    "risograph",
+    "motion-trails",
+    "star-glow",
+    "emboss",
+    "ntsc",
+    "halftone-screen",
+    "dither",
+    "film-grain",
+    "cubify",
+    "ascii",
+    "gradient-map",
+    "modulation",
+    "glitch",
+    "crystal-prism",
+    "hue-curves",
+    "stripe",
+    "motion-blur",
+    "threshold",
+    "layer-mix"
+  ],
+  "mostPopular": ["paper-texture", "crystal-prism", "noise", "dither", "levels", "crt-screen", "ink-bleed"],
+  "explore": [
+    "paper-texture",
+    "crystal-prism",
+    "pixel-sort",
+    "apple-ii",
+    "film-instant",
+    "grid-split",
+    "macpaint",
+    "jpeg-glitch",
+    "scatter",
+    "film-infrared",
+    "bevel",
+    "paper-cutout",
+    "frame-drop",
+    "camera-shake",
+    "text",
+    "color-grading",
+    "hue-curves",
+    "film-classic",
+    "risograph",
+    "halation",
+    "film-grain",
+    "film-bw",
+    "blob-tracker",
+    "film-vintage",
+    "motion-trails",
+    "star-glow",
+    "vhs",
+    "texture-displacement",
+    "gradient-map",
+    "ink-bleed",
+    "texture-blur",
+    "curves",
+    "layer-mix",
+    "depth-of-field",
+    "reeded-glass",
+    "ascii",
+    "elastic-grid",
+    "thermal",
+    "halftone-screen",
+    "paper-scan",
+    "modulation",
+    "threshold",
+    "bloom",
+    "dither",
+    "crt-screen",
+    "noise",
+    "cubify",
+    "ntsc",
+    "glitch",
+    "exposure",
+    "rgb-shift",
+    "circular-blur",
+    "motion-blur",
+    "monochrome",
+    "radial-blur",
+    "led-screen",
+    "hue-saturation",
+    "ripple",
+    "color-balance",
+    "color-matrix",
+    "levels",
+    "stripe",
+    "rgb-gain-gamma",
+    "zoom-blur",
+    "blur-sharpen",
+    "transform",
+    "duotone",
+    "gaussian-blur",
+    "color-temperature",
+    "contrast",
+    "polar-to-rectangular",
+    "pinch",
+    "perspective",
+    "swirl",
+    "vignette",
+    "rectangular-to-polar",
+    "emboss"
+  ],
+  "categories": [
+    {
+      "name": "Adjust",
+      "effects": [
+        {
+          "filename": "curves",
+          "name": "Curves",
+          "preview": "curves.jpg",
+          "searchable": "color contrast control curve curves grading highlight rgb shadow tone"
+        },
+        {
+          "filename": "levels",
+          "name": "Levels",
+          "preview": "levels.jpg",
+          "searchable": "levels"
+        },
+        {
+          "filename": "exposure",
+          "name": "Exposure",
+          "preview": "exposure.jpg",
+          "searchable": "exposure"
+        },
+        {
+          "filename": "contrast",
+          "name": "Contrast",
+          "preview": "contrast.jpg",
+          "searchable": "contrast"
+        },
+        {
+          "filename": "hue-saturation",
+          "name": "Hue/saturation",
+          "preview": "hue-saturation.jpg",
+          "searchable": "adjustment color control correction editing grading hue saturation"
+        },
+        {
+          "filename": "hue-curves",
+          "name": "Hue curves",
+          "preview": "hue-curves.jpg",
+          "searchable": "color curves hue hue-curves hue-saturation"
+        },
+        {
+          "filename": "color-balance",
+          "name": "Color balance",
+          "preview": "color-balance.jpg",
+          "searchable": "balance color"
+        },
+        {
+          "filename": "color-temperature",
+          "name": "Color temperature",
+          "preview": "color-temperature.jpg",
+          "searchable": "color temperature"
+        },
+        {
+          "filename": "rgb-gain-gamma",
+          "name": "RGB Gain",
+          "preview": "rgb-gain-gamma.jpg",
+          "searchable": "gain rgb"
+        },
+        {
+          "filename": "color-matrix",
+          "name": "Color matrix",
+          "preview": "color-matrix.jpg",
+          "searchable": "cinematic color grading manipulation matrix transform"
+        },
+        {
+          "filename": "color-grading",
+          "name": "Color grading",
+          "preview": "color-grading.jpg",
+          "searchable": "hdr color wheels grade, grading"
+        }
+      ]
+    },
+    {
+      "name": "Color",
+      "effects": [
+        {
+          "filename": "gradient-map",
+          "name": "Gradient map",
+          "preview": "gradient-map.jpg",
+          "searchable": "gradient gradient map"
+        },
+        {
+          "filename": "duotone",
+          "name": "Duotone",
+          "preview": "duotone.jpg",
+          "searchable": "color colorization colors glitch gradient map mapping poster"
+        },
+        {
+          "filename": "monochrome",
+          "name": "Monochrome",
+          "preview": "monochrome.jpg",
+          "searchable": "monochrome"
+        },
+        {
+          "filename": ["thermal-1", "thermal-2", "thermal-3"],
+          "name": "Thermal",
+          "preview": "thermal.jpg",
+          "searchable": "filter heat infrared map night scifi surveillance thermal vision visuals"
+        },
+        {
+          "filename": ["threshold-1", "threshold-2", "threshold-3"],
+          "name": "Threshold",
+          "preview": "threshold.jpg",
+          "searchable": "black contrast detection edge graphic high posterization threshold white"
+        }
+      ]
+    },
+    {
+      "name": "Film",
+      "effects": [
+        {
+          "name": "Classic Film",
+          "filename": "film-classic",
+          "preview": "film-classic.jpg",
+          "searchable": "classic film filter color negative analog kodak portra ektar gold fuji superia pro 400h agfa film LUT color grading"
+        },
+        {
+          "name": "Vintage Film",
+          "filename": "film-vintage",
+          "preview": "film-vintage.jpg",
+          "searchable": "vintage film filter retro photo old film analog kodachrome technicolor agfacolor color grading"
+        },
+        {
+          "name": "Black & White",
+          "filename": "film-bw",
+          "preview": "film-bw.jpg",
+          "searchable": "black white bw monochrome lut film fuji ilford kodak"
+        },
+        {
+          "name": "Infrared Film",
+          "filename": "film-infrared",
+          "preview": "film-infrared.jpg",
+          "searchable": "infrared filter aerochrome false color IR red foliage surreal film LUT color grading"
+        },
+        {
+          "name": "Instant Film",
+          "filename": "film-instant",
+          "preview": "film-instant.jpg",
+          "searchable": "instant film filter polaroid instax fuji fp-100c expired retro snapshot film LUT color grading"
+        },
+        {
+          "name": "Film Grain",
+          "filename": "film-grain",
+          "preview": "film-grain.jpg",
+          "searchable": "analog emulsion film grain noise scan texture vintage"
+        },
+        {
+          "name": "Halation",
+          "filename": ["halation-1", "halation-2", "halation-3", "halation-4"],
+          "preview": "halation.jpg",
+          "searchable": "analog film halation glow bloom highlight halo lens vintage"
+        },
+        {
+          "filename": ["bloom-1", "bloom-2", "bloom-3"],
+          "name": "Bloom",
+          "preview": "bloom.jpg",
+          "searchable": "bleed bloom cinematic dreamy glow highlights light soft"
+        },
+        {
+          "filename": "star-glow",
+          "name": "Star glow",
+          "preview": "star-glow.jpg",
+          "searchable": "anamorphic flare glare lens star streaks"
+        },
+        {
+          "filename": "vignette-v2",
+          "name": "Vignette",
+          "alias": "vignette",
+          "preview": "vignette.jpg",
+          "searchable": "vignette shape oval triangle diamond rectangle hexagon octagon linear dither"
+        },
+        {
+          "filename": "vignette",
+          "name": "Vignette (archived)",
+          "archived": true,
+          "preview": "vignette.jpg",
+          "searchable": "vignette"
+        }
+      ]
+    },
+    {
+      "name": "Retro",
+      "effects": [
+        {
+          "filename": "vhs",
+          "name": "VHS",
+          "preview": "vhs.jpg",
+          "searchable": "analog distortion filter ntsc retro scanlines vhs tv"
+        },
+        {
+          "filename": ["ntsc-1", "ntsc-2", "ntsc-3"],
+          "name": "NTSC",
+          "preview": "ntsc.jpg",
+          "searchable": "analog bleed color distortion filter ntsc retro scanlines vhs tv"
+        },
+        {
+          "filename": "crt-screen",
+          "name": "CRT screen",
+          "preview": "crt-screen.jpg",
+          "searchable": "crt look monitor old retro scanlines screen vhs tv"
+        },
+        {
+          "filename": "led-screen",
+          "name": "LED screen",
+          "preview": "led-screen.jpg",
+          "searchable": "billboard digital display grid led matrix pixel screen"
+        },
+        {
+          "filename": "apple-ii",
+          "name": "Apple II",
+          "preview": "apple-ii.jpg",
+          "searchable": "apple ii color distortion filter ntsc retro scanlines vhs tv"
+        },
+        {
+          "filename": "macpaint",
+          "name": "MacPaint",
+          "preview": "macpaint.jpg",
+          "searchable": "macpaint pixel retro style terminal text"
+        },
+        {
+          "filename": "ascii",
+          "name": "ASCII",
+          "preview": "ascii.jpg",
+          "iChannel5": "commitmono-fixed-mega-atlas.png",
+          "searchable": "art ascii pixel retro style terminal text"
+        },
+        {
+          "filename": "dither-v3",
+          "name": "Dither",
+          "alias": "dither",
+          "preview": "dither.jpg",
+          "searchable": "art color dither dithering halftone pixel print reduction retro vintage palette adaptive"
+        },
+        {
+          "filename": "dither-pro",
+          "name": "Dither (archived v2)",
+          "preview": "dither.jpg",
+          "archived": true,
+          "searchable": "art color dither dithering halftone pixel print reduction retro vintage"
+        },
+        {
+          "filename": "dither",
+          "name": "Dither (archived)",
+          "preview": "dither.jpg",
+          "archived": true,
+          "searchable": "art color dither dithering halftone pixel print reduction retro vintage"
+        }
+      ]
+    },
+    {
+      "name": "Glitch",
+      "effects": [
+        {
+          "filename": "glitch",
+          "name": "Glitch",
+          "preview": "glitch.jpg",
+          "searchable": "aberration broken chromatic digital distortion glitch retro signal vhs"
+        },
+        {
+          "filename": ["pixel-sort-0", "pixel-sort-1", "pixel-sort-2", "pixel-sort-3", "pixel-sort-4", "pixel-sort-5", "pixel-sort-6", "pixel-sort-7", "pixel-sort-8", "pixel-sort-9", "pixel-sort-10", "pixel-sort-11", "pixel-sort-12", "pixel-sort-13"],
+          "name": "Pixel sort",
+          "preview": "pixel-sort.jpg",
+          "searchable": "asendorf databending glitch pixel sort sorting streaks"
+        },
+        {
+          "filename": "jpeg-glitch",
+          "name": "JPEG glitch",
+          "preview": "jpeg-glitch.jpg",
+          "searchable": "jpeg glitch compression"
+        },
+        {
+          "filename": "rgb-shift-v2",
+          "name": "RGB Shift",
+          "alias": "rgb-shift",
+          "preview": "rgb-shift.jpg",
+          "searchable": "aberration channel chromatic color glitch look retro rgb shift vhs tv"
+        },
+        {
+          "filename": "rgb-shift",
+          "name": "RGB Shift (archived)",
+          "archived": true,
+          "preview": "rgb-shift.jpg",
+          "searchable": "aberration channel chromatic color glitch look retro rgb shift vhs tv"
+        },
+        {
+          "filename": "frame-drop",
+          "name": "Frame drop",
+          "preview": "frame-drop.jpg",
+          "searchable": "drop frame hold frame fps judder freeze Stutter"
+        },
+        {
+          "filename": ["modulation-1", "modulation-2"],
+          "name": "Modulation",
+          "preview": "modulation.jpg",
+          "searchable": "abstract analog distortion experimental glitch modulation signal visuals wave"
+        },
+        {
+          "filename": "stripe",
+          "name": "Stripe",
+          "preview": "stripe.jpg",
+          "searchable": "abstract distortion halftone illusion optical pattern scanline scanlines stripe stripes"
+        },
+        {
+          "filename": ["grid-split-1", "grid-split-2"],
+          "name": "Grid split",
+          "preview": "grid-split.jpg",
+          "searchable": "grid split tiles sections table irregular adaptive merge deconstruction cutout mosaic uv shift stretch rotate reactive threshold marker"
+        }
+      ]
+    },
+    {
+      "name": "Print",
+      "effects": [
+        {
+          "filename": "halftone-screen-v3",
+          "name": "Halftone screen",
+          "alias": "halftone-screen",
+          "preview": "halftone-screen.jpg",
+          "searchable": "dot filter halftone pattern photo print retro screen cmyk offset rosette ink"
+        },
+        {
+          "filename": "halftone-screen",
+          "name": "Halftone screen (archived)",
+          "preview": "halftone-screen.jpg",
+          "archived": true,
+          "searchable": "dot filter halftone pattern photo print retro screen"
+        },
+        {
+          "filename": "halftone-screen-v2",
+          "name": "Halftone screen (archived)",
+          "preview": "halftone-screen.jpg",
+          "archived": true,
+          "searchable": "dot filter halftone pattern photo print retro screen"
+        },
+        {
+          "filename": "risograph",
+          "name": "Risograph",
+          "preview": "risograph.jpg",
+          "iChannel2": "riso-pattern.webp",
+          "searchable": "color separation duotone fluoro grain ink overprint print riso risograph screen print spot color"
+        },
+        {
+          "filename": "paper-scan",
+          "name": "Paper scan",
+          "preview": "paper-scan.jpg",
+          "iChannel6": "white-paper-texture.jpg",
+          "iChannel5": "black-paper-texture.jpg",
+          "searchable": "analog grain media mixed paper scan scanned texture vintage"
+        },
+        {
+          "filename": "paper-cutout",
+          "name": "Paper cutout",
+          "preview": "paper-cutout.jpg",
+          "searchable": "paper cutout texture tear"
+        },
+        {
+          "filename": ["paper-texture-1", "paper-texture-2"],
+          "name": "Paper texture",
+          "preview": "paper-texture.jpg",
+          "searchable": "paper texture fiber fibre pulp grain overlay print printed board newsprint laid watercolor felt procedural"
+        },
+        {
+          "filename": "ink-bleed",
+          "name": "Ink bleed",
+          "iChannel3": "color-bleed-map.png",
+          "preview": "ink-bleed.jpg",
+          "searchable": "bleed ink spread"
+        },
+        {
+          "filename": "emboss",
+          "name": "Emboss",
+          "preview": "emboss.jpg",
+          "iChannel5": "emboss-atlas.png",
+          "searchable": "detection edge emboss metallic relief texture"
+        },
+        {
+          "filename": ["bevel-1", "bevel-2", "bevel-3", "bevel-4"],
+          "name": "Bevel",
+          "iChannel5": "emboss-atlas.png",
+          "preview": "bevel.jpg",
+          "searchable": "bevel emboss metallic relief texture"
+        }
+      ]
+    },
+    {
+      "name": "Blur",
+      "effects": [
+        {
+          "filename": ["gaussian-blur-1", "gaussian-blur-2", "gaussian-blur-3"],
+          "name": "Gaussian blur",
+          "preview": "gaussian-blur.jpg",
+          "searchable": "background blur filter gaussian noise reduction soft"
+        },
+        {
+          "filename": ["circular-blur-1", "circular-blur-2", "circular-blur-3", "circular-blur-4"],
+          "name": "Circular blur",
+          "preview": "circular-blur.jpg",
+          "searchable": "blur circular depth field focus radial"
+        },
+        {
+          "filename": "motion-blur",
+          "name": "Motion blur",
+          "preview": "motion-blur.jpg",
+          "searchable": "action blur camera motion movement speed"
+        },
+        {
+          "filename": "radial-blur-v2",
+          "name": "Radial blur",
+          "alias": "radial-blur",
+          "preview": "radial-blur.jpg",
+          "searchable": "blur motion radial spin swirl zoom"
+        },
+        {
+          "filename": "radial-blur",
+          "name": "Radial blur (archived)",
+          "archived": true,
+          "preview": "radial-blur.jpg",
+          "searchable": "blur motion radial spin swirl zoom"
+        },
+        {
+          "filename": "zoom-blur-v2",
+          "name": "Zoom blur",
+          "alias": "zoom-blur",
+          "preview": "zoom-blur.jpg",
+          "searchable": "blur zoom"
+        },
+        {
+          "filename": "zoom-blur",
+          "name": "Zoom blur (archived)",
+          "archived": true,
+          "preview": "zoom-blur.jpg",
+          "searchable": "blur zoom"
+        },
+        {
+          "filename": "blur-sharpen",
+          "name": "Blur/sharp",
+          "preview": "blur-sharpen.jpg",
+          "searchable": "blur sharp"
+        },
+        {
+          "filename": "depth-of-field",
+          "name": "Depth of field",
+          "preview": "depth-of-field.jpg",
+          "searchable": "aperture background blur bokeh cinematic depth field focus"
+        },
+        {
+          "filename": "camera-shake",
+          "name": "Camera shake",
+          "preview": "camera-shake.jpg",
+          "searchable": "camera shake motion blur pan tilt rotation zoom"
+        },
+        {
+          "filename": ["motion-trails-1", "motion-trails-2"],
+          "name": "Motion trails",
+          "preview": "motion-trails.jpg",
+          "searchable": "accumulation feedback highlights light trails threshold knee overlay motion trails"
+        },
+        {
+          "filename": "texture-blur",
+          "name": "Texture Blur",
+          "preview": "texture-blur.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Distort",
+      "effects": [
+        {
+          "filename": "elastic-grid",
+          "name": "Elastic grid",
+          "preview": "elastic-grid.jpg",
+          "searchable": "distortion elastic grid organic pull push warp"
+        },
+        {
+          "filename": "reeded-glass",
+          "name": "Reeded glass",
+          "preview": "reeded-glass.jpg",
+          "iChannel5": "imperfections-scratches.jpg",
+          "searchable": "analog distortion fluted glass reeded refraction ribbed"
+        },
+        {
+          "filename": ["crystal-prism-1", "crystal-prism-2", "crystal-prism-3", "crystal-prism-4"],
+          "name": "Crystal prism",
+          "preview": "crystal-prism.jpg",
+          "searchable": "prism crystal gem stone glass lens refraction dispersion freelensing ghost kaleidoscope multi-image fractal filter diamond quartz wedge ball rod melted stretch"
+        },
+        {
+          "filename": "cubify",
+          "name": "Cubify",
+          "preview": "cubify.jpg",
+          "searchable": "abstract art blocky cubify distortion lowfi pixel pixelation visuals"
+        },
+        {
+          "filename": "perspective",
+          "name": "Perspective",
+          "preview": "perspective.jpg",
+          "searchable": "distortion geometric perspective photo transform warp"
+        },
+        {
+          "filename": "pinch-v2",
+          "name": "Pinch",
+          "alias": "pinch",
+          "preview": "pinch.jpg",
+          "searchable": "pinch"
+        },
+        {
+          "filename": "pinch",
+          "name": "Pinch (archived)",
+          "archived": true,
+          "preview": "pinch.jpg",
+          "searchable": "pinch"
+        },
+        {
+          "filename": "polar-to-rectangular-v2",
+          "name": "Polar to rectangular",
+          "alias": "polar-to-rectangular",
+          "preview": "polar-to-rectangular.jpg",
+          "searchable": "360 circular distortion flat panorama polar radial rectangular transform unwrap"
+        },
+        {
+          "filename": "polar-to-rectangular",
+          "name": "Polar to rectangular (archived)",
+          "archived": true,
+          "preview": "polar-to-rectangular.jpg",
+          "searchable": "360 circular distortion flat panorama polar radial rectangular transform unwrap"
+        },
+        {
+          "filename": "rectangular-to-polar-v2",
+          "name": "Rectangular to polar",
+          "alias": "rectangular-to-polar",
+          "preview": "rectangular-to-polar.jpg",
+          "searchable": "circular distortion polar radial rectangular swirl transform tunnel warp"
+        },
+        {
+          "filename": "rectangular-to-polar",
+          "name": "Rectangular to polar (archived)",
+          "archived": true,
+          "preview": "rectangular-to-polar.jpg",
+          "searchable": "circular distortion polar radial rectangular swirl transform tunnel warp"
+        },
+        {
+          "filename": "ripple-v2",
+          "name": "Ripple",
+          "alias": "ripple",
+          "preview": "ripple.jpg",
+          "searchable": "distortion liquid motion ripple water wave"
+        },
+        {
+          "filename": "ripple",
+          "name": "Ripple (archived)",
+          "archived": true,
+          "preview": "ripple.jpg",
+          "searchable": "distortion liquid motion ripple water wave"
+        },
+        {
+          "filename": "swirl-v2",
+          "name": "Swirl",
+          "alias": "swirl",
+          "preview": "swirl.jpg",
+          "searchable": "swirl"
+        },
+        {
+          "filename": "swirl",
+          "name": "Swirl (archived)",
+          "archived": true,
+          "preview": "swirl.jpg",
+          "searchable": "swirl"
+        },
+        {
+          "filename": "scatter",
+          "name": "Scatter",
+          "preview": "scatter.jpg",
+          "searchable": "scatter"
+        },
+        {
+          "filename": [
+            "texture-displacement-1",
+            "texture-displacement-2",
+            "texture-displacement-3",
+            "texture-displacement-4"
+          ],
+          "name": "Displacement",
+          "preview": "texture-displacement.jpg",
+          "searchable": "displace distort map offset texture warp"
+        },
+        {
+          "filename": "transform-v2",
+          "name": "Transform",
+          "alias": "transform",
+          "preview": "transform.jpg",
+          "searchable": "flip mirror rotate scale transform"
+        },
+        {
+          "filename": "transform",
+          "name": "Transform (archived)",
+          "archived": true,
+          "preview": "transform.jpg",
+          "searchable": "flip mirror rotate scale transform"
+        }
+      ]
+    },
+    {
+      "name": "Overlay",
+      "effects": [
+        {
+          "filename": "text",
+          "name": "Text",
+          "preview": "text.jpg",
+          "searchable": "text font style letter line"
+        },
+        {
+          "filename": "noise",
+          "name": "Noise",
+          "preview": "noise.jpg",
+          "searchable": "analog film generator grain noise overlay texture"
+        },
+        {
+          "name": "Blob Tracker",
+          "filename": ["blob-tracker-1", "blob-tracker-2"],
+          "preview": "blob-tracker.jpg",
+          "iChannel5": "commitmono-alnum-upper-fixed.png",
+          "searchable": "blob bounding box detection lightness motion tracking"
+        },
+        {
+          "filename": "layer-mix-curve",
+          "name": "Layer Mix",
+          "preview": "layer-mix.jpg",
+          "alias": "layer-mix",
+          "searchable": "blend blend-if curve lut mask mix modes ramp texture"
+        },
+        {
+          "filename": "layer-mix",
+          "name": "Layer Mix (archived)",
+          "preview": "layer-mix.jpg",
+          "searchable": "bleed blend blending collage dirt film grunge ink layer mix modes overlay texture",
+          "archived": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+class o extends Error{}class e extends Error{}export{e as E,o as a};

@@ -1,0 +1,105 @@
+const fs = require('fs');
+const path = require('path');
+const http = require('http');
+
+const PUBLIC = path.resolve(__dirname, '..', 'public');
+const PORT = Number(process.env.PORT || 8123);
+
+const mime = {
+  '.html': 'text/html; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.js': 'text/javascript; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
+  '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
+  '.gif': 'image/gif',
+  '.svg': 'image/svg+xml',
+  '.ico': 'image/x-icon',
+  '.woff2': 'font/woff2',
+  '.woff': 'font/woff',
+  '.wasm': 'application/wasm',
+  '.bin': 'application/octet-stream',
+  '.lutg': 'application/octet-stream',
+  '.mp4': 'video/mp4',
+  '.webm': 'video/webm',
+};
+
+function json(res, body) {
+  res.writeHead(200, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' });
+  res.end(body);
+}
+
+// The Tauri shell answers these from public/*.json; the dev server mirrors that
+// so the browser preview has the same preset feed as the packaged app.
+const api = {
+  '/api/presets/public': () => {
+    const f = path.join(PUBLIC, 'api-presets-public.json');
+    return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '[]';
+  },
+  '/api/presets/tags': () => {
+    const f = path.join(PUBLIC, 'api-presets-tags.json');
+    return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '[]';
+  },
+  '/api/presets': () => '[]',
+  '/api/favorites': () => '[]',
+  '/api/events': () => '{}',
+  '/api/users/me': () =>
+    JSON.stringify({
+      id: 'local',
+      email: 'local@localhost',
+      username: 'local',
+      name: 'Local',
+      plan: 'ultra',
+      plan_tier: 'ultra',
+      features: ['pro', 'animate', 'ultra'],
+    }),
+};
+
+function presetsShared(shareId) {
+  const f = path.join(PUBLIC, 'api-presets-public.json');
+  if (!fs.existsSync(f)) return '{}';
+  try {
+    const arr = JSON.parse(fs.readFileSync(f, 'utf8'));
+    const hit = arr.find((p) => p.share_id === shareId || String(p.id) === shareId);
+    return hit ? JSON.stringify(hit) : '{}';
+  } catch {
+    return '{}';
+  }
+}
+
+http
+  .createServer((req, res) => {
+    const url = new URL(req.url, 'http://localhost');
+    let p = decodeURIComponent(url.pathname);
+
+    if (p.startsWith('/api/')) {
+      if (p.startsWith('/api/presets/shared/')) {
+        return json(res, presetsShared(p.split('/api/presets/shared/')[1]));
+      }
+      const hit = api[p];
+      if (hit) return json(res, hit());
+      res.writeHead(404, { 'content-type': 'application/json' });
+      res.end('{}');
+      return;
+    }
+
+    if (p === '/') p = '/index.html';
+    let file = path.join(PUBLIC, p);
+    fs.stat(file, (err, st) => {
+      if (!err && st.isDirectory()) {
+        file = path.join(file, 'index.html');
+      }
+      fs.readFile(file, (e2, buf) => {
+        if (e2) {
+          res.writeHead(404, { 'content-type': 'text/plain' });
+          res.end('404 ' + p);
+          return;
+        }
+        res.writeHead(200, { 'content-type': mime[path.extname(file).toLowerCase()] || 'application/octet-stream' });
+        res.end(buf);
+      });
+    });
+  })
+  .listen(PORT, '127.0.0.1', () => console.log('serving ' + PUBLIC + ' on http://127.0.0.1:' + PORT));

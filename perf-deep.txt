@@ -1,0 +1,46 @@
+=== DEEP PERFORMANCE ANALYSIS ===
+
+1. Measuring shader compilation time...
+   monitoring setup
+
+2. Clicking "Noise"...
+   Paint timing: {"fcp":"608","fp":"608"}
+
+2. Clicking "Dither"...
+   Paint timing: {"fcp":"608","fp":"608"}
+
+2. Clicking "Bloom"...
+   Paint timing: {"fcp":"608","fp":"608"}
+
+2. Clicking "Gaussian blur"...
+   Paint timing: {"fcp":"608","fp":"608"}
+
+2. Clicking "VHS"...
+   Paint timing: {"fcp":"608","fp":"608"}
+
+2. Clicking "ASCII"...
+   Paint timing: {"fcp":"608","fp":"608"}
+
+2. Clicking "CRT screen"...
+   Paint timing: {"fcp":"608","fp":"608"}
+
+2. Clicking "Risograph"...
+   Paint timing: {"fcp":"608","fp":"608"}
+
+3. Shader compilation statistics:
+   GPU: {"renderer":"ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A8) Direct3D11 vs_5_0 ps_5_0, D3D11)","vendor":"Google Inc. (Intel)"}
+
+4. Resource timing breakdown:
+   {"woff2":{"count":2,"avgMs":"85","totalMs":"169","totalKB":"480"},"json":{"count":3,"avgMs":"50","totalMs":"150","totalKB":"499"},"js":{"count":14,"avgMs":"113","totalMs":"1576","totalKB":"657"},"css":{"count":1,"avgMs":"134","totalMs":"134","totalKB":"138"},"jpg":{"count":27,"avgMs":"72","totalMs":"1940","totalKB":"4159"},"svg":{"count":1,"avgMs":"132","totalMs":"132","totalKB":"1"},"1:62901/api/favorites":{"count":1,"avgMs":"44","totalMs":"44","totalKB":"0"},"1:62901/api/presets/public":{"count":1,"avgMs":"44","totalMs":"44","totalKB":"104"},"1:62901/api/presets":{"count":1,"avgMs":"39","totalMs":"39","totalKB":"0"},"webp":{"count":1,"avgMs":"28","totalMs":"28","totalKB":"797"},"png":{"count":5,"avgMs":"54","totalMs":"269","totalKB":"3696"},"glsl":{"count":11,"avgMs":"147","totalMs":"1617","totalKB":"97"}}
+
+5. JavaScript execution:
+   {"totalJSTime":"1726ms","totalJSSize":"1156KB","files":[{"name":"effects.json","ms":"86","kb":"20.0"},{"name":"modulepreload-polyfill-B5Qt9EMX.js","ms":"112","kb":"1.6"},{"name":"nullCheck-DkLdxic9.js","ms":"87","kb":"0.8"},{"name":"planLimits-BwA1s54Q.js","ms":"93","kb":"1.3"},{"name":"Auth-DhsZGKGK.js","ms":"93","kb":"44.6"},{"name":"sentry-BObTnwgY.js","ms":"116","kb":"95.9"},{"name":"core-CHfEPDlZ.js","ms":"115","kb":"61.3"},{"name":"SurveyPanel-Cu0PvGF7.js","ms":"115","kb":"46.6"},{"name":"tooltip-Dv73JX0P.js","ms":"115","kb":"5.8"},{"name":"preload-helper-ckwbz45p.js","ms":"116","kb":"2.2"},{"name":"prices-C0owz4-f.js","ms":"116","kb":"4.4"},{"name":"import-retry-Dj7Z7X7I.js","ms":"116","kb":"0.2"},{"name":"wm-bytes-Bduyo8zJ.js","ms":"116","kb":"16.0"},{"name":"Dock-sg3FlssI.js","ms":"131","kb":"4.7"},{"name":"index-D5UXCI-M.js","ms":"135","kb":"371.7"},{"name":"manifest.json","ms":"55","kb":"0.4"},{"name":"all-shaders.json","ms":"9","kb":"478.7"}]}
+
+6. JSON parse time:
+   [{"file":"effects.json","duration":"86ms","size":"20KB"},{"file":"manifest.json","duration":"55ms","size":"0KB"},{"file":"all-shaders.json","duration":"9ms","size":"479KB"}]
+
+7. Memory state:
+   {"jsHeap":"6.5MB","totalJSHeap":"8.6MB","domNodes":2911,"listeners":"n/a"}
+
+=== DEEP ANALYSIS COMPLETE ===
+

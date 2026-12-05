@@ -1,0 +1,39 @@
+=== PERFORMANCE PROFILER ===
+
+1. Navigating to app...
+2. Page load metrics: {"domContentLoaded":"2078","load":"4267","domInteractive":"334","ttfB":"58","fcp":"4144"}ms
+
+3. Shader file loading:
+   Scripts: {"scripts":17}
+   Resource stats: {"totalResources":59,"totalSizeKB":"10702","byExtension":{"woff2":2,"json":3,"js":14,"css":1,"jpg":27,"svg":2,"1:62901/api/events":1,"1:62901/api/favorites":1,"1:62901/api/presets/public":1,"1:62901/api/presets":1,"webp":1,"png":5},"shaderFiles":0}
+
+4. Shader decryption:
+   DOM shaders: {"shaderLinks":0,"scriptShaders":0,"canvasCount":1}
+
+5. Effect application timing:
+   Click response: 36ms
+   1s after: canvas-1280x1600
+   5s after: canvas-1280x1600
+
+6. WebGL details:
+   WebGL: {"maxTexSize":16384,"maxTexUnits":16,"maxVaryings":30,"renderer":"WebKit WebGL","vendor":"WebKit"}
+7. Memory: {"jsHeap":"8.4MB","totalJSHeap":"14.8MB","domNodes":2357}
+
+8. JSON file loads:
+   [{"name":"effects.json","duration":"302ms","size":"20741B"},{"name":"manifest.json","duration":"799ms","size":"724B"},{"name":"all-shaders.json","duration":"642ms","size":"490492B"}]
+
+9. Shader load mechanism:
+   {"individualGlslFiles":1,"individualGlslTotalDuration":"107ms","allShadersJson":"642ms","effectsJson":"302ms","totalGlslSize":"5.7KB"}
+
+10. Decryption performance test:
+   measurement-requires-encrypted-data
+
+11. Timing summary:
+   navigation: 136ms
+   first_paint: 5020ms
+   page_loaded: 544ms
+   shader_wait: 10002ms
+   shader_fetch: 15050ms
+
+=== PROFILING COMPLETE ===
+

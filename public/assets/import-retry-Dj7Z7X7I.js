@@ -1,0 +1,1 @@
+async function c(G,j=0x1,O=0x3e8){let B;for(let E=0x0;E<=j;E++)try{return await G();}catch(L){if(B=L,E>=j)break;await new Promise(b=>setTimeout(b,O));}throw B;}export{c as i};

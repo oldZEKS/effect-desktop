@@ -1,0 +1,25 @@
+src-tauri/target/
+target/
+node_modules/
+*.bak
+*.log
+*.exe
+*.pdb
+*.msi
+*.tmp
+autosave-session.json
+
+src-cpp/webview2_sdk/
+src-cpp/tooooools.exe.WebView2/
+
+# mirrored binaries: kept on disk, refetched by mirror/presets.js and update-live.js
+public/shared/
+public/ffmpeg/
+public/effects/
+public/start/
+public/features/
+public/img/
+*.obj
+*.ilk
+*.lib
+*.pdb
